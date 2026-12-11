@@ -121,11 +121,18 @@ def test_bundled_files_are_imported_once_at_startup(tmp_path, monkeypatch):
     assert [f for f, _ in faits] == ["catalogue-cartes.toml", "revendeurs-conseilles.toml",
                                      "revendeurs-conseilles-2.toml", "revendeurs-conseilles-3.toml",
                                      "revendeurs-conseilles-4.toml", "revendeurs-conseilles-5.toml",
-                                     "revendeurs-conseilles-6.toml", "revendeurs-conseilles-7.toml"]
+                                     "revendeurs-conseilles-6.toml", "revendeurs-conseilles-7.toml",
+                                     "revendeurs-conseilles-8.toml"]
     assert db.one("SELECT COUNT(*) AS n FROM familles")["n"] == 41
     assert db.one("SELECT COUNT(*) AS n FROM modeles")["n"] == 633
-    assert db.one("SELECT COUNT(*) AS n FROM sources")["n"] == 10 + 29 + 8 + 7 + 9 + 8 + 2 + 60   # 61 lignes dans le 7 : 60 nouveaux
-    assert "Revendeurs de la recherche complète ajouté" in db.q("SELECT detail FROM journal ORDER BY id DESC")[0]["detail"]
+    assert db.one("SELECT COUNT(*) AS n FROM sources")["n"] == 10 + 29 + 8 + 7 + 9 + 8 + 2 + 60 + 18   # 61 lignes dans le 7 : 60 nouveaux
+    assert "Revendeurs de rpilocator ajouté" in db.q("SELECT detail FROM journal ORDER BY id DESC")[0]["detail"]
+    # rpilocator : activés seulement les rayons lus en direct ; les autres passent par FlareSolverr ou restent à finir
+    rpi = {r["vendor"]: db.full_row(r) for r in db.q("SELECT * FROM sources WHERE vendor IN ('Pi-Shop.ch', 'Reichelt', "
+                                                    "'Yadom', 'Digi-Key', 'Thingbits', 'Welectron')")}
+    assert rpi["Pi-Shop.ch"]["actif"] == 1 and rpi["Reichelt"]["actif"] == 1 and rpi["Thingbits"]["actif"] == 0
+    assert rpi["Yadom"]["actif"] == 0 and rpi["Yadom"]["acces"] == "flare" and rpi["Digi-Key"]["acces"] == "flare"
+    assert rpi["Welectron"]["stock_defaut"] is True and rpi["Welectron"]["actif"] == 0
     assert db.full_row(db.one("SELECT * FROM sources WHERE vendor='Orange Pi Shop'"))["max_pages"] == 1
     pihut = db.full_row(db.one("SELECT * FROM sources WHERE vendor='The Pi Hut'"))
     assert len(pihut["urls"]) == 2 and pihut["actif"] == 1 and pihut["intervalle"] == 600   # second rayon, reste inchangé
@@ -133,7 +140,7 @@ def test_bundled_files_are_imported_once_at_startup(tmp_path, monkeypatch):
     assert db.full_row(db.one("SELECT * FROM sources WHERE vendor='Banana-Pi.eu'"))["queries"] == ["banana pi", "bpi"]
     db.x("DELETE FROM sources WHERE vendor='The Pi Hut'")                            # supprimé à la main
     assert importer.imports_inclus(db) == []                                         # une seule fois
-    assert db.one("SELECT COUNT(*) AS n FROM sources")["n"] == 132
+    assert db.one("SELECT COUNT(*) AS n FROM sources")["n"] == 150
     # nouvelle version d'un fichier livré : réimport, mais les interrupteurs de l'administrateur sont gardés
     db.x("UPDATE familles SET active=0 WHERE cle='bpi'")
     db.x("UPDATE modeles SET actif=0 WHERE code='PI5'")

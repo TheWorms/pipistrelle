@@ -364,7 +364,7 @@ __all__ = ["export_toml", "import_data", "import_text", "first_launch_import", "
 # Fichiers livrés avec Pipistrelle, importés une fois au démarrage. Augmenter la version d'un fichier quand il change :
 # il est alors réimporté (ajout ou mise à jour, sans rien retirer ; un revendeur supprimé à la main reviendrait).
 INCLUS = [
-    ("catalogue-cartes.toml", "import.catalogue_cartes", 5, "Catalogue des cartes"),
+    ("catalogue-cartes.toml", "import.catalogue_cartes", 6, "Catalogue des cartes"),
     ("revendeurs-conseilles.toml", "import.revendeurs_conseilles", 1, "Revendeurs vérifiés"),
     ("revendeurs-conseilles-2.toml", "import.revendeurs_conseilles_2", 1, "Revendeurs des familles sans revendeur"),
     ("revendeurs-conseilles-3.toml", "import.revendeurs_conseilles_3", 1, "Revendeurs du rapprochement des tableaux"),
@@ -372,6 +372,7 @@ INCLUS = [
     ("revendeurs-conseilles-5.toml", "import.revendeurs_conseilles_5", 1, "Revendeurs de la recherche plus poussée"),
     ("revendeurs-conseilles-6.toml", "import.revendeurs_conseilles_6", 1, "Revendeurs des familles sans boutique"),
     ("revendeurs-conseilles-7.toml", "import.revendeurs_conseilles_7", 1, "Revendeurs de la recherche complète"),
+    ("revendeurs-conseilles-8.toml", "import.revendeurs_conseilles_8", 1, "Revendeurs de rpilocator"),
 ]
 DONNEES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "donnees")
 

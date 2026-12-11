@@ -22,6 +22,22 @@ liste de revendeurs candidats (`pipistrelle/candidates.toml`) part de ceux que r
   suivant (direct → proxy → VPN → FlareSolverr), retient celui qui marche et revient en direct dès que possible.
 - **Prix convertis** dans la devise choisie (taux quotidiens de la BCE, taux manuels en secours).
 
+## Captures
+
+<p align="center"><img src="captures/accueil-clair.png" alt="Accueil : cartes en stock par famille, meilleur prix converti" width="100%"></p>
+
+<table>
+<tr><td width="50%"><img src="captures/revendeurs.png" alt="Revendeurs"></td><td width="50%"><img src="captures/cartes.png" alt="Cartes suivies"></td></tr>
+<tr><td align="center">Revendeurs : état, accès, 24 derniers passages, score</td><td align="center">Cartes suivies : familles, modèles, revendeurs</td></tr>
+<tr><td width="50%"><img src="captures/reseau.png" alt="Réseau et accès"></td><td width="50%"><img src="captures/alertes.png" alt="Alertes"></td></tr>
+<tr><td align="center">Réseau et accès : échelle direct, proxy, VPN, FlareSolverr</td><td align="center">Alertes : 12 canaux, règles, flux RSS</td></tr>
+<tr><td width="50%"><img src="captures/accueil-sombre.png" alt="Accueil en thème sombre"></td><td width="50%" align="center"><img src="captures/telephone.png" alt="Accueil sur téléphone" width="45%"></td></tr>
+<tr><td align="center">Thème sombre</td><td align="center">Sur téléphone</td></tr>
+</table>
+
+Instance de démonstration : 40 revendeurs relus sur leurs pages du 11/12/2026, prix et stocks de ce jour-là, avec les
+mots d'exclusion conseillés.
+
 ## Installation avec Docker, en 5 minutes
 
 Il faut Docker et Docker Compose (v2 ou plus récent).
@@ -36,7 +52,7 @@ docker compose up -d --build
 
 **Sans rien construire** : une image prête est publiée à chaque version sur `ghcr.io/theworms/pipistrelle`, pour PC
 (amd64) et Raspberry Pi (arm64). Dans `.env`, décommenter `PIPISTRELLE_IMAGE=ghcr.io/theworms/pipistrelle:latest` (ou
-viser une version précise, `:1.12.3`), puis lancer `docker compose pull pipistrelle && docker compose up -d` au lieu de
+viser une version précise, `:1.13.0`), puis lancer `docker compose pull pipistrelle && docker compose up -d` au lieu de
 la dernière ligne.
 
 Ouvrir `http://<serveur>:8080`. Au premier démarrage, Pipistrelle crée sa base dans `data/`, y importe `config.toml`
@@ -123,9 +139,10 @@ espagnol, suédois et japonais), avec le même aperçu avant de confirmer.
   `scripts/catalogue-cartes.py` (variantes d'écriture : tiret ou espace, « + » ou « plus », « 2W » ou « 2 W ») ; les
   codes déjà en place (PI5, CM4, OPI5, ROCK5…) sont gardés, les fiches existantes restent rangées. Un onglet de famille
   n'apparaît dans la vue publique que si elle a des fiches.
-- `pipistrelle/donnees/revendeurs-conseilles*.toml` : 123 revendeurs de 34 pays qui ont passé le diagnostic de
-  l'assistant, lus sur une page réelle (cartes reconnues, prix, stock) en respectant robots.txt ; ceux hors d'Europe
-  sont importés désactivés. Un revendeur peut suivre plusieurs rayons (`urls`) ; ceux dont le rayon n'a pas de
+- `pipistrelle/donnees/revendeurs-conseilles*.toml` : 141 revendeurs de 36 pays, dont tous ceux que suivait rpilocator.
+  Ceux dont une page réelle a été lue (cartes reconnues, prix, stock, robots.txt respecté) sont activés ; les autres
+  sont importés désactivés, avec la raison : hors d'Europe, défi Cloudflare ou page rendue en JavaScript (à essayer par
+  FlareSolverr), lecture à finir dans l'assistant. Un revendeur peut suivre plusieurs rayons (`urls`) ; ceux dont le rayon n'a pas de
   catalogue lisible sont lus par leur liste de produits (adaptateur `liste`).
 
 Ces fichiers sont livrés avec Pipistrelle et **ajoutés d'office au démarrage, une seule fois** (journal : « Catalogue des

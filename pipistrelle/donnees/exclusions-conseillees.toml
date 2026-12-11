@@ -36,4 +36,8 @@ exclusions = [
   # relevés le 11/12/2026 en relisant 14 981 titres avec la règle plus fine de la 1.9.0 (cartes d'extension, lots)
   "cape", "bridge board", "sada", "pachet", "alimentator", "carcasă", "cablu", "プロトタイプ",
   "zestaw", "hub",                                                   # lot (polonais), concentrateur USB
+  # relevés le 11/12/2026 en préparant les captures du README (accessoires restés en tête des prix)
+  "virtalähde", "kotelo",                                            # finnois (alimentation, boîtier)
+  "dėklas", "korpusas", "adapteris",                                 # lituanien (étui, boîtier, adaptateur)
+  "caixa", "male header", "pitray",                                  # portugais (boîtier), connecteur, support CM4
 ]

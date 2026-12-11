@@ -167,7 +167,9 @@ def test_catalogue_from_base_follows_mockup_rule(db):
     db.x("INSERT INTO exclusions(mot) VALUES('nvme')")
     db.toucher_catalogue()
     cat = Catalogue.depuis_base(db)
-    assert cat.classer("Raspberry Pi 500+").code == "PI5" and cat.classer("NVMe Base for Raspberry Pi 5").etat == "x"
+    # Pi 500 désactivé : « Raspberry Pi 500+ » est à classer (avant la 1.12.4, « pi 5 » trouvé dans « pi 500 »
+    # le rangeait en Pi 5)
+    assert cat.classer("Raspberry Pi 500+").etat == "?" and cat.classer("NVMe Base for Raspberry Pi 5").etat == "x"
 
 
 def test_developer_kits_and_keywords_holding_an_excluded_word():

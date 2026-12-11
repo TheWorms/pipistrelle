@@ -31,7 +31,7 @@ fam("rpi", "Raspberry Pi", "#c51a4a", "PI", [], [
     "PIZERO=Pi Zero|pi zero|raspberry pi zero|raspberry pi zero v1.3",
     "PIZEROW=Pi Zero W|pi zero w|raspberry pi zero w",
     "PIZEROWH=Pi Zero WH|pi zero wh|raspberry pi zero wh",
-    "PIZERO2=Pi Zero 2 W|pi zero 2|raspberry pi zero 2 w|pi zero 2w|pi zero 2 wh",
+    "PIZERO2=Pi Zero 2 W|pi zero 2|raspberry pi zero 2 w|pi zero 2w|pi zero 2 wh|raspberry pi zero 2|raspberry pi zero 2w|raspberry pi zero 2 wh",
     "PI400=Pi 400|raspberry pi 400",
     "PI500=Pi 500|raspberry pi 500",
     "PI500P=Pi 500+|raspberry pi 500+|raspberry pi 500 plus",

@@ -45,3 +45,13 @@ def test_image_choice_in_env_keeps_the_local_build_by_default():
     exemple = lire(".env.example")
     assert "# PIPISTRELLE_IMAGE=ghcr.io/theworms/pipistrelle:latest" in exemple
     assert not re.search(r"^PIPISTRELLE_IMAGE=", exemple, re.M)            # commentée : rien ne change sans le vouloir
+
+
+def test_screenshots_in_both_readmes_exist_and_are_all_used():
+    fichiers = sorted(f for f in os.listdir(os.path.join(ROOT, "captures")) if f.endswith(".png"))
+    for nom in ("README.md", "README.en.md"):
+        cites = sorted(set(re.findall(r'src="captures/([\w-]+\.png)"', lire(nom))))
+        assert cites == fichiers, nom
+    for f in fichiers:                                                     # de vraies images PNG, pas trop lourdes
+        brut = open(os.path.join(ROOT, "captures", f), "rb").read()
+        assert brut[:8] == b"\x89PNG\r\n\x1a\n" and len(brut) < 600_000, f

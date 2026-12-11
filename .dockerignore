@@ -4,6 +4,7 @@
 data
 tests
 docs
+captures
 **/__pycache__
 .pytest_cache
 sources.toml

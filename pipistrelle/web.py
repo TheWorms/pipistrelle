@@ -44,7 +44,7 @@ PAYS = {"FR": "France", "UK": "Royaume-Uni", "DE": "Allemagne", "IT": "Italie", 
         "RO": "Roumanie", "GR": "Grèce", "TR": "Turquie", "IN": "Inde", "JP": "Japon", "KR": "Corée du Sud",
         "TW": "Taïwan", "HK": "Hong Kong", "MY": "Malaisie", "SG": "Singapour", "ZA": "Afrique du Sud",
         "BG": "Bulgarie", "HR": "Croatie", "SI": "Slovénie", "LT": "Lituanie", "LV": "Lettonie", "EE": "Estonie",
-        "RS": "Serbie", "IS": "Islande", "MT": "Malte", "CY": "Chypre"}
+        "RS": "Serbie", "IS": "Islande", "MT": "Malte", "CY": "Chypre", "MX": "Mexique"}
 RESULTATS = {"direct": "o", "repare": "f", "partiel": "w", "echec": "k"}
 
 

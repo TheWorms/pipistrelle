@@ -98,3 +98,40 @@ def test_carrier_board_is_filed_under_its_own_model_not_the_board_it_hosts(catal
     # le nom de la carte placé avant « for » : c'est bien le produit
     avant = base.classer("NVIDIA Jetson Orin Nano Developer Kit for robotics")
     assert avant.code and not avant.exclu
+
+
+@pytest.mark.parametrize("titre,attendu", [
+    # le dernier mot du mot-clé ne s'allonge pas en « with / without » (11/12/2026 : Pico sans connecteurs en Pico W)
+    ("Raspberry Pi Pico without Headers", "PICO"),
+    ("Raspberry Pi Pico without pins", "PICO"),
+    ("Raspberry Pi Pico with Headers (Official)", "PICO"),
+    ("Raspberry Pi Pico 2 with Headers", "PICO2"),
+    ("Raspberry Pi Pico 2 with RP2350 Chip", "PICO2"),
+    # les suffixes de modèle restent la même carte
+    ("Raspberry Pi Pico W", "PICOW"),
+    ("Raspberry Pi Pico Wireless with Headers", "PICOW"),
+    ("Raspberry Pi Pico 2 WH (with headers)", "PICO2W"),
+    ("Raspberry Pi Zero 2 WH (with header)", "PIZERO2"),
+    ("Raspberry Pi 5用ケース", None),                   # japonais : le nom collé à « 用 » reste lu (carte d'accueil)
+    # un mot-clé ne commence pas au milieu d'un mot
+    ("Official Arduino VENTUNO Q ABX00181", "?"),
+    ("Seeed Studio GrovePi Zero (GrovePi0) - 114020001", "?"),
+    # un chiffre ne se colle pas à un autre chiffre
+    ("Raspberry Pi 40pin GPIO - Labelled Pins Male 15cm", "?"),
+    ("Raspberry Pi - 32 GB Memory Card w/NOOBS", "?"),
+    ("ESP32-C61", "?"),
+    # « Modell » (allemand), « Modèle », « Modelo » se lisent « model »
+    ("Raspberry Pi 3 Modell A+", "PI3AP"),
+    ("Raspberry Pi 3 modèle B+", "PI3BP"),
+    ("Raspberry Pi 4 Modelo B 4GB RAM", "PI4"),
+    # le dernier mot du mot-clé commence par un chiffre (« 4b ») : plus d'erreur interne (relecture Mauser, 11/12/2026)
+    ("Raspberry Pi 4Bxyz 4GB", "PI4"),
+    ("Raspberry Pi 4B Kit-Starter", "x"),
+])
+def test_keywords_do_not_cut_words(catalogues, titre, attendu):
+    _base, avec = catalogues
+    v = avec.classer(titre)
+    if attendu is None:
+        assert v.etat == "x" and v.accueil
+    else:
+        assert v.etat == attendu, (titre, v)

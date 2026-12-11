@@ -77,11 +77,43 @@ class Verdict:
         return "x" if self.exclu else (self.code or "?")
 
 
+_UNE_LETTRE = re.compile(rf"[{_LETTRE}]")
+_MOT = re.compile(rf"[{_LETTRE}]+")
+# Mots qui prolongent à tort la dernière lettre d'un mot-clé : « Pico w|ithout Headers » n'est pas un Pico W. Les
+# suffixes de modèle (« WH », « WHC », « Wifi », « Wireless ») restent acceptés : ils désignent bien la même carte.
+_FAUX_PROLONGEMENTS = {"with", "without", "within"}
+
+
+def trouver(t: str, kw: str) -> int:
+    """Position du mot-clé kw dans le titre normalisé t, -1 si absent. Le mot-clé ne commence pas au milieu d'un
+    mot (« uno q » n'est pas dans « ventuno q », « pi zero » pas dans « grovepi zero ») et sa dernière lettre ne
+    s'allonge pas en « with » / « without » (11/12/2026 : des Pico sans connecteurs rangés en Pico W). Un chiffre ne
+    se colle pas à un autre chiffre : « pi 4 » n'est pas dans « pi 40 pin » (une nappe GPIO rangée en Pi 4)."""
+    debut, fin = bool(_UNE_LETTRE.match(kw[:1])), bool(_UNE_LETTRE.match(kw[-1:]))
+    # début des lettres qui finissent le mot-clé (« w » de « pico w », « b » de « pi 4b ») : c'est ce mot-là, prolongé
+    # dans le titre, qui ne doit pas devenir « with » / « without »
+    queue = re.search(rf"[{_LETTRE}]+$", kw)
+    dernier = queue.start() if queue else len(kw)
+    i = t.find(kw)
+    while i >= 0:
+        avant, apres = t[i - 1:i], t[i + len(kw):i + len(kw) + 1]
+        colle_avant = (debut and _UNE_LETTRE.match(avant)) or (kw[:1].isdigit() and avant.isdigit())
+        mot = _MOT.match(t, i + dernier) if fin else None
+        prolonge = (fin and _UNE_LETTRE.match(apres) and mot is not None and mot.group() in _FAUX_PROLONGEMENTS) \
+            or (kw[-1:].isdigit() and apres.isdigit())
+        if not colle_avant and not prolonge:
+            return i
+        i = t.find(kw, i + 1)
+    return -1
+
+
 def normaliser(texte: str) -> str:
     t = (texte or "").replace("®", " ").replace("™", " ")
     t = re.sub(r"[‐-―−]", "-", t)
     t = re.sub(r"\s+-+\s+", " ", t)          # « Thing Plus - ESP32 » se lit comme « Thing Plus ESP32 »
-    return " ".join(t.lower().split())
+    t = " ".join(t.lower().split())
+    # « Modell A+ » (allemand), « Modèle B » (français), « Modelo B » : le mot-clé dit « model »
+    return re.sub(r"(?<![a-zà-ÿ])(?:modell|mod[eè]le|modelo)(?![a-zà-ÿ])", "model", t)
 
 
 # « Developer Kit », « Development Kit », « DevKit » : c'est la carte elle-même (Jetson, ESP32, M5Stack…),
@@ -162,7 +194,7 @@ class Catalogue:
         accueil: Optional[tuple] = None                   # idem pour une carte seulement citée comme carte d'accueil
         for code, mots in self.modeles:
             for kw in mots:
-                i = t.find(kw)
+                i = trouver(t, kw)
                 if i < 0:
                     continue
                 if i < borne and not (yo >= 0 and i < yo):

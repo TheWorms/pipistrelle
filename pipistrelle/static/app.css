@@ -37,9 +37,10 @@ tr.cl:hover>td,tr.cl:focus-visible>td{background:color-mix(in srgb,var(--ac) 7%,
 tr.cl:hover>td:first-child,tr.cl:focus-visible>td:first-child{box-shadow:inset 3px 0 0 var(--ac)}
 tr.cl.in:hover>td,tr.cl.in:focus-visible>td{background:color-mix(in srgb,var(--ok) 20%,var(--bg))}tr.cl.in:hover>td:first-child,tr.cl.in:focus-visible>td:first-child{box-shadow:inset 3px 0 0 var(--ok)}
 tr.cl:focus-visible{outline:none}
-.go{display:inline-block;margin-left:6px;color:var(--ac);opacity:0;transform:translateX(-4px);transition:opacity .15s,transform .15s}tr.cl:hover .go,tr.cl:focus-visible .go{opacity:1;transform:none}
+/* la flèche ne prend pas de place : un nom long (« AAEON eShop ») ne passe plus à la ligne pour elle */
+.go{display:inline-block;width:0;white-space:nowrap;color:var(--ac);opacity:0;transform:translateX(2px);transition:opacity .15s,transform .15s}tr.cl:hover .go,tr.cl:focus-visible .go{opacity:1;transform:translateX(6px)}
 tr.cl.in .go{color:var(--ok)}
-@media(hover:none){.go{opacity:.6;transform:none}}
+@media(hover:none){.go{opacity:.6;transform:translateX(6px)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:820px){.form{grid-template-columns:1fr}}
 @media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--ln)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mu);font-size:13px;flex:none}.stack td.full{display:block}.stack td.full::before{content:none}.stack tr.cl:hover>td:first-child{box-shadow:none}.stack tr.cl:hover{box-shadow:inset 3px 0 0 var(--ac)}}

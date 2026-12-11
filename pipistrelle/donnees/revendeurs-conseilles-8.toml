@@ -1,0 +1,181 @@
+# Les revendeurs que suivait rpilocator.com et qui manquaient encore (11/12/2026, passe 14) : 36 revendeurs dans son
+# menu, 18 déjà livrés avec Pipistrelle, 18 ici. Même politesse que les passes précédentes (10 requêtes au plus par
+# site, robots.txt respecté) ; pages relues hors ligne quand elles avaient déjà été gardées. Ajoutés d'office au
+# démarrage, une seule fois. Activés seulement quand leur rayon a été lu en direct (cartes, prix et stock) ; les
+# autres sont importés désactivés, avec la raison : hors d'Europe, défi Cloudflare ou rayon rendu en JavaScript
+# (à essayer par l'échelon FlareSolverr : « Tester » dans Administration → Revendeurs), ou lecture à finir dans
+# l'assistant.
+
+# ------------------------------------------------------------------ lus en direct le 11/12/2026 : activés
+[[source]]
+vendor = "Pi-Shop.ch"          # 200 vignettes en une page : Raspberry Pi 46, Seeed Studio 2, Waveshare 2, Luckfox 1
+country = "CH"                 # (23 en stock), prix en francs suisses
+adapter = "liste"
+url = "https://www.pi-shop.ch/raspberry-pi"
+currency = "CHF"
+intervalle = 900
+
+[[source]]
+vendor = "Reichelt"            # rayon « Raspberry Pi » : NVIDIA Jetson 7, BeagleBoard 3 (6 en stock) ; les cartes
+country = "DE"                 # Raspberry Pi elles-mêmes sont sur d'autres pages du rayon
+adapter = "liste"
+url = "https://www.reichelt.de/de/de/shop/kategorie/raspberry_pi-8242"
+currency = "EUR"
+intervalle = 900
+
+# ------------------------------------------------------------------ lus en direct, hors d'Europe : désactivés
+[[source]]
+vendor = "Thingbits"           # page de la marque : Raspberry Pi 8 (Pi 4, Pi 5, Pi 3 B+…), 4 en stock, prix en roupies
+country = "IN"
+adapter = "liste"
+url = "https://www.thingbits.in/t/brands/raspberry-pi"
+currency = "INR"
+intervalle = 1800
+actif = false
+
+# ------------------------------------------------------------------ lecture partielle : désactivés, à finir dans l'assistant
+[[source]]
+vendor = "Robert Mauser"       # 23 vignettes, 3 cartes reconnues ; le stock est derrière un bouton « Ver stock » :
+country = "PT"                 # les vignettes ne le disent pas
+adapter = "liste"
+url = "https://mauser.pt/raspberry-pi"
+currency = "EUR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Welectron"           # vignettes sans stock (seul un ruban marque les ruptures) : lisible avec
+country = "DE"                 # stock_defaut ; le rayon trié par prix commence par les adaptateurs
+adapter = "liste"
+url = "https://www.welectron.com/Raspberry-Pi"
+pages = 3
+stock_defaut = true
+currency = "EUR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "MC Hobby"            # pages lues lors d'une passe précédente, mais un prix aberrant (3,78 € pour une carte)
+country = "BE"
+adapter = "liste"
+url = "https://shop.mchobby.be/fr/177-raspberry-pi-5"
+currency = "EUR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Rasppishop"          # page lue lors d'une passe précédente, sans prix lisible
+country = "DE"
+adapter = "liste"
+url = "https://www.rasppishop.de/Boards_alt"
+currency = "EUR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "330ohms"             # Odoo : 53 produits lus sur le rayon Raspberry Pi 5, aucune carte reconnue (titres à
+country = "MX"                 # regarder dans l'assistant) ; hors d'Europe
+adapter = "liste"
+url = "https://www.330ohms.com/shop/category/raspberry-pi-raspberry-pi-5-2"
+currency = "MXN"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Jkollerup"           # WooCommerce dont l'API de la boutique répond 404 ; rayon des cartes à choisir
+country = "DK"
+adapter = "auto"
+url = "https://jkollerup.dk/"
+currency = "DKK"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "RaspberryStore"      # ne répondait pas le 11/12/2026
+country = "NL"
+adapter = "auto"
+url = "https://www.raspberrystore.nl/"
+currency = "EUR"
+intervalle = 1800
+actif = false
+
+# ------------------------------------------------------------------ défi Cloudflare ou rayon rendu en JavaScript : par FlareSolverr
+[[source]]
+vendor = "Yadom"               # défi Cloudflare dès l'accueil
+country = "FR"
+adapter = "liste"
+url = "https://www.yadom.fr/en/shop/category/raspberry-pi-raspberry-pi-boards-5"
+fetch = "flaresolverr"
+currency = "EUR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Rapid"               # rayons rendus en JavaScript
+country = "UK"
+adapter = "liste"
+url = "https://www.rapidonline.com/brands/raspberry-pi"
+fetch = "flaresolverr"
+currency = "GBP"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Seeed Studio"        # rayon rendu en JavaScript ; hors d'Europe
+country = "CN"
+adapter = "liste"
+url = "https://www.seeedstudio.com/raspberry-pi"
+fetch = "flaresolverr"
+currency = "USD"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "SAMM Market"         # rayon rendu en JavaScript ; prix en livres turques
+country = "TR"
+adapter = "liste"
+url = "https://market.samm.com/raspberry-pi-5"
+fetch = "flaresolverr"
+currency = "TRY"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "PiShop South Africa" # rayon rendu en JavaScript ; hors d'Europe
+country = "ZA"
+adapter = "liste"
+url = "https://www.pishop.co.za/store/raspberry-pi"
+fetch = "flaresolverr"
+currency = "ZAR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Pi Australia"        # accès refusé (403) dès l'accueil ; hors d'Europe
+country = "AU"
+adapter = "liste"
+url = "https://piaustralia.com.au/collections/raspberry-pi"
+fetch = "flaresolverr"
+currency = "AUD"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Newark"              # rayons « Raspberry Pi Boards » rendus en JavaScript ; hors d'Europe
+country = "US"
+adapter = "liste"
+url = "https://www.newark.com/c/raspberry-pi/raspberry-pi-boards"
+fetch = "flaresolverr"
+currency = "USD"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Digi-Key"            # défi Cloudflare dès l'accueil ; rayon des ordinateurs monocartes, à confirmer ;
+country = "US"                 # hors d'Europe
+adapter = "liste"
+url = "https://www.digikey.com/en/products/filter/single-board-computers-sbcs/933"
+fetch = "flaresolverr"
+currency = "USD"
+intervalle = 1800
+actif = false

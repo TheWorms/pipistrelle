@@ -62,7 +62,7 @@ active = true
   [[famille.modele]]
   code = "PIZERO2"
   nom = "Pi Zero 2 W"
-  mots_cles = ["pi zero 2", "pi zero 2w", "pi zero 2 w", "pi zero 2 wh", "raspberry pi zero 2 w"]
+  mots_cles = ["pi zero 2", "pi zero 2w", "pi zero 2 w", "pi zero 2 wh", "raspberry pi zero 2", "raspberry pi zero 2w", "raspberry pi zero 2 w", "raspberry pi zero 2 wh"]
 
   [[famille.modele]]
   code = "PI400"

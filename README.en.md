@@ -25,6 +25,22 @@ resellers (`pipistrelle/candidates.toml`) starts from the ones rpilocator tracke
   as soon as possible.
 - **Prices converted** into the chosen currency (daily ECB rates, manual rates as a fallback).
 
+## Screenshots
+
+<p align="center"><img src="captures/accueil-clair.png" alt="Home: boards in stock by family, best converted price" width="100%"></p>
+
+<table>
+<tr><td width="50%"><img src="captures/revendeurs.png" alt="Resellers"></td><td width="50%"><img src="captures/cartes.png" alt="Tracked boards"></td></tr>
+<tr><td align="center">Resellers: state, access, last 24 checks, score</td><td align="center">Tracked boards: families, models, resellers</td></tr>
+<tr><td width="50%"><img src="captures/reseau.png" alt="Network and access"></td><td width="50%"><img src="captures/alertes.png" alt="Alerts"></td></tr>
+<tr><td align="center">Network and access: direct, proxy, VPN, FlareSolverr ladder</td><td align="center">Alerts: 12 channels, rules, RSS feeds</td></tr>
+<tr><td width="50%"><img src="captures/accueil-sombre.png" alt="Home in dark theme"></td><td width="50%" align="center"><img src="captures/telephone.png" alt="Home on a phone" width="45%"></td></tr>
+<tr><td align="center">Dark theme</td><td align="center">On a phone</td></tr>
+</table>
+
+Demo instance: 40 resellers read from their pages of 11 December 2026, with that day's prices and stock, and the
+recommended exclusion words.
+
 ## Install with Docker, in 5 minutes
 
 You need Docker and Docker Compose (v2 or later).
@@ -39,7 +55,7 @@ docker compose up -d --build
 
 **Without building anything**: a ready-made image is published for each version on `ghcr.io/theworms/pipistrelle`,
 for PCs (amd64) and Raspberry Pi (arm64). In `.env`, uncomment `PIPISTRELLE_IMAGE=ghcr.io/theworms/pipistrelle:latest`
-(or pin a version, `:1.12.3`), then run `docker compose pull pipistrelle && docker compose up -d` instead of the last
+(or pin a version, `:1.13.0`), then run `docker compose pull pipistrelle && docker compose up -d` instead of the last
 line.
 
 Open `http://<server>:8080`. On first start, Pipistrelle creates its database in `data/`, imports `config.toml`
@@ -130,9 +146,10 @@ and Japanese), with the same preview before confirming.
   Built by `scripts/catalogue-cartes.py` (spelling variants: hyphen or space, "+" or "plus", "2W" or "2 W"); codes
   already in place (PI5, CM4, OPI5, ROCK5…) are kept, and existing listings stay sorted. A family tab only appears in
   the public view once it has listings.
-- `pipistrelle/donnees/revendeurs-conseilles*.toml`: 123 resellers from 34 countries that passed the wizard's
-  diagnosis, read on a real page (boards recognised, price, stock) while respecting robots.txt; those outside Europe
-  are imported disabled. A reseller can follow several shelves (`urls`); those whose shelf has no readable catalogue
+- `pipistrelle/donnees/revendeurs-conseilles*.toml`: 141 resellers from 36 countries, including every reseller
+  rpilocator tracked. Those whose real page was read (boards recognised, price, stock, robots.txt respected) are
+  enabled; the others are imported disabled, with the reason: outside Europe, Cloudflare challenge or page rendered by
+  JavaScript (to try through FlareSolverr), reading to finish in the wizard. A reseller can follow several shelves (`urls`); those whose shelf has no readable catalogue
   are read from their product list (`liste` adapter).
 
 These files ship with Pipistrelle and are **added automatically on start, once** (log: "Catalogue des cartes ajouté",
