@@ -1,0 +1,110 @@
+# pipistrelle — configuration prête à l'emploi.
+# [[source]]  = un catalogue revendeur : tous les modèles de Pi sont détectés automatiquement.
+# [[listing]] = une page produit précise (pour les boutiques sans catalogue lisible).
+
+[server]
+host = "0.0.0.0"
+port = 8080
+db   = "data/pipistrelle.db"
+
+[scan]
+interval   = 300     # secondes entre deux passages sur un même revendeur
+jitter     = 60
+host_delay = 3
+flaresolverr_url = ""   # ex. "http://localhost:8191/v1" (voir README, sites sous Cloudflare)
+
+[notify]
+notify_initial   = false
+ntfy_url         = ""    # ex. "https://ntfy.sh/un-sujet-secret"
+telegram_token   = ""
+telegram_chat_id = ""
+webhook_url      = ""
+products  = []           # ex. ["PI5", "CM5"] ; vide = tout
+countries = []
+vendors   = []
+
+# ----------------------------------------------------------- catalogues vérifiés
+# Lecture JSON confirmée le 10/12/2026 (hors de ton réseau : à confirmer avec `scan`).
+
+[[source]]
+vendor   = "Pimoroni"
+country  = "UK"
+adapter  = "shopify_collection"
+url      = "https://shop.pimoroni.com/collections/raspberry-pi"
+currency = "GBP"
+
+[[source]]
+vendor   = "pi3g (buyzero)"
+country  = "DE"
+adapter  = "shopify_collection"
+url      = "https://buyzero.de/collections/boards-kits"
+currency = "EUR"
+
+[[source]]
+vendor   = "Elektor"
+country  = "NL"
+adapter  = "shopify_collection"
+url      = "https://www.elektor.com/collections/raspberry-pi-boards"
+currency = "EUR"
+
+[[source]]
+vendor  = "Melopero"
+country = "IT"
+adapter = "woocommerce"
+url     = "https://www.melopero.com/"
+
+# The Pi Hut : catalogue lisible, mais ton IP reçoit un défi Cloudflare.
+# À activer une fois FlareSolverr lancé et flaresolverr_url renseigné.
+# [[source]]
+# vendor   = "The Pi Hut"
+# country  = "UK"
+# adapter  = "shopify_collection"
+# url      = "https://thepihut.com/collections/raspberry-pi-boards"
+# currency = "GBP"
+# fetch    = "flaresolverr"
+
+# Argon 40 : catalogue Shopify lisible (vérifié le 10/12/2026).
+[[source]]
+vendor   = "Argon 40"
+country  = "CN"
+adapter  = "shopify_collection"
+url      = "https://argon40.com/collections/raspberry-pi-boards"
+currency = "USD"
+
+# Kubii (PrestaShop) : lit la page catégorie, puis chaque page produit et ses variantes de RAM.
+[[source]]
+vendor  = "Kubii"
+country = "FR"
+adapter = "html"
+url     = "https://www.kubii.com/fr/197-kits-raspberry-pi"
+pages   = 3
+
+# Les autres revendeurs de rpilocator : lancer `python -m pipistrelle probe`.
+# Ceux qui répondent depuis ton réseau sont ajoutés dans sources.toml (chargé automatiquement).
+
+# ------------------------------------------------------------ revendeurs français
+# Lecture HTML (page catégorie puis pages produit) : non vérifiée depuis ton réseau.
+[[source]]
+vendor  = "Letmeknow"
+country = "FR"
+adapter = "html"
+url     = "https://letmeknow.fr/fr/18-cartes-officielles"
+
+[[source]]
+vendor  = "Gotronic"
+country = "FR"
+adapter = "html"
+url     = "https://www.gotronic.fr/cat-cartes-et-kits-pi5.htm"
+urls    = ["https://www.gotronic.fr/cat-cartes-et-kits-pi5.htm", "https://www.gotronic.fr/cat-cartes-et-kits.htm", "https://www.gotronic.fr/cat-cartes-et-kits-2111.htm"]
+
+[[source]]
+vendor  = "LDLC"
+country = "FR"
+adapter = "html"
+url     = "https://www.ldlc.com/informatique/raspberry-pi/carte-raspberry-pi/c7707/"
+
+[[source]]
+vendor  = "Semageek"
+country = "FR"
+adapter = "html"
+url     = "https://boutique.semageek.com/fr/48-cartes-raspberry-pi"

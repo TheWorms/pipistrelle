@@ -1,0 +1,3416 @@
+# Catalogue des cartes suivies : familles, modèles et mots-clés. Ajouté d'office au démarrage (une fois),
+# réimportable par Réglages → Importer… Fabriqué par scripts/catalogue-cartes.py ; l'import ajoute ou met à
+# jour, sans rien retirer.
+# Le mot-clé le plus long trouvé dans le titre d'un produit l'emporte ; un mot d'exclusion l'écarte.
+
+[[famille]]
+cle = "rpi"
+nom = "Raspberry Pi"
+couleur = "#c51a4a"
+active = true
+
+  [[famille.modele]]
+  code = "PI5"
+  nom = "Pi 5"
+  mots_cles = ["raspberry pi 5"]
+
+  [[famille.modele]]
+  code = "PI4"
+  nom = "Pi 4 Model B"
+  mots_cles = ["raspberry pi 4", "raspberry pi 4b", "raspberry pi 4 b", "raspberry pi 4 model b"]
+
+  [[famille.modele]]
+  code = "PI3BP"
+  nom = "Pi 3 Model B+"
+  mots_cles = ["raspberry pi 3b+", "raspberry pi 3 b+", "raspberry pi 3bplus", "raspberry pi 3 bplus", "raspberry pi 3b plus", "raspberry pi 3 b plus", "raspberry pi 3 model b+", "raspberry pi 3 model bplus", "raspberry pi 3 model b plus"]
+
+  [[famille.modele]]
+  code = "PI3AP"
+  nom = "Pi 3 Model A+"
+  mots_cles = ["raspberry pi 3a+", "raspberry pi 3 a+", "raspberry pi 3aplus", "raspberry pi 3 aplus", "raspberry pi 3a plus", "raspberry pi 3 a plus", "raspberry pi 3 model a+", "raspberry pi 3 model aplus", "raspberry pi 3 model a plus"]
+
+  [[famille.modele]]
+  code = "PI3"
+  nom = "Pi 3 Model B"
+  mots_cles = ["raspberry pi 3", "raspberry pi 3b", "raspberry pi 3 b", "raspberry pi 3 model b"]
+
+  [[famille.modele]]
+  code = "PI2"
+  nom = "Pi 2 Model B"
+  mots_cles = ["raspberry pi 2", "raspberry pi 2 model b"]
+
+  [[famille.modele]]
+  code = "PI1BP"
+  nom = "Pi 1 Model B+"
+  mots_cles = ["raspberry pi 1 b+", "raspberry pi 1 bplus", "raspberry pi 1 b plus", "raspberry pi model b+", "raspberry pi 1 model b+", "raspberry pi model bplus", "raspberry pi model b plus", "raspberry pi 1 model bplus", "raspberry pi 1 model b plus"]
+
+  [[famille.modele]]
+  code = "PIZERO"
+  nom = "Pi Zero"
+  mots_cles = ["pi zero", "raspberry pi zero", "raspberry pi zero v1.3"]
+
+  [[famille.modele]]
+  code = "PIZEROW"
+  nom = "Pi Zero W"
+  mots_cles = ["pi zero w", "raspberry pi zero w"]
+
+  [[famille.modele]]
+  code = "PIZEROWH"
+  nom = "Pi Zero WH"
+  mots_cles = ["pi zero wh", "raspberry pi zero wh"]
+
+  [[famille.modele]]
+  code = "PIZERO2"
+  nom = "Pi Zero 2 W"
+  mots_cles = ["pi zero 2", "pi zero 2w", "pi zero 2 w", "pi zero 2 wh", "raspberry pi zero 2 w"]
+
+  [[famille.modele]]
+  code = "PI400"
+  nom = "Pi 400"
+  mots_cles = ["raspberry pi 400"]
+
+  [[famille.modele]]
+  code = "PI500"
+  nom = "Pi 500"
+  mots_cles = ["raspberry pi 500"]
+
+  [[famille.modele]]
+  code = "PI500P"
+  nom = "Pi 500+"
+  mots_cles = ["raspberry pi 500+", "raspberry pi 500plus", "raspberry pi 500 plus"]
+
+  [[famille.modele]]
+  code = "CM1"
+  nom = "Compute Module 1"
+  mots_cles = ["compute module 1", "raspberry pi cm1"]
+
+  [[famille.modele]]
+  code = "CM3"
+  nom = "Compute Module 3"
+  mots_cles = ["compute module 3", "raspberry pi cm3"]
+
+  [[famille.modele]]
+  code = "CM3P"
+  nom = "Compute Module 3+"
+  mots_cles = ["compute module 3+", "raspberry pi cm3+", "compute module 3plus", "raspberry pi cm3plus", "compute module 3 plus", "raspberry pi cm3 plus"]
+
+  [[famille.modele]]
+  code = "CM4"
+  nom = "Compute Module 4"
+  mots_cles = ["compute module 4"]
+
+  [[famille.modele]]
+  code = "CM4S"
+  nom = "Compute Module 4S"
+  mots_cles = ["cm4s", "compute module 4s"]
+
+  [[famille.modele]]
+  code = "CM5"
+  nom = "Compute Module 5"
+  mots_cles = ["compute module 5"]
+
+  [[famille.modele]]
+  code = "PICO"
+  nom = "Pico"
+  mots_cles = ["raspberry pi pico"]
+
+  [[famille.modele]]
+  code = "PICOH"
+  nom = "Pico H"
+  mots_cles = ["raspberry pi pico h"]
+
+  [[famille.modele]]
+  code = "PICOW"
+  nom = "Pico W"
+  mots_cles = ["raspberry pi pico w"]
+
+  [[famille.modele]]
+  code = "PICOWH"
+  nom = "Pico WH"
+  mots_cles = ["raspberry pi pico wh"]
+
+  [[famille.modele]]
+  code = "PICO2"
+  nom = "Pico 2"
+  mots_cles = ["raspberry pi pico 2"]
+
+  [[famille.modele]]
+  code = "PICO2W"
+  nom = "Pico 2 W"
+  mots_cles = ["raspberry pi pico 2w", "raspberry pi pico 2 w"]
+
+[[famille]]
+cle = "opi"
+nom = "Orange Pi"
+couleur = "#f08a00"
+active = true
+
+  [[famille.modele]]
+  code = "OPI5"
+  nom = "Orange Pi 5"
+  mots_cles = ["orangepi 5", "orange pi 5"]
+
+  [[famille.modele]]
+  code = "OPI5B"
+  nom = "Orange Pi 5B"
+  mots_cles = ["orangepi 5b", "orange pi 5b", "orangepi 5 b", "orange pi 5 b"]
+
+  [[famille.modele]]
+  code = "OPI5PLUS"
+  nom = "Orange Pi 5 Plus"
+  mots_cles = ["orangepi 5+", "orange pi 5+", "orangepi 5 plus", "orange pi 5 plus"]
+
+  [[famille.modele]]
+  code = "OPI5PRO"
+  nom = "Orange Pi 5 Pro"
+  mots_cles = ["orangepi 5 pro", "orange pi 5 pro"]
+
+  [[famille.modele]]
+  code = "OPI5MAX"
+  nom = "Orange Pi 5 Max"
+  mots_cles = ["orangepi 5 max", "orange pi 5 max"]
+
+  [[famille.modele]]
+  code = "OPI5ULTRA"
+  nom = "Orange Pi 5 Ultra"
+  mots_cles = ["orangepi 5 ultra", "orange pi 5 ultra"]
+
+  [[famille.modele]]
+  code = "OPI4"
+  nom = "Orange Pi 4"
+  mots_cles = ["orangepi 4", "orange pi 4"]
+
+  [[famille.modele]]
+  code = "OPI4B"
+  nom = "Orange Pi 4B"
+  mots_cles = ["orangepi 4b", "orange pi 4b", "orangepi 4 b", "orange pi 4 b"]
+
+  [[famille.modele]]
+  code = "OPI4LTS"
+  nom = "Orange Pi 4 LTS"
+  mots_cles = ["orangepi 4 lts", "orange pi 4 lts"]
+
+  [[famille.modele]]
+  code = "OPI3"
+  nom = "Orange Pi 3"
+  mots_cles = ["orangepi 3", "orange pi 3"]
+
+  [[famille.modele]]
+  code = "OPI3LTS"
+  nom = "Orange Pi 3 LTS"
+  mots_cles = ["orangepi 3 lts", "orange pi 3 lts"]
+
+  [[famille.modele]]
+  code = "OPI3B"
+  nom = "Orange Pi 3B"
+  mots_cles = ["orangepi 3b", "orange pi 3b", "orangepi 3 b", "orange pi 3 b"]
+
+  [[famille.modele]]
+  code = "OPI3GIOTA"
+  nom = "Orange Pi 3G-IoT-A"
+  mots_cles = ["orangepi 3g iot a", "orangepi 3g-iot-a", "orange pi 3g iot a", "orange pi 3g-iot-a"]
+
+  [[famille.modele]]
+  code = "OPI2GIOT"
+  nom = "Orange Pi 2G-IoT"
+  mots_cles = ["orangepi 2g iot", "orangepi 2g-iot", "orange pi 2g iot", "orange pi 2g-iot"]
+
+  [[famille.modele]]
+  code = "OPIZERO"
+  nom = "Orange Pi Zero"
+  mots_cles = ["orangepi zero", "orange pi zero"]
+
+  [[famille.modele]]
+  code = "OPIZEROLTS"
+  nom = "Orange Pi Zero LTS"
+  mots_cles = ["orangepi zero lts", "orange pi zero lts"]
+
+  [[famille.modele]]
+  code = "OPIZERO2"
+  nom = "Orange Pi Zero 2"
+  mots_cles = ["orangepi zero 2", "orange pi zero 2"]
+
+  [[famille.modele]]
+  code = "OPIZERO2W"
+  nom = "Orange Pi Zero 2W"
+  mots_cles = ["orangepi zero 2w", "orange pi zero 2w", "orangepi zero 2 w", "orange pi zero 2 w"]
+
+  [[famille.modele]]
+  code = "OPIZ3"
+  nom = "Orange Pi Zero 3"
+  mots_cles = ["orangepi zero 3", "orange pi zero 3"]
+
+  [[famille.modele]]
+  code = "OPIZERO3W"
+  nom = "Orange Pi Zero 3W"
+  mots_cles = ["orangepi zero 3w", "orange pi zero 3w", "orangepi zero 3 w", "orange pi zero 3 w"]
+
+  [[famille.modele]]
+  code = "OPIONE"
+  nom = "Orange Pi One"
+  mots_cles = ["orangepi one", "orange pi one"]
+
+  [[famille.modele]]
+  code = "OPIONEPLUS"
+  nom = "Orange Pi One Plus"
+  mots_cles = ["orangepi one+", "orange pi one+", "orangepi one plus", "orange pi one plus"]
+
+  [[famille.modele]]
+  code = "OPIPC"
+  nom = "Orange Pi PC"
+  mots_cles = ["orangepi pc", "orange pi pc"]
+
+  [[famille.modele]]
+  code = "OPIPCPLUS"
+  nom = "Orange Pi PC Plus"
+  mots_cles = ["orangepi pc+", "orange pi pc+", "orangepi pc plus", "orange pi pc plus"]
+
+  [[famille.modele]]
+  code = "OPIPC2"
+  nom = "Orange Pi PC 2"
+  mots_cles = ["orangepi pc 2", "orange pi pc 2"]
+
+  [[famille.modele]]
+  code = "OPIPLUS2E"
+  nom = "Orange Pi Plus 2E"
+  mots_cles = ["orangepi plus 2e", "orange pi plus 2e"]
+
+  [[famille.modele]]
+  code = "OPIWIN"
+  nom = "Orange Pi Win"
+  mots_cles = ["orangepi win", "orange pi win"]
+
+  [[famille.modele]]
+  code = "OPIWINPLUS"
+  nom = "Orange Pi Win Plus"
+  mots_cles = ["orangepi win+", "orange pi win+", "orangepi win plus", "orange pi win plus"]
+
+  [[famille.modele]]
+  code = "OPIRK3399"
+  nom = "Orange Pi RK3399"
+  mots_cles = ["orangepi rk3399", "orange pi rk3399"]
+
+  [[famille.modele]]
+  code = "OPIRK3588S"
+  nom = "Orange Pi RK3588S"
+  mots_cles = ["orangepi rk3588s", "orange pi rk3588s"]
+
+  [[famille.modele]]
+  code = "OPIAIPRO"
+  nom = "Orange Pi AIpro"
+  mots_cles = ["orangepi aipro", "orange pi aipro"]
+
+  [[famille.modele]]
+  code = "OPIAIPRO20T"
+  nom = "Orange Pi AIpro 20T"
+  mots_cles = ["orangepi aipro 20t", "orange pi aipro 20t"]
+
+  [[famille.modele]]
+  code = "OPIRV"
+  nom = "Orange Pi RV"
+  mots_cles = ["orangepi rv", "orange pi rv"]
+
+  [[famille.modele]]
+  code = "OPIRV2"
+  nom = "Orange Pi RV2"
+  mots_cles = ["orangepi rv2", "orange pi rv2"]
+
+  [[famille.modele]]
+  code = "OPICM4"
+  nom = "Orange Pi CM4"
+  mots_cles = ["orangepi cm4", "orange pi cm4"]
+
+  [[famille.modele]]
+  code = "OPICM5"
+  nom = "Orange Pi CM5"
+  mots_cles = ["orangepi cm5", "orange pi cm5"]
+
+  [[famille.modele]]
+  code = "OPIR1"
+  nom = "Orange Pi R1"
+  mots_cles = ["orangepi r1", "orange pi r1"]
+
+  [[famille.modele]]
+  code = "OPIR1PLUS"
+  nom = "Orange Pi R1 Plus"
+  mots_cles = ["orangepi r1+", "orange pi r1+", "orangepi r1 plus", "orange pi r1 plus"]
+
+  [[famille.modele]]
+  code = "OPIR1PLUSLTS"
+  nom = "Orange Pi R1 Plus LTS"
+  mots_cles = ["orangepi r1 plus lts", "orange pi r1 plus lts"]
+
+  [[famille.modele]]
+  code = "OPIR2S"
+  nom = "Orange Pi R2S"
+  mots_cles = ["orangepi r2s", "orange pi r2s"]
+
+  [[famille.modele]]
+  code = "OPIR2PRO"
+  nom = "Orange Pi R2 Pro"
+  mots_cles = ["orangepi r2 pro", "orange pi r2 pro"]
+
+  [[famille.modele]]
+  code = "OPIR2SPLUS"
+  nom = "Orange Pi R2S Plus"
+  mots_cles = ["orangepi r2s+", "orange pi r2s+", "orangepi r2s plus", "orange pi r2s plus"]
+
+[[famille]]
+cle = "bpi"
+nom = "Banana Pi"
+couleur = "#e8c31c"
+active = true
+
+  [[famille.modele]]
+  code = "BPIM1"
+  nom = "BPI-M1"
+  mots_cles = ["bananapi m1", "banana pi m1", "bananapi bpi m1", "bananapi bpi-m1", "banana pi bpi m1", "banana pi bpi-m1"]
+
+  [[famille.modele]]
+  code = "BPIM1P"
+  nom = "BPI-M1+"
+  mots_cles = ["bpi m1+", "bpi-m1+", "bpi m1plus", "bpi-m1plus", "bpi m1 plus", "bpi-m1 plus", "bananapi m1+", "banana pi m1+", "bananapi m1plus", "banana pi m1plus", "bananapi bpi m1+", "bananapi bpi-m1+", "bananapi m1 plus", "banana pi bpi m1+", "banana pi bpi-m1+", "banana pi m1 plus", "bananapi bpi m1plus", "bananapi bpi-m1plus", "banana pi bpi m1plus", "banana pi bpi-m1plus", "bananapi bpi m1 plus", "bananapi bpi-m1 plus", "banana pi bpi m1 plus", "banana pi bpi-m1 plus"]
+
+  [[famille.modele]]
+  code = "BPIM2"
+  nom = "BPI-M2"
+  mots_cles = ["bananapi m2", "banana pi m2", "bananapi bpi m2", "bananapi bpi-m2", "banana pi bpi m2", "banana pi bpi-m2"]
+
+  [[famille.modele]]
+  code = "BPIM2P"
+  nom = "BPI-M2+"
+  mots_cles = ["bpi m2+", "bpi-m2+", "bpi m2plus", "bpi-m2plus", "bpi m2 plus", "bpi-m2 plus", "bananapi m2+", "banana pi m2+", "bananapi m2plus", "banana pi m2plus", "bananapi bpi m2+", "bananapi bpi-m2+", "bananapi m2 plus", "banana pi bpi m2+", "banana pi bpi-m2+", "banana pi m2 plus", "bananapi bpi m2plus", "bananapi bpi-m2plus", "banana pi bpi m2plus", "banana pi bpi-m2plus", "bananapi bpi m2 plus", "bananapi bpi-m2 plus", "banana pi bpi m2 plus", "banana pi bpi-m2 plus"]
+
+  [[famille.modele]]
+  code = "BPIM2ZERO"
+  nom = "BPI-M2 Zero"
+  mots_cles = ["bpi m2 zero", "bpi-m2 zero", "bananapi m2 zero", "banana pi m2 zero", "bananapi bpi m2 zero", "bananapi bpi-m2 zero", "banana pi bpi m2 zero", "banana pi bpi-m2 zero"]
+
+  [[famille.modele]]
+  code = "BPIM2BERRY"
+  nom = "BPI-M2 Berry"
+  mots_cles = ["bpi m2 berry", "bpi-m2 berry", "bananapi m2 berry", "banana pi m2 berry", "bananapi bpi m2 berry", "bananapi bpi-m2 berry", "banana pi bpi m2 berry", "banana pi bpi-m2 berry"]
+
+  [[famille.modele]]
+  code = "BPIM2ULTRA"
+  nom = "BPI-M2 Ultra"
+  mots_cles = ["bpi m2 ultra", "bpi-m2 ultra", "bananapi m2 ultra", "banana pi m2 ultra", "bananapi bpi m2 ultra", "bananapi bpi-m2 ultra", "banana pi bpi m2 ultra", "banana pi bpi-m2 ultra"]
+
+  [[famille.modele]]
+  code = "BPIM2MAGIC"
+  nom = "BPI-M2 Magic"
+  mots_cles = ["bpi m2 magic", "bpi-m2 magic", "bananapi m2 magic", "banana pi m2 magic", "bananapi bpi m2 magic", "bananapi bpi-m2 magic", "banana pi bpi m2 magic", "banana pi bpi-m2 magic"]
+
+  [[famille.modele]]
+  code = "BPIM2S"
+  nom = "BPI-M2S"
+  mots_cles = ["bpi m2s", "bpi-m2s", "bananapi m2s", "banana pi m2s", "bananapi bpi m2s", "bananapi bpi-m2s", "banana pi bpi m2s", "banana pi bpi-m2s"]
+
+  [[famille.modele]]
+  code = "BPIM3"
+  nom = "BPI-M3"
+  mots_cles = ["bananapi m3", "banana pi m3", "bananapi bpi m3", "bananapi bpi-m3", "banana pi bpi m3", "banana pi bpi-m3"]
+
+  [[famille.modele]]
+  code = "BPIM4"
+  nom = "BPI-M4"
+  mots_cles = ["bananapi m4", "banana pi m4", "bananapi bpi m4", "bananapi bpi-m4", "banana pi bpi m4", "banana pi bpi-m4"]
+
+  [[famille.modele]]
+  code = "BPIM4BERRY"
+  nom = "BPI-M4 Berry"
+  mots_cles = ["bpi m4 berry", "bpi-m4 berry", "bananapi m4 berry", "banana pi m4 berry", "bananapi bpi m4 berry", "bananapi bpi-m4 berry", "banana pi bpi m4 berry", "banana pi bpi-m4 berry"]
+
+  [[famille.modele]]
+  code = "BPIM4ZERO"
+  nom = "BPI-M4 Zero"
+  mots_cles = ["bpi m4 zero", "bpi-m4 zero", "bananapi m4 zero", "banana pi m4 zero", "bananapi bpi m4 zero", "bananapi bpi-m4 zero", "banana pi bpi m4 zero", "banana pi bpi-m4 zero"]
+
+  [[famille.modele]]
+  code = "BPIM5"
+  nom = "BPI-M5"
+  mots_cles = ["bananapi m5", "banana pi m5", "bananapi bpi m5", "bananapi bpi-m5", "banana pi bpi m5", "banana pi bpi-m5"]
+
+  [[famille.modele]]
+  code = "BPIM6"
+  nom = "BPI-M6"
+  mots_cles = ["bananapi m6", "banana pi m6", "bananapi bpi m6", "bananapi bpi-m6", "banana pi bpi m6", "banana pi bpi-m6"]
+
+  [[famille.modele]]
+  code = "BPIM7"
+  nom = "BPI-M7"
+  mots_cles = ["bananapi m7", "banana pi m7", "bananapi bpi m7", "bananapi bpi-m7", "banana pi bpi m7", "banana pi bpi-m7"]
+
+  [[famille.modele]]
+  code = "BPIM7S"
+  nom = "BPI-M7S"
+  mots_cles = ["bpi m7s", "bpi-m7s", "bananapi m7s", "banana pi m7s", "bananapi bpi m7s", "bananapi bpi-m7s", "banana pi bpi m7s", "banana pi bpi-m7s"]
+
+  [[famille.modele]]
+  code = "BPIM8"
+  nom = "BPI-M8"
+  mots_cles = ["bananapi m8", "banana pi m8", "bananapi bpi m8", "bananapi bpi-m8", "banana pi bpi m8", "banana pi bpi-m8"]
+
+  [[famille.modele]]
+  code = "BPIM64"
+  nom = "BPI-M64"
+  mots_cles = ["bpi m64", "bpi-m64", "bananapi m64", "banana pi m64", "bananapi bpi m64", "bananapi bpi-m64", "banana pi bpi m64", "banana pi bpi-m64"]
+
+  [[famille.modele]]
+  code = "BPIR2"
+  nom = "BPI-R2"
+  mots_cles = ["bananapi r2", "banana pi r2", "bananapi bpi r2", "bananapi bpi-r2", "banana pi bpi r2", "banana pi bpi-r2"]
+
+  [[famille.modele]]
+  code = "BPIR2PRO"
+  nom = "BPI-R2 Pro"
+  mots_cles = ["bpi r2 pro", "bpi-r2 pro", "bananapi r2 pro", "banana pi r2 pro", "bananapi bpi r2 pro", "bananapi bpi-r2 pro", "banana pi bpi r2 pro", "banana pi bpi-r2 pro"]
+
+  [[famille.modele]]
+  code = "BPIR3"
+  nom = "BPI-R3"
+  mots_cles = ["bananapi r3", "banana pi r3", "bananapi bpi r3", "bananapi bpi-r3", "banana pi bpi r3", "banana pi bpi-r3"]
+
+  [[famille.modele]]
+  code = "BPIR3MINI"
+  nom = "BPI-R3 Mini"
+  mots_cles = ["bpi r3 mini", "bpi-r3 mini", "bananapi r3 mini", "banana pi r3 mini", "bananapi bpi r3 mini", "bananapi bpi-r3 mini", "banana pi bpi r3 mini", "banana pi bpi-r3 mini"]
+
+  [[famille.modele]]
+  code = "BPIR4"
+  nom = "BPI-R4"
+  mots_cles = ["bananapi r4", "banana pi r4", "bananapi bpi r4", "bananapi bpi-r4", "banana pi bpi r4", "banana pi bpi-r4"]
+
+  [[famille.modele]]
+  code = "BPIR4PRO"
+  nom = "BPI-R4 Pro"
+  mots_cles = ["bpi r4 pro", "bpi-r4 pro", "bananapi r4 pro", "banana pi r4 pro", "bananapi bpi r4 pro", "bananapi bpi-r4 pro", "banana pi bpi r4 pro", "banana pi bpi-r4 pro"]
+
+  [[famille.modele]]
+  code = "BPIR4LITE"
+  nom = "BPI-R4 Lite"
+  mots_cles = ["bpi r4 lite", "bpi-r4 lite", "bananapi r4 lite", "banana pi r4 lite", "bananapi bpi r4 lite", "bananapi bpi-r4 lite", "banana pi bpi r4 lite", "banana pi bpi-r4 lite"]
+
+  [[famille.modele]]
+  code = "BPIR64"
+  nom = "BPI-R64"
+  mots_cles = ["bpi r64", "bpi-r64", "bananapi r64", "banana pi r64", "bananapi bpi r64", "bananapi bpi-r64", "banana pi bpi r64", "banana pi bpi-r64"]
+
+  [[famille.modele]]
+  code = "BPIRV2"
+  nom = "BPI-RV2"
+  mots_cles = ["bpi rv2", "bpi-rv2", "bananapi rv2", "banana pi rv2", "bananapi bpi rv2", "bananapi bpi-rv2", "banana pi bpi rv2", "banana pi bpi-rv2"]
+
+  [[famille.modele]]
+  code = "BPIP2ZERO"
+  nom = "BPI-P2 Zero"
+  mots_cles = ["bpi p2 zero", "bpi-p2 zero", "bananapi p2 zero", "banana pi p2 zero", "bananapi bpi p2 zero", "bananapi bpi-p2 zero", "banana pi bpi p2 zero", "banana pi bpi-p2 zero"]
+
+  [[famille.modele]]
+  code = "BPIP2PRO"
+  nom = "BPI-P2 Pro"
+  mots_cles = ["bpi p2 pro", "bpi-p2 pro", "bananapi p2 pro", "banana pi p2 pro", "bananapi bpi p2 pro", "bananapi bpi-p2 pro", "banana pi bpi p2 pro", "banana pi bpi-p2 pro"]
+
+  [[famille.modele]]
+  code = "BPIF2S"
+  nom = "BPI-F2S"
+  mots_cles = ["bpi f2s", "bpi-f2s", "bananapi f2s", "banana pi f2s", "bananapi bpi f2s", "bananapi bpi-f2s", "banana pi bpi f2s", "banana pi bpi-f2s"]
+
+  [[famille.modele]]
+  code = "BPIF4"
+  nom = "BPI-F4"
+  mots_cles = ["bananapi f4", "banana pi f4", "bananapi bpi f4", "bananapi bpi-f4", "banana pi bpi f4", "banana pi bpi-f4"]
+
+  [[famille.modele]]
+  code = "BPIFORGE1"
+  nom = "BPI-Forge1"
+  mots_cles = ["bpi forge1", "bpi-forge1", "bananapi forge1", "banana pi forge1", "bananapi bpi forge1", "bananapi bpi-forge1", "banana pi bpi forge1", "banana pi bpi-forge1"]
+
+  [[famille.modele]]
+  code = "BPICM4"
+  nom = "BPI-CM4"
+  mots_cles = ["bpi cm4", "bpi-cm4", "bananapi cm4", "banana pi cm4", "bananapi bpi cm4", "bananapi bpi-cm4", "banana pi bpi cm4", "banana pi bpi-cm4"]
+
+  [[famille.modele]]
+  code = "BPICM5PRO"
+  nom = "BPI-CM5 Pro"
+  mots_cles = ["bpi cm5 pro", "bpi-cm5 pro", "bananapi cm5 pro", "banana pi cm5 pro", "bananapi bpi cm5 pro", "bananapi bpi-cm5 pro", "banana pi bpi cm5 pro", "banana pi bpi-cm5 pro"]
+
+  [[famille.modele]]
+  code = "BPICM6"
+  nom = "BPI-CM6"
+  mots_cles = ["bpi cm6", "bpi-cm6", "bananapi cm6", "banana pi cm6", "bananapi bpi cm6", "bananapi bpi-cm6", "banana pi bpi cm6", "banana pi bpi-cm6"]
+
+  [[famille.modele]]
+  code = "BPIAI2N"
+  nom = "BPI-AI2N"
+  mots_cles = ["bpi ai2n", "bpi-ai2n", "bananapi ai2n", "banana pi ai2n", "bananapi bpi ai2n", "bananapi bpi-ai2n", "banana pi bpi ai2n", "banana pi bpi-ai2n"]
+
+  [[famille.modele]]
+  code = "BPISM9"
+  nom = "BPI-SM9"
+  mots_cles = ["bpi sm9", "bpi-sm9", "bananapi sm9", "banana pi sm9", "bananapi bpi sm9", "bananapi bpi-sm9", "banana pi bpi sm9", "banana pi bpi-sm9"]
+
+  [[famille.modele]]
+  code = "BPISM10"
+  nom = "BPI-SM10"
+  mots_cles = ["bpi sm10", "bpi-sm10", "bananapi sm10", "banana pi sm10", "bananapi bpi sm10", "bananapi bpi-sm10", "banana pi bpi sm10", "banana pi bpi-sm10"]
+
+  [[famille.modele]]
+  code = "BPICANMVK230DZERO"
+  nom = "BPI-CanMV-K230D-Zero"
+  mots_cles = ["k230d zero", "canmv k230d zero", "canmv-k230d zero"]
+
+[[famille]]
+cle = "rad"
+nom = "Radxa"
+couleur = "#2f6fe0"
+active = true
+
+  [[famille.modele]]
+  code = "RXROCK2A"
+  nom = "ROCK 2A"
+  mots_cles = ["rock 2a"]
+
+  [[famille.modele]]
+  code = "RXROCK2F"
+  nom = "ROCK 2F"
+  mots_cles = ["rock 2f"]
+
+  [[famille.modele]]
+  code = "RXROCK3A"
+  nom = "ROCK 3A"
+  mots_cles = ["rock 3a"]
+
+  [[famille.modele]]
+  code = "RXROCK3B"
+  nom = "ROCK 3B"
+  mots_cles = ["rock 3b", "rock 3 b"]
+
+  [[famille.modele]]
+  code = "RXROCK3C"
+  nom = "ROCK 3C"
+  mots_cles = ["rock 3c"]
+
+  [[famille.modele]]
+  code = "RXROCK4A"
+  nom = "ROCK 4A"
+  mots_cles = ["rock 4a"]
+
+  [[famille.modele]]
+  code = "RXROCK4AP"
+  nom = "ROCK 4A+"
+  mots_cles = ["rock 4a+", "rock 4aplus", "rock 4a plus"]
+
+  [[famille.modele]]
+  code = "RXROCK4B"
+  nom = "ROCK 4B"
+  mots_cles = ["rock 4b", "rock 4 b"]
+
+  [[famille.modele]]
+  code = "RXROCK4BP"
+  nom = "ROCK 4B+"
+  mots_cles = ["rock 4b+", "rock 4 b+", "rock 4bplus", "rock 4b plus", "rock 4 b plus"]
+
+  [[famille.modele]]
+  code = "RXROCK4CP"
+  nom = "ROCK 4C+"
+  mots_cles = ["rock 4c+", "rock 4cplus", "rock 4c plus"]
+
+  [[famille.modele]]
+  code = "RXROCK4D"
+  nom = "ROCK 4D"
+  mots_cles = ["rock 4d"]
+
+  [[famille.modele]]
+  code = "RXROCK4SE"
+  nom = "ROCK 4SE"
+  mots_cles = ["rock 4se", "rock 4 se"]
+
+  [[famille.modele]]
+  code = "RXROCK5A"
+  nom = "ROCK 5A"
+  mots_cles = ["rock5a", "rock 5a"]
+
+  [[famille.modele]]
+  code = "ROCK5"
+  nom = "ROCK 5B"
+  mots_cles = ["rock5b", "rock 5b", "rock5 b", "rock 5 b"]
+
+  [[famille.modele]]
+  code = "RXROCK5BP"
+  nom = "ROCK 5B+"
+  mots_cles = ["rock5b+", "rock 5b+", "rock5 b+", "rock 5 b+", "rock5bplus", "rock 5bplus", "rock5b plus", "rock 5b plus", "rock5 b plus", "rock 5 b plus"]
+
+  [[famille.modele]]
+  code = "RXROCK5C"
+  nom = "ROCK 5C"
+  mots_cles = ["rock5c", "rock 5c"]
+
+  [[famille.modele]]
+  code = "RXROCK5T"
+  nom = "ROCK 5T"
+  mots_cles = ["rock 5t"]
+
+  [[famille.modele]]
+  code = "RXROCK5ITX"
+  nom = "ROCK 5 ITX"
+  mots_cles = ["rock 5 itx"]
+
+  [[famille.modele]]
+  code = "RXROCK5ITXP"
+  nom = "ROCK 5 ITX+"
+  mots_cles = ["rock 5 itx+", "rock 5 itxplus", "rock 5 itx plus"]
+
+  [[famille.modele]]
+  code = "RXZERO"
+  nom = "ZERO"
+  mots_cles = ["radxa zero"]
+
+  [[famille.modele]]
+  code = "RXZERO2PRO"
+  nom = "ZERO 2 Pro"
+  mots_cles = ["zero 2 pro", "radxa zero 2 pro"]
+
+  [[famille.modele]]
+  code = "RXZERO3W"
+  nom = "ZERO 3W"
+  mots_cles = ["zero 3w", "zero 3 w", "radxa zero 3w", "radxa zero 3 w"]
+
+  [[famille.modele]]
+  code = "RXZERO3E"
+  nom = "ZERO 3E"
+  mots_cles = ["zero 3e", "radxa zero 3e"]
+
+  [[famille.modele]]
+  code = "RXROCKPI4"
+  nom = "ROCK Pi 4"
+  mots_cles = ["rockpi 4", "rock pi 4"]
+
+  [[famille.modele]]
+  code = "RXROCKPI4A"
+  nom = "ROCK Pi 4A"
+  mots_cles = ["rockpi 4a", "rock pi 4a"]
+
+  [[famille.modele]]
+  code = "RXROCKPI4B"
+  nom = "ROCK Pi 4B"
+  mots_cles = ["rockpi 4b", "rock pi 4b", "rockpi 4 b", "rock pi 4 b"]
+
+  [[famille.modele]]
+  code = "RXROCKPI4C"
+  nom = "ROCK Pi 4C"
+  mots_cles = ["rockpi 4c", "rock pi 4c"]
+
+  [[famille.modele]]
+  code = "RXROCKPIE"
+  nom = "ROCK Pi E"
+  mots_cles = ["rockpi e", "rock pi e"]
+
+  [[famille.modele]]
+  code = "RXROCKPIS"
+  nom = "ROCK Pi S"
+  mots_cles = ["rockpi s", "rock pi s"]
+
+  [[famille.modele]]
+  code = "RXROCKPIS0"
+  nom = "ROCK Pi S0"
+  mots_cles = ["rockpi s0", "rock pi s0"]
+
+  [[famille.modele]]
+  code = "RXCUBIEA5E"
+  nom = "Cubie A5E"
+  mots_cles = ["cubie a5e"]
+
+  [[famille.modele]]
+  code = "RXCUBIEA7A"
+  nom = "Cubie A7A"
+  mots_cles = ["cubie a7a"]
+
+  [[famille.modele]]
+  code = "RXCUBIEA7S"
+  nom = "Cubie A7S"
+  mots_cles = ["cubie a7s"]
+
+  [[famille.modele]]
+  code = "RXCUBIEA7Z"
+  nom = "Cubie A7Z"
+  mots_cles = ["cubie a7z"]
+
+  [[famille.modele]]
+  code = "RXDRAGONQ6A"
+  nom = "Dragon Q6A"
+  mots_cles = ["dragon q6a"]
+
+  [[famille.modele]]
+  code = "RXDRAGONQ8B"
+  nom = "Dragon Q8B"
+  mots_cles = ["dragon q8b", "dragon q8 b"]
+
+  [[famille.modele]]
+  code = "RXORIONO6"
+  nom = "Orion O6"
+  mots_cles = ["orion o6"]
+
+  [[famille.modele]]
+  code = "RXORIONO6N"
+  nom = "Orion O6N"
+  mots_cles = ["orion o6n"]
+
+  [[famille.modele]]
+  code = "RXNIO12L"
+  nom = "NIO 12L"
+  mots_cles = ["nio 12l"]
+
+  [[famille.modele]]
+  code = "RXX2L"
+  nom = "X2L"
+  mots_cles = ["radxa x2l"]
+
+  [[famille.modele]]
+  code = "RXX4"
+  nom = "X4"
+  mots_cles = ["radxa x4"]
+
+  [[famille.modele]]
+  code = "RXSIRIDERS1"
+  nom = "SiRider S1"
+  mots_cles = ["sirider s1"]
+
+  [[famille.modele]]
+  code = "RXCM3"
+  nom = "CM3"
+  mots_cles = ["radxa cm3"]
+
+  [[famille.modele]]
+  code = "RXCM5"
+  nom = "CM5"
+  mots_cles = ["radxa cm5"]
+
+[[famille]]
+cle = "odr"
+nom = "ODROID"
+couleur = "#0f7c6c"
+active = true
+
+  [[famille.modele]]
+  code = "ODC0"
+  nom = "ODROID-C0"
+  mots_cles = ["odroid c0", "odroid-c0"]
+
+  [[famille.modele]]
+  code = "ODC1"
+  nom = "ODROID-C1"
+  mots_cles = ["odroid c1", "odroid-c1"]
+
+  [[famille.modele]]
+  code = "ODC2"
+  nom = "ODROID-C2"
+  mots_cles = ["odroid c2", "odroid-c2"]
+
+  [[famille.modele]]
+  code = "ODC4"
+  nom = "ODROID-C4"
+  mots_cles = ["odroid c4", "odroid-c4"]
+
+  [[famille.modele]]
+  code = "ODC5"
+  nom = "ODROID-C5"
+  mots_cles = ["odroid c5", "odroid-c5"]
+
+  [[famille.modele]]
+  code = "ODCN1"
+  nom = "ODROID-CN1"
+  mots_cles = ["odroid cn1", "odroid-cn1"]
+
+  [[famille.modele]]
+  code = "ODN2"
+  nom = "ODROID-N2"
+  mots_cles = ["odroid n2", "odroid-n2"]
+
+  [[famille.modele]]
+  code = "ODN2P"
+  nom = "ODROID-N2+"
+  mots_cles = ["odroid n2+", "odroid-n2+", "odroid n2plus", "odroid-n2plus", "odroid n2 plus", "odroid-n2 plus"]
+
+  [[famille.modele]]
+  code = "ODN2L"
+  nom = "ODROID-N2L"
+  mots_cles = ["odroid n2l", "odroid-n2l"]
+
+  [[famille.modele]]
+  code = "ODM1"
+  nom = "ODROID-M1"
+  mots_cles = ["odroid m1", "odroid-m1"]
+
+  [[famille.modele]]
+  code = "ODM1S"
+  nom = "ODROID-M1S"
+  mots_cles = ["odroid m1s", "odroid-m1s"]
+
+  [[famille.modele]]
+  code = "ODM2"
+  nom = "ODROID-M2"
+  mots_cles = ["odroid m2", "odroid-m2"]
+
+  [[famille.modele]]
+  code = "ODH2"
+  nom = "ODROID-H2"
+  mots_cles = ["odroid h2", "odroid-h2"]
+
+  [[famille.modele]]
+  code = "ODH2P"
+  nom = "ODROID-H2+"
+  mots_cles = ["odroid h2+", "odroid-h2+", "odroid h2plus", "odroid-h2plus", "odroid h2 plus", "odroid-h2 plus"]
+
+  [[famille.modele]]
+  code = "ODH3"
+  nom = "ODROID-H3"
+  mots_cles = ["odroid h3", "odroid-h3"]
+
+  [[famille.modele]]
+  code = "ODH3P"
+  nom = "ODROID-H3+"
+  mots_cles = ["odroid h3+", "odroid-h3+", "odroid h3plus", "odroid-h3plus", "odroid h3 plus", "odroid-h3 plus"]
+
+  [[famille.modele]]
+  code = "ODH4"
+  nom = "ODROID-H4"
+  mots_cles = ["odroid h4", "odroid-h4"]
+
+  [[famille.modele]]
+  code = "ODH4P"
+  nom = "ODROID-H4+"
+  mots_cles = ["odroid h4+", "odroid-h4+", "odroid h4plus", "odroid-h4plus", "odroid h4 plus", "odroid-h4 plus"]
+
+  [[famille.modele]]
+  code = "ODH4ULTRA"
+  nom = "ODROID-H4 Ultra"
+  mots_cles = ["odroid h4 ultra", "odroid-h4 ultra"]
+
+  [[famille.modele]]
+  code = "ODH5"
+  nom = "ODROID-H5"
+  mots_cles = ["odroid h5", "odroid-h5"]
+
+  [[famille.modele]]
+  code = "ODXU3"
+  nom = "ODROID-XU3"
+  mots_cles = ["odroid xu3", "odroid-xu3"]
+
+  [[famille.modele]]
+  code = "ODXU3LITE"
+  nom = "ODROID-XU3 Lite"
+  mots_cles = ["odroid xu3 lite", "odroid-xu3 lite"]
+
+  [[famille.modele]]
+  code = "ODXU4"
+  nom = "ODROID-XU4"
+  mots_cles = ["odroid xu4", "odroid-xu4"]
+
+  [[famille.modele]]
+  code = "ODXU4Q"
+  nom = "ODROID-XU4Q"
+  mots_cles = ["odroid xu4q", "odroid-xu4q"]
+
+  [[famille.modele]]
+  code = "ODHC1"
+  nom = "ODROID-HC1"
+  mots_cles = ["odroid hc1", "odroid-hc1"]
+
+  [[famille.modele]]
+  code = "ODHC2"
+  nom = "ODROID-HC2"
+  mots_cles = ["odroid hc2", "odroid-hc2"]
+
+  [[famille.modele]]
+  code = "ODHC4"
+  nom = "ODROID-HC4"
+  mots_cles = ["odroid hc4", "odroid-hc4"]
+
+  [[famille.modele]]
+  code = "ODMC1"
+  nom = "ODROID-MC1"
+  mots_cles = ["odroid mc1", "odroid-mc1"]
+
+  [[famille.modele]]
+  code = "ODGO"
+  nom = "ODROID-GO"
+  mots_cles = ["odroid go", "odroid-go"]
+
+  [[famille.modele]]
+  code = "ODGOADVANCE"
+  nom = "ODROID-GO Advance"
+  mots_cles = ["odroid go advance", "odroid-go advance"]
+
+  [[famille.modele]]
+  code = "ODGOSUPER"
+  nom = "ODROID-GO Super"
+  mots_cles = ["odroid go super", "odroid-go super"]
+
+  [[famille.modele]]
+  code = "ODGOULTRA"
+  nom = "ODROID-GO Ultra"
+  mots_cles = ["odroid go ultra", "odroid-go ultra"]
+
+  [[famille.modele]]
+  code = "ODGOULTRAP"
+  nom = "ODROID-GO Ultra+"
+  mots_cles = ["odroid go ultra+", "odroid-go ultra+", "odroid go ultraplus", "odroid-go ultraplus", "odroid go ultra plus", "odroid-go ultra plus"]
+
+[[famille]]
+cle = "jet"
+nom = "NVIDIA Jetson"
+couleur = "#5f9400"
+active = true
+
+  [[famille.modele]]
+  code = "JTNANODK"
+  nom = "Nano Developer Kit"
+  mots_cles = ["jetson nano b01", "jetson nano devkit", "jetson nano dev kit", "jetson nano developer kit"]
+
+  [[famille.modele]]
+  code = "JTNANOMODULE"
+  nom = "Nano Module"
+  mots_cles = ["jetson nano module", "jetson nano 16gb emmc", "jetson nano production module"]
+
+  [[famille.modele]]
+  code = "JTTX1"
+  nom = "TX1"
+  mots_cles = ["jetson tx1"]
+
+  [[famille.modele]]
+  code = "JTTX2"
+  nom = "TX2"
+  mots_cles = ["jetson tx2"]
+
+  [[famille.modele]]
+  code = "JTTX2I"
+  nom = "TX2i"
+  mots_cles = ["jetson tx2i"]
+
+  [[famille.modele]]
+  code = "JTTX2NX"
+  nom = "TX2 NX"
+  mots_cles = ["jetson tx2 nx"]
+
+  [[famille.modele]]
+  code = "JTXAVIERNX"
+  nom = "Xavier NX"
+  mots_cles = ["xavier nx", "jetson xavier nx"]
+
+  [[famille.modele]]
+  code = "JTAGXXAVIER"
+  nom = "AGX Xavier"
+  mots_cles = ["agx xavier", "jetson agx xavier"]
+
+  [[famille.modele]]
+  code = "JTAGXXAVIERINDUSTRIA"
+  nom = "AGX Xavier Industrial"
+  mots_cles = ["agx xavier industrial"]
+
+  [[famille.modele]]
+  code = "JTORINNANO4GB"
+  nom = "Orin Nano 4GB"
+  mots_cles = ["orin nano 4gb", "orin nano 4 gb"]
+
+  [[famille.modele]]
+  code = "JTORINNANO8GB"
+  nom = "Orin Nano 8GB"
+  mots_cles = ["orin nano 8gb", "orin nano 8 gb"]
+
+  [[famille.modele]]
+  code = "ORIN"
+  nom = "Orin Nano Super Developer Kit"
+  mots_cles = ["orin nano", "orin nano super", "orin nano devkit", "orin nano dev kit", "orin nano developer kit"]
+
+  [[famille.modele]]
+  code = "JTORINNX8GB"
+  nom = "Orin NX 8GB"
+  mots_cles = ["orin nx 8gb", "orin nx 8 gb"]
+
+  [[famille.modele]]
+  code = "JTORINNX16GB"
+  nom = "Orin NX 16GB"
+  mots_cles = ["orin nx 16gb", "orin nx 16 gb"]
+
+  [[famille.modele]]
+  code = "JTAGXORIN32GB"
+  nom = "AGX Orin 32GB"
+  mots_cles = ["agx orin 32gb", "agx orin 32 gb"]
+
+  [[famille.modele]]
+  code = "JTAGXORIN64GB"
+  nom = "AGX Orin 64GB"
+  mots_cles = ["agx orin 64gb", "agx orin 64 gb", "agx orin dev kit", "agx orin developer kit"]
+
+  [[famille.modele]]
+  code = "JTAGXORININDUSTRIAL"
+  nom = "AGX Orin Industrial"
+  mots_cles = ["agx orin industrial"]
+
+  [[famille.modele]]
+  code = "JTT4000"
+  nom = "T4000"
+  mots_cles = ["jetson t4000"]
+
+  [[famille.modele]]
+  code = "JTT5000"
+  nom = "T5000"
+  mots_cles = ["jetson t5000"]
+
+  [[famille.modele]]
+  code = "JTAGXTHORDK"
+  nom = "AGX Thor Developer Kit"
+  mots_cles = ["agx thor", "agx thor dev kit", "jetson agx thor developer kit"]
+
+[[famille]]
+cle = "lpd"
+nom = "LattePanda"
+couleur = "#e5007f"
+active = true
+
+  [[famille.modele]]
+  code = "LPV1"
+  nom = "LattePanda V1"
+  mots_cles = ["lattepanda v1", "lattepanda 2g/32gb", "lattepanda 4g/64gb"]
+
+  [[famille.modele]]
+  code = "LPALPHA"
+  nom = "LattePanda Alpha"
+  mots_cles = ["lattepanda alpha"]
+
+  [[famille.modele]]
+  code = "LPDELTA"
+  nom = "LattePanda Delta"
+  mots_cles = ["lattepanda delta"]
+
+  [[famille.modele]]
+  code = "LP3DELTA"
+  nom = "LattePanda 3 Delta"
+  mots_cles = ["lattepanda 3 delta", "lattepanda delta 3", "lattepanda delta 3.0"]
+
+  [[famille.modele]]
+  code = "LPMU"
+  nom = "LattePanda Mu"
+  mots_cles = ["lattepanda mu"]
+
+  [[famille.modele]]
+  code = "LPSIGMA"
+  nom = "LattePanda Sigma"
+  mots_cles = ["lattepanda sigma"]
+
+  [[famille.modele]]
+  code = "LPIOTA"
+  nom = "LattePanda IOTA"
+  mots_cles = ["lattepanda iota"]
+
+[[famille]]
+cle = "ffl"
+nom = "Firefly"
+couleur = "#ff6a00"
+active = true
+
+  [[famille.modele]]
+  code = "FFROCRK3328CC"
+  nom = "ROC-RK3328-CC"
+  mots_cles = ["roc rk3328 cc", "roc-rk3328-cc", "firefly roc rk3328 cc", "firefly roc-rk3328-cc"]
+
+  [[famille.modele]]
+  code = "FFROCRK3399PC"
+  nom = "ROC-RK3399-PC"
+  mots_cles = ["roc rk3399 pc", "roc-rk3399-pc", "firefly roc rk3399 pc", "firefly roc-rk3399-pc"]
+
+  [[famille.modele]]
+  code = "FFROCRK3399PCPLUS"
+  nom = "ROC-RK3399-PC-PLUS"
+  mots_cles = ["roc rk3399 pc+", "roc rk3399 pc plus", "roc-rk3399-pc-plus", "firefly roc rk3399 pc+", "firefly roc rk3399 pc plus", "firefly roc-rk3399-pc-plus"]
+
+  [[famille.modele]]
+  code = "FFROCRK3566PC"
+  nom = "ROC-RK3566-PC"
+  mots_cles = ["roc rk3566 pc", "roc-rk3566-pc", "firefly roc rk3566 pc", "firefly roc-rk3566-pc"]
+
+  [[famille.modele]]
+  code = "FFROCRK3568PC"
+  nom = "ROC-RK3568-PC"
+  mots_cles = ["roc rk3568 pc", "roc-rk3568-pc", "firefly roc rk3568 pc", "firefly roc-rk3568-pc"]
+
+  [[famille.modele]]
+  code = "FFROCRK3588SPC"
+  nom = "ROC-RK3588S-PC"
+  mots_cles = ["roc rk3588s pc", "roc-rk3588s-pc", "firefly roc rk3588s pc", "firefly roc-rk3588s-pc"]
+
+  [[famille.modele]]
+  code = "FFROCRK3588PC"
+  nom = "ROC-RK3588-PC"
+  mots_cles = ["roc rk3588 pc", "roc-rk3588-pc", "firefly roc rk3588 pc", "firefly roc-rk3588-pc"]
+
+  [[famille.modele]]
+  code = "FFROCRK3588SCC"
+  nom = "ROC-RK3588S-CC"
+  mots_cles = ["roc rk3588s cc", "roc-rk3588s-cc", "firefly roc rk3588s cc", "firefly roc-rk3588s-cc"]
+
+  [[famille.modele]]
+  code = "FFCORE3566"
+  nom = "Core-3566"
+  mots_cles = ["core 3566", "core-3566", "firefly core 3566", "firefly core-3566"]
+
+  [[famille.modele]]
+  code = "FFCORE3568J"
+  nom = "Core-3568J"
+  mots_cles = ["core 3568j", "core-3568j", "firefly core 3568j", "firefly core-3568j"]
+
+  [[famille.modele]]
+  code = "FFCORE3588J"
+  nom = "Core-3588J"
+  mots_cles = ["core 3588j", "core-3588j", "firefly core 3588j", "firefly core-3588j"]
+
+  [[famille.modele]]
+  code = "FFAIO3568J"
+  nom = "AIO-3568J"
+  mots_cles = ["aio 3568j", "aio-3568j", "firefly aio 3568j", "firefly aio-3568j"]
+
+  [[famille.modele]]
+  code = "FFAIO3588J"
+  nom = "AIO-3588J"
+  mots_cles = ["aio 3588j", "aio-3588j", "firefly aio 3588j", "firefly aio-3588j"]
+
+  [[famille.modele]]
+  code = "FFAIO3399J"
+  nom = "AIO-3399J"
+  mots_cles = ["aio 3399j", "aio-3399j", "firefly aio 3399j", "firefly aio-3399j"]
+
+  [[famille.modele]]
+  code = "FFITX3588J"
+  nom = "ITX-3588J"
+  mots_cles = ["itx 3588j", "itx-3588j", "firefly itx 3588j", "firefly itx-3588j"]
+
+  [[famille.modele]]
+  code = "FFECR3588SPC"
+  nom = "EC-R3588SPC"
+  mots_cles = ["ec r3588spc", "ec-r3588spc", "firefly ec r3588spc", "firefly ec-r3588spc"]
+
+  [[famille.modele]]
+  code = "FFSTATIONP2"
+  nom = "Station P2"
+  mots_cles = ["station p2"]
+
+  [[famille.modele]]
+  code = "FFSTATIONM3"
+  nom = "Station M3"
+  mots_cles = ["station m3"]
+
+[[famille]]
+cle = "lib"
+nom = "Libre Computer"
+couleur = "#3f51b5"
+active = true
+
+  [[famille.modele]]
+  code = "LCLEPOTATO"
+  nom = "Le Potato (AML-S905X-CC)"
+  mots_cles = ["le potato", "aml s905x cc", "aml-s905x-cc"]
+
+  [[famille.modele]]
+  code = "LCSWEETPOTATO"
+  nom = "Sweet Potato (AML-S905X-CC-V2)"
+  mots_cles = ["sweet potato", "aml s905x cc v2", "aml-s905x-cc-v2"]
+
+  [[famille.modele]]
+  code = "LCRENEGADE"
+  nom = "Renegade (ROC-RK3328-CC)"
+  mots_cles = ["renegade roc rk3328 cc", "renegade roc-rk3328-cc", "libre computer renegade"]
+
+  [[famille.modele]]
+  code = "LCRENEGADEELITE"
+  nom = "Renegade Elite (ROC-RK3399-PC)"
+  mots_cles = ["renegade elite", "libre computer renegade elite"]
+
+  [[famille.modele]]
+  code = "LCTRITIUM"
+  nom = "Tritium (ALL-H3-CC / ALL-H5-CC)"
+  mots_cles = ["all h3 cc", "all h5 cc", "all-h3-cc", "all-h5-cc", "tritium all h3 cc", "tritium all h5 cc", "tritium all-h3-cc", "tritium all-h5-cc", "libre computer tritium"]
+
+  [[famille.modele]]
+  code = "LCSOLITUDE"
+  nom = "Solitude (AML-S905D3-CC)"
+  mots_cles = ["aml s905d3 cc", "aml-s905d3-cc", "libre computer solitude"]
+
+  [[famille.modele]]
+  code = "LCALTA"
+  nom = "Alta (AML-A311D-CC)"
+  mots_cles = ["aml a311d cc", "aml-a311d-cc", "libre computer alta"]
+
+[[famille]]
+cle = "zim"
+nom = "ZimaBoard"
+couleur = "#4a6cf7"
+active = true
+
+  [[famille.modele]]
+  code = "ZBZIMABOARD"
+  nom = "ZimaBoard"
+  mots_cles = ["zimaboard", "zimaboard 216", "zimaboard 432", "zimaboard 832"]
+
+  [[famille.modele]]
+  code = "ZBZIMABOARD2"
+  nom = "ZimaBoard 2"
+  mots_cles = ["zimaboard2", "zimaboard 2"]
+
+  [[famille.modele]]
+  code = "ZBZIMABLADE"
+  nom = "ZimaBlade"
+  mots_cles = ["zimablade"]
+
+[[famille]]
+cle = "tnk"
+nom = "ASUS Tinker Board"
+couleur = "#0b2a63"
+active = true
+
+  [[famille.modele]]
+  code = "TBTINKERBOARD"
+  nom = "Tinker Board"
+  mots_cles = ["tinker board"]
+
+  [[famille.modele]]
+  code = "TBS"
+  nom = "Tinker Board S"
+  mots_cles = ["tinker board s"]
+
+  [[famille.modele]]
+  code = "TB2"
+  nom = "Tinker Board 2"
+  mots_cles = ["tinker board 2"]
+
+  [[famille.modele]]
+  code = "TB2S"
+  nom = "Tinker Board 2S"
+  mots_cles = ["tinker board 2s"]
+
+  [[famille.modele]]
+  code = "TB3"
+  nom = "Tinker Board 3"
+  mots_cles = ["tinker board 3"]
+
+  [[famille.modele]]
+  code = "TB3S"
+  nom = "Tinker Board 3S"
+  mots_cles = ["tinker board 3s"]
+
+  [[famille.modele]]
+  code = "TBR20"
+  nom = "Tinker Board R2.0"
+  mots_cles = ["tinker board r2.0"]
+
+  [[famille.modele]]
+  code = "TBR21"
+  nom = "Tinker Board R2.1"
+  mots_cles = ["tinker board r2.1"]
+
+  [[famille.modele]]
+  code = "TBINDUSTRIAL"
+  nom = "Tinker Board Industrial"
+  mots_cles = ["tinker board industrial"]
+
+[[famille]]
+cle = "udo"
+nom = "UDOO"
+couleur = "#e63c2f"
+active = true
+
+  [[famille.modele]]
+  code = "UDNEO"
+  nom = "UDOO Neo"
+  mots_cles = ["udoo neo"]
+
+  [[famille.modele]]
+  code = "UDNEOBASIC"
+  nom = "UDOO Neo Basic"
+  mots_cles = ["udoo neo basic"]
+
+  [[famille.modele]]
+  code = "UDNEOEXTENDED"
+  nom = "UDOO Neo Extended"
+  mots_cles = ["udoo neo extended"]
+
+  [[famille.modele]]
+  code = "UDQUAD"
+  nom = "UDOO Quad"
+  mots_cles = ["udoo quad"]
+
+  [[famille.modele]]
+  code = "UDDUAL"
+  nom = "UDOO Dual"
+  mots_cles = ["udoo dual"]
+
+  [[famille.modele]]
+  code = "UDBOLT"
+  nom = "UDOO Bolt"
+  mots_cles = ["udoo bolt"]
+
+  [[famille.modele]]
+  code = "UDBOLTGEAR"
+  nom = "UDOO Bolt Gear"
+  mots_cles = ["udoo bolt gear"]
+
+  [[famille.modele]]
+  code = "UDBOLTV3"
+  nom = "UDOO Bolt V3"
+  mots_cles = ["udoo bolt v3"]
+
+  [[famille.modele]]
+  code = "UDBOLTV8"
+  nom = "UDOO Bolt V8"
+  mots_cles = ["udoo bolt v8"]
+
+  [[famille.modele]]
+  code = "UDX86"
+  nom = "UDOO X86"
+  mots_cles = ["udoo x86"]
+
+  [[famille.modele]]
+  code = "UDX86ULTRA"
+  nom = "UDOO X86 Ultra"
+  mots_cles = ["udoo x86 ultra"]
+
+  [[famille.modele]]
+  code = "UDX86II"
+  nom = "UDOO X86 II"
+  mots_cles = ["udoo x86 ii"]
+
+  [[famille.modele]]
+  code = "UDX86IIADVANCEDPLUS"
+  nom = "UDOO X86 II Advanced Plus"
+  mots_cles = ["udoo x86 ii advanced+", "udoo x86 ii advanced plus"]
+
+[[famille]]
+cle = "npi"
+nom = "FriendlyELEC (NanoPi)"
+couleur = "#00a2e8"
+active = true
+
+  [[famille.modele]]
+  code = "NPNEO"
+  nom = "NanoPi NEO"
+  mots_cles = ["nanopi neo", "friendlyelec nanopi neo"]
+
+  [[famille.modele]]
+  code = "NPNEO2"
+  nom = "NanoPi NEO2"
+  mots_cles = ["nanopi neo2", "friendlyelec nanopi neo2"]
+
+  [[famille.modele]]
+  code = "NPNEO3"
+  nom = "NanoPi NEO3"
+  mots_cles = ["nanopi neo3", "friendlyelec nanopi neo3"]
+
+  [[famille.modele]]
+  code = "NPNEOAIR"
+  nom = "NanoPi NEO Air"
+  mots_cles = ["nanopi neo air", "friendlyelec nanopi neo air"]
+
+  [[famille.modele]]
+  code = "NPNEOCORE"
+  nom = "NanoPi NEO Core"
+  mots_cles = ["nanopi neo core", "friendlyelec nanopi neo core"]
+
+  [[famille.modele]]
+  code = "NPNEOCORE2"
+  nom = "NanoPi NEO Core2"
+  mots_cles = ["nanopi neo core2", "friendlyelec nanopi neo core2"]
+
+  [[famille.modele]]
+  code = "NPNEOPLUS2"
+  nom = "NanoPi NEO Plus2"
+  mots_cles = ["nanopi neo plus2", "friendlyelec nanopi neo plus2"]
+
+  [[famille.modele]]
+  code = "NPM1"
+  nom = "NanoPi M1"
+  mots_cles = ["nanopi m1", "friendlyelec nanopi m1"]
+
+  [[famille.modele]]
+  code = "NPM2"
+  nom = "NanoPi M2"
+  mots_cles = ["nanopi m2", "friendlyelec nanopi m2"]
+
+  [[famille.modele]]
+  code = "NPM4"
+  nom = "NanoPi M4"
+  mots_cles = ["nanopi m4", "friendlyelec nanopi m4"]
+
+  [[famille.modele]]
+  code = "NPM4V2"
+  nom = "NanoPi M4V2"
+  mots_cles = ["nanopi m4v2", "friendlyelec nanopi m4v2"]
+
+  [[famille.modele]]
+  code = "NPM4B"
+  nom = "NanoPi M4B"
+  mots_cles = ["nanopi m4b", "nanopi m4 b", "friendlyelec nanopi m4b", "friendlyelec nanopi m4 b"]
+
+  [[famille.modele]]
+  code = "NPR1"
+  nom = "NanoPi R1"
+  mots_cles = ["nanopi r1", "friendlyelec nanopi r1"]
+
+  [[famille.modele]]
+  code = "NPR2S"
+  nom = "NanoPi R2S"
+  mots_cles = ["nanopi r2s", "friendlyelec nanopi r2s"]
+
+  [[famille.modele]]
+  code = "NPR2C"
+  nom = "NanoPi R2C"
+  mots_cles = ["nanopi r2c", "friendlyelec nanopi r2c"]
+
+  [[famille.modele]]
+  code = "NPR3S"
+  nom = "NanoPi R3S"
+  mots_cles = ["nanopi r3s", "friendlyelec nanopi r3s"]
+
+  [[famille.modele]]
+  code = "NPR4S"
+  nom = "NanoPi R4S"
+  mots_cles = ["nanopi r4s", "friendlyelec nanopi r4s"]
+
+  [[famille.modele]]
+  code = "NPR5S"
+  nom = "NanoPi R5S"
+  mots_cles = ["nanopi r5s", "friendlyelec nanopi r5s"]
+
+  [[famille.modele]]
+  code = "NPR6S"
+  nom = "NanoPi R6S"
+  mots_cles = ["nanopi r6s", "friendlyelec nanopi r6s"]
+
+  [[famille.modele]]
+  code = "NPR6C"
+  nom = "NanoPi R6C"
+  mots_cles = ["nanopi r6c", "friendlyelec nanopi r6c"]
+
+  [[famille.modele]]
+  code = "NPR6SPLUS"
+  nom = "NanoPi R6S Plus"
+  mots_cles = ["nanopi r6s+", "nanopi r6s plus", "friendlyelec nanopi r6s+", "friendlyelec nanopi r6s plus"]
+
+  [[famille.modele]]
+  code = "NPR76S"
+  nom = "NanoPi R76S"
+  mots_cles = ["nanopi r76s", "friendlyelec nanopi r76s"]
+
+  [[famille.modele]]
+  code = "NPT2"
+  nom = "NanoPi T2"
+  mots_cles = ["nanopi t2", "friendlyelec nanopi t2"]
+
+  [[famille.modele]]
+  code = "NPT3"
+  nom = "NanoPi T3"
+  mots_cles = ["nanopi t3", "friendlyelec nanopi t3"]
+
+  [[famille.modele]]
+  code = "NPT4"
+  nom = "NanoPi T4"
+  mots_cles = ["nanopi t4", "friendlyelec nanopi t4"]
+
+  [[famille.modele]]
+  code = "NPT6"
+  nom = "NanoPi T6"
+  mots_cles = ["nanopi t6", "friendlyelec nanopi t6"]
+
+  [[famille.modele]]
+  code = "NPK1PLUS"
+  nom = "NanoPi K1 Plus"
+  mots_cles = ["nanopi k1+", "nanopi k1 plus", "friendlyelec nanopi k1+", "friendlyelec nanopi k1 plus"]
+
+  [[famille.modele]]
+  code = "NPK2"
+  nom = "NanoPi K2"
+  mots_cles = ["nanopi k2", "friendlyelec nanopi k2"]
+
+  [[famille.modele]]
+  code = "NPFIRE3"
+  nom = "NanoPi Fire3"
+  mots_cles = ["nanopi fire3", "friendlyelec nanopi fire3"]
+
+  [[famille.modele]]
+  code = "NPNANOPCT4"
+  nom = "NanoPC-T4"
+  mots_cles = ["nanopc t4", "nanopc-t4", "friendlyelec nanopc t4", "friendlyelec nanopc-t4"]
+
+  [[famille.modele]]
+  code = "NPNANOPCT6"
+  nom = "NanoPC-T6"
+  mots_cles = ["nanopc t6", "nanopc-t6", "friendlyelec nanopc t6", "friendlyelec nanopc-t6"]
+
+  [[famille.modele]]
+  code = "NPNANOPCT6LTS"
+  nom = "NanoPC-T6 LTS"
+  mots_cles = ["nanopc t6 lts", "nanopc-t6 lts", "friendlyelec nanopc t6 lts", "friendlyelec nanopc-t6 lts"]
+
+  [[famille.modele]]
+  code = "NPM5"
+  nom = "NanoPi M5"
+  mots_cles = ["nanopi m5", "friendlyelec nanopi m5"]
+
+  [[famille.modele]]
+  code = "NPM6"
+  nom = "NanoPi M6"
+  mots_cles = ["nanopi m6", "friendlyelec nanopi m6"]
+
+  [[famille.modele]]
+  code = "NPR5C"
+  nom = "NanoPi R5C"
+  mots_cles = ["nanopi r5c", "friendlyelec nanopi r5c"]
+
+  [[famille.modele]]
+  code = "NPR28S"
+  nom = "NanoPi R28S"
+  mots_cles = ["nanopi r28s", "friendlyelec nanopi r28s"]
+
+  [[famille.modele]]
+  code = "NPR1S"
+  nom = "NanoPi R1S"
+  mots_cles = ["nanopi r1s", "friendlyelec nanopi r1s"]
+
+  [[famille.modele]]
+  code = "NPDUO2"
+  nom = "NanoPi Duo2"
+  mots_cles = ["nanopi duo2", "friendlyelec nanopi duo2"]
+
+  [[famille.modele]]
+  code = "NPZERO2"
+  nom = "NanoPi Zero2"
+  mots_cles = ["nanopi zero2", "friendlyelec nanopi zero2"]
+
+  [[famille.modele]]
+  code = "NPZEROPI"
+  nom = "ZeroPi"
+  mots_cles = ["friendlyelec zeropi"]
+
+[[famille]]
+cle = "kha"
+nom = "Khadas"
+couleur = "#111111"
+active = true
+
+  [[famille.modele]]
+  code = "KHVIM1"
+  nom = "Khadas VIM1"
+  mots_cles = ["vim1", "khadas vim1"]
+
+  [[famille.modele]]
+  code = "KHVIM1S"
+  nom = "Khadas VIM1S"
+  mots_cles = ["vim1s", "khadas vim1s"]
+
+  [[famille.modele]]
+  code = "KHVIM2"
+  nom = "Khadas VIM2"
+  mots_cles = ["vim2", "khadas vim2"]
+
+  [[famille.modele]]
+  code = "KHVIM3"
+  nom = "Khadas VIM3"
+  mots_cles = ["vim3", "khadas vim3"]
+
+  [[famille.modele]]
+  code = "KHVIM3L"
+  nom = "Khadas VIM3L"
+  mots_cles = ["vim3l", "khadas vim3l"]
+
+  [[famille.modele]]
+  code = "KHVIM4"
+  nom = "Khadas VIM4"
+  mots_cles = ["vim4", "khadas vim4"]
+
+  [[famille.modele]]
+  code = "KHEDGE"
+  nom = "Khadas Edge"
+  mots_cles = ["khadas edge"]
+
+  [[famille.modele]]
+  code = "KHEDGEV"
+  nom = "Khadas Edge-V"
+  mots_cles = ["khadas edge v", "khadas edge-v"]
+
+  [[famille.modele]]
+  code = "KHEDGE2"
+  nom = "Khadas Edge2"
+  mots_cles = ["edge2", "khadas edge2"]
+
+  [[famille.modele]]
+  code = "KHMIND"
+  nom = "Khadas Mind"
+  mots_cles = ["khadas mind"]
+
+  [[famille.modele]]
+  code = "KHMIND2"
+  nom = "Khadas Mind 2"
+  mots_cles = ["khadas mind 2"]
+
+  [[famille.modele]]
+  code = "KHMINDGRAPHICS"
+  nom = "Khadas Mind Graphics"
+  mots_cles = ["khadas mind graphics"]
+
+[[famille]]
+cle = "pin"
+nom = "Pine64"
+couleur = "#2c8c99"
+active = true
+
+  [[famille.modele]]
+  code = "PNPINEA64"
+  nom = "Pine A64"
+  mots_cles = ["pine a64", "pine64 a64"]
+
+  [[famille.modele]]
+  code = "PNPINEA64P"
+  nom = "Pine A64+"
+  mots_cles = ["pine a64+", "pine a64plus", "pine a64 plus"]
+
+  [[famille.modele]]
+  code = "PNPINEH64"
+  nom = "Pine H64"
+  mots_cles = ["pine h64"]
+
+  [[famille.modele]]
+  code = "PNPINEH64B"
+  nom = "Pine H64 Model B"
+  mots_cles = ["pine h64 b", "pine h64-b", "pine h64 model b"]
+
+  [[famille.modele]]
+  code = "PNROCK64"
+  nom = "Rock64"
+  mots_cles = ["rock64"]
+
+  [[famille.modele]]
+  code = "PNROCKPRO64"
+  nom = "RockPro64"
+  mots_cles = ["rockpro64"]
+
+  [[famille.modele]]
+  code = "PNQUARTZ64A"
+  nom = "Quartz64 Model A"
+  mots_cles = ["quartz64 a", "quartz64-a", "quartz64 model a"]
+
+  [[famille.modele]]
+  code = "PNQUARTZ64B"
+  nom = "Quartz64 Model B"
+  mots_cles = ["quartz64 b", "quartz64-b", "quartz64 model b"]
+
+  [[famille.modele]]
+  code = "PNQUARTZ64ZERO"
+  nom = "Quartz64 Zero"
+  mots_cles = ["quartz64 zero"]
+
+  [[famille.modele]]
+  code = "PNOX64"
+  nom = "Ox64"
+  mots_cles = ["ox64"]
+
+  [[famille.modele]]
+  code = "PNSTAR64"
+  nom = "Star64"
+  mots_cles = ["star64"]
+
+  [[famille.modele]]
+  code = "PNPINETAB"
+  nom = "PineTab"
+  mots_cles = ["pinetab"]
+
+  [[famille.modele]]
+  code = "PNPINEPHONE"
+  nom = "PinePhone"
+  mots_cles = ["pinephone"]
+
+  [[famille.modele]]
+  code = "PNPINEPHONEPRO"
+  nom = "PinePhone Pro"
+  mots_cles = ["pinephone pro"]
+
+[[famille]]
+cle = "bbb"
+nom = "BeagleBoard"
+couleur = "#d35400"
+active = true
+
+  [[famille.modele]]
+  code = "BBBBONEBLACK"
+  nom = "BeagleBone Black"
+  mots_cles = ["beaglebone black"]
+
+  [[famille.modele]]
+  code = "BBBBONEBLACKWIRELESS"
+  nom = "BeagleBone Black Wireless"
+  mots_cles = ["beaglebone black wireless"]
+
+  [[famille.modele]]
+  code = "BBBBONEAI"
+  nom = "BeagleBone AI"
+  mots_cles = ["beaglebone ai"]
+
+  [[famille.modele]]
+  code = "BBBBONEAI64"
+  nom = "BeagleBone AI-64"
+  mots_cles = ["beaglebone ai 64", "beaglebone ai-64"]
+
+  [[famille.modele]]
+  code = "BBBBONEGREEN"
+  nom = "BeagleBone Green"
+  mots_cles = ["beaglebone green"]
+
+  [[famille.modele]]
+  code = "BBBBONEGREENWIRELESS"
+  nom = "BeagleBone Green Wireless"
+  mots_cles = ["beaglebone green wireless"]
+
+  [[famille.modele]]
+  code = "BBBBONEBLUE"
+  nom = "BeagleBone Blue"
+  mots_cles = ["beaglebone blue"]
+
+  [[famille.modele]]
+  code = "BBBPLAY"
+  nom = "BeaglePlay"
+  mots_cles = ["beagleplay"]
+
+  [[famille.modele]]
+  code = "BBBVAHEAD"
+  nom = "BeagleV-Ahead"
+  mots_cles = ["beaglev ahead", "beaglev-ahead"]
+
+  [[famille.modele]]
+  code = "BBBVFIRE"
+  nom = "BeagleV-Fire"
+  mots_cles = ["beaglev fire", "beaglev-fire"]
+
+  [[famille.modele]]
+  code = "BBBYAI"
+  nom = "BeagleY-AI"
+  mots_cles = ["beagley ai", "beagley-ai"]
+
+  [[famille.modele]]
+  code = "BBPB"
+  nom = "PocketBeagle"
+  mots_cles = ["pocketbeagle"]
+
+  [[famille.modele]]
+  code = "BBPB2"
+  nom = "PocketBeagle 2"
+  mots_cles = ["pocketbeagle 2"]
+
+[[famille]]
+cle = "mlv"
+nom = "Milk-V"
+couleur = "#7a3cff"
+active = true
+
+  [[famille.modele]]
+  code = "MVDUO"
+  nom = "Duo"
+  mots_cles = ["milkv duo", "milk v duo", "milk-v duo"]
+
+  [[famille.modele]]
+  code = "MVDUO256M"
+  nom = "Duo 256M"
+  mots_cles = ["duo 256m", "milkv duo 256m", "milk v duo 256m", "milk-v duo 256m"]
+
+  [[famille.modele]]
+  code = "MVDUOS"
+  nom = "Duo S"
+  mots_cles = ["milkv duo s", "milk v duo s", "milk-v duo s"]
+
+  [[famille.modele]]
+  code = "MVDUOMODULE01"
+  nom = "Duo Module 01"
+  mots_cles = ["duo module 01", "milk v duo module 01", "milk-v duo module 01"]
+
+  [[famille.modele]]
+  code = "MVMARS"
+  nom = "Mars"
+  mots_cles = ["milkv mars", "milk v mars", "milk-v mars"]
+
+  [[famille.modele]]
+  code = "MVMARSCM"
+  nom = "Mars CM"
+  mots_cles = ["milkv mars cm", "milk v mars cm", "milk-v mars cm"]
+
+  [[famille.modele]]
+  code = "MVJUPITER"
+  nom = "Jupiter"
+  mots_cles = ["milkv jupiter", "milk v jupiter", "milk-v jupiter"]
+
+  [[famille.modele]]
+  code = "MVMELES"
+  nom = "Meles"
+  mots_cles = ["milkv meles", "milk v meles", "milk-v meles"]
+
+  [[famille.modele]]
+  code = "MVMEGREZ"
+  nom = "Megrez"
+  mots_cles = ["milkv megrez", "milk v megrez", "milk-v megrez"]
+
+  [[famille.modele]]
+  code = "MVPIONEER"
+  nom = "Pioneer"
+  mots_cles = ["milkv pioneer", "milk v pioneer", "milk-v pioneer"]
+
+  [[famille.modele]]
+  code = "MVOASIS"
+  nom = "Oasis"
+  mots_cles = ["milkv oasis", "milk v oasis", "milk-v oasis"]
+
+[[famille]]
+cle = "sfv"
+nom = "StarFive"
+couleur = "#1d4ed8"
+active = true
+
+  [[famille.modele]]
+  code = "SFVF"
+  nom = "VisionFive"
+  mots_cles = ["visionfive"]
+
+  [[famille.modele]]
+  code = "SFVF2"
+  nom = "VisionFive 2"
+  mots_cles = ["visionfive2", "visionfive 2"]
+
+  [[famille.modele]]
+  code = "SFVF2LITE"
+  nom = "VisionFive 2 Lite"
+  mots_cles = ["visionfive 2 lite"]
+
+  [[famille.modele]]
+  code = "SFVF2V13B"
+  nom = "VisionFive 2 V1.3B"
+  mots_cles = ["visionfive 2 v1.3b", "visionfive 2 v1.3 b"]
+
+  [[famille.modele]]
+  code = "SFVF2V13BLITE"
+  nom = "VisionFive 2 V1.3B Lite"
+  mots_cles = ["visionfive 2 v1.3b lite", "visionfive 2 v1.3 b lite"]
+
+  [[famille.modele]]
+  code = "SFJH7110DB"
+  nom = "JH7110 Development Board"
+  mots_cles = ["starfive jh7110", "jh7110 development board"]
+
+[[famille]]
+cle = "lfx"
+nom = "Luckfox"
+couleur = "#ff7f27"
+active = true
+
+  [[famille.modele]]
+  code = "LFPICO"
+  nom = "Luckfox Pico"
+  mots_cles = ["luckfox pico"]
+
+  [[famille.modele]]
+  code = "LFPICOPLUS"
+  nom = "Luckfox Pico Plus"
+  mots_cles = ["luckfox pico+", "luckfox pico plus"]
+
+  [[famille.modele]]
+  code = "LFPICOMAX"
+  nom = "Luckfox Pico Max"
+  mots_cles = ["luckfox pico max"]
+
+  [[famille.modele]]
+  code = "LFPICOMINI"
+  nom = "Luckfox Pico Mini"
+  mots_cles = ["luckfox pico mini"]
+
+  [[famille.modele]]
+  code = "LFPICOMINIB"
+  nom = "Luckfox Pico Mini B"
+  mots_cles = ["luckfox pico mini b"]
+
+  [[famille.modele]]
+  code = "LFPICOPRO"
+  nom = "Luckfox Pico Pro"
+  mots_cles = ["luckfox pico pro"]
+
+  [[famille.modele]]
+  code = "LFPICOULTRA"
+  nom = "Luckfox Pico Ultra"
+  mots_cles = ["luckfox pico ultra"]
+
+  [[famille.modele]]
+  code = "LFLYRA"
+  nom = "Luckfox Lyra"
+  mots_cles = ["luckfox lyra"]
+
+  [[famille.modele]]
+  code = "LFOMNI3576"
+  nom = "Luckfox Omni3576"
+  mots_cles = ["luckfox omni3576"]
+
+[[famille]]
+cle = "yyt"
+nom = "Youyeetoo"
+couleur = "#d81b60"
+active = true
+
+  [[famille.modele]]
+  code = "YYX1"
+  nom = "Youyeetoo X1"
+  mots_cles = ["youyeetoo x1"]
+
+  [[famille.modele]]
+  code = "YYX1S"
+  nom = "Youyeetoo X1S"
+  mots_cles = ["youyeetoo x1s"]
+
+  [[famille.modele]]
+  code = "YYX2"
+  nom = "Youyeetoo X2"
+  mots_cles = ["youyeetoo x2"]
+
+  [[famille.modele]]
+  code = "YYX3"
+  nom = "Youyeetoo X3"
+  mots_cles = ["youyeetoo x3"]
+
+  [[famille.modele]]
+  code = "YYX4"
+  nom = "Youyeetoo X4"
+  mots_cles = ["youyeetoo x4"]
+
+  [[famille.modele]]
+  code = "YYR1"
+  nom = "Youyeetoo R1"
+  mots_cles = ["youyeetoo r1"]
+
+  [[famille.modele]]
+  code = "YYR2"
+  nom = "Youyeetoo R2"
+  mots_cles = ["youyeetoo r2"]
+
+  [[famille.modele]]
+  code = "YYRK3588"
+  nom = "Youyeetoo RK3588"
+  mots_cles = ["youyeetoo rk3588"]
+
+  [[famille.modele]]
+  code = "YYRK3566"
+  nom = "Youyeetoo RK3566"
+  mots_cles = ["youyeetoo rk3566"]
+
+  [[famille.modele]]
+  code = "YYCM4"
+  nom = "Youyeetoo CM4"
+  mots_cles = ["youyeetoo cm4"]
+
+[[famille]]
+cle = "arm"
+nom = "ArmSoM"
+couleur = "#00897b"
+active = true
+
+  [[famille.modele]]
+  code = "ASSIGE1"
+  nom = "ArmSoM Sige1"
+  mots_cles = ["sige1"]
+
+  [[famille.modele]]
+  code = "ASSIGE3"
+  nom = "ArmSoM Sige3"
+  mots_cles = ["sige3"]
+
+  [[famille.modele]]
+  code = "ASSIGE5"
+  nom = "ArmSoM Sige5"
+  mots_cles = ["sige5"]
+
+  [[famille.modele]]
+  code = "ASSIGE7"
+  nom = "ArmSoM Sige7"
+  mots_cles = ["sige7"]
+
+  [[famille.modele]]
+  code = "ASCM5"
+  nom = "ArmSoM CM5"
+  mots_cles = ["armsom cm5"]
+
+  [[famille.modele]]
+  code = "ASAIM7"
+  nom = "ArmSoM AIM7"
+  mots_cles = ["aim7", "armsom aim7"]
+
+  [[famille.modele]]
+  code = "ASAIM5"
+  nom = "ArmSoM AIM5"
+  mots_cles = ["aim5", "armsom aim5"]
+
+  [[famille.modele]]
+  code = "ASSIGE6"
+  nom = "ArmSoM Sige6"
+  mots_cles = ["sige6"]
+
+  [[famille.modele]]
+  code = "ASSIGE7S"
+  nom = "ArmSoM Sige7s"
+  mots_cles = ["sige7s"]
+
+  [[famille.modele]]
+  code = "ASCM7S"
+  nom = "ArmSoM CM7s"
+  mots_cles = ["cm7s", "armsom cm7s"]
+
+[[famille]]
+cle = "olx"
+nom = "Olimex"
+couleur = "#2e7d32"
+active = true
+
+  [[famille.modele]]
+  code = "OXOLA10"
+  nom = "OLinuXino A10"
+  mots_cles = ["a10 olinuxino", "a10-olinuxino", "olinuxino a10"]
+
+  [[famille.modele]]
+  code = "OXOLA20"
+  nom = "OLinuXino A20"
+  mots_cles = ["a20 olinuxino", "a20-olinuxino", "olinuxino a20"]
+
+  [[famille.modele]]
+  code = "OXOLA64"
+  nom = "OLinuXino A64"
+  mots_cles = ["a64 olinuxino", "a64-olinuxino", "olinuxino a64"]
+
+  [[famille.modele]]
+  code = "OXOLLIME"
+  nom = "OLinuXino Lime"
+  mots_cles = ["olinuxino lime", "olinuxino-lime"]
+
+  [[famille.modele]]
+  code = "OXOLLIME2"
+  nom = "OLinuXino Lime2"
+  mots_cles = ["olinuxino lime2", "olinuxino-lime2"]
+
+  [[famille.modele]]
+  code = "OXOLMICRO"
+  nom = "OLinuXino Micro"
+  mots_cles = ["olinuxino micro", "olinuxino-micro"]
+
+  [[famille.modele]]
+  code = "OXOLMAXI"
+  nom = "OLinuXino Maxi"
+  mots_cles = ["olinuxino maxi", "olinuxino-maxi"]
+
+  [[famille.modele]]
+  code = "OXOLIMX233"
+  nom = "OLinuXino iMX233"
+  mots_cles = ["imx233 olinuxino", "imx233-olinuxino", "olinuxino imx233"]
+
+  [[famille.modele]]
+  code = "OXESP32POE"
+  nom = "ESP32-PoE"
+  mots_cles = ["esp32 poe", "esp32-poe"]
+
+  [[famille.modele]]
+  code = "OXESP32POEISO"
+  nom = "ESP32-POE-ISO"
+  mots_cles = ["esp32 poe iso", "esp32-poe-iso"]
+
+  [[famille.modele]]
+  code = "OXESP32DEVKITLIPO"
+  nom = "ESP32-DevKit-LiPo"
+  mots_cles = ["esp32 devkit lipo", "esp32-devkit-lipo"]
+
+[[famille]]
+cle = "sip"
+nom = "Sipeed (Lichee, Maix)"
+couleur = "#e53935"
+active = true
+
+  [[famille.modele]]
+  code = "SPLPZERO"
+  nom = "Lichee Pi Zero"
+  mots_cles = ["licheepi zero", "lichee pi zero"]
+
+  [[famille.modele]]
+  code = "SPLP4A"
+  nom = "Lichee Pi 4A"
+  mots_cles = ["licheepi 4a", "lichee pi 4a"]
+
+  [[famille.modele]]
+  code = "SPLP3A"
+  nom = "Lichee Pi 3A"
+  mots_cles = ["licheepi 3a", "lichee pi 3a"]
+
+  [[famille.modele]]
+  code = "SPLP3B"
+  nom = "Lichee Pi 3B"
+  mots_cles = ["licheepi 3b", "lichee pi 3b", "licheepi 3 b", "lichee pi 3 b"]
+
+  [[famille.modele]]
+  code = "SPLRV"
+  nom = "Lichee RV"
+  mots_cles = ["lichee rv"]
+
+  [[famille.modele]]
+  code = "SPLRVNANO"
+  nom = "Lichee RV Nano"
+  mots_cles = ["licheerv nano", "lichee rv nano"]
+
+  [[famille.modele]]
+  code = "SPLCONSOLE4A"
+  nom = "Lichee Console 4A"
+  mots_cles = ["lichee console 4a"]
+
+  [[famille.modele]]
+  code = "SPLCLUSTER4A"
+  nom = "Lichee Cluster 4A"
+  mots_cles = ["lichee cluster 4a"]
+
+  [[famille.modele]]
+  code = "SPMAIXBIT"
+  nom = "Maix Bit"
+  mots_cles = ["maix bit"]
+
+  [[famille.modele]]
+  code = "SPMAIXDUINO"
+  nom = "Maixduino"
+  mots_cles = ["maixduino"]
+
+  [[famille.modele]]
+  code = "SPMAIXCAM"
+  nom = "MaixCAM"
+  mots_cles = ["maixcam"]
+
+  [[famille.modele]]
+  code = "SPMAIXCAMPRO"
+  nom = "MaixCAM Pro"
+  mots_cles = ["maixcam pro"]
+
+[[famille]]
+cle = "mgp"
+nom = "MangoPi"
+couleur = "#ff9800"
+active = true
+
+  [[famille.modele]]
+  code = "MGMQPRO"
+  nom = "MQ-Pro"
+  mots_cles = ["mq pro", "mq-pro", "mangopi mq pro", "mangopi mq-pro", "mango pi mq pro", "mango pi mq-pro"]
+
+  [[famille.modele]]
+  code = "MGMQQUAD"
+  nom = "MQ-Quad"
+  mots_cles = ["mq quad", "mq-quad", "mangopi mq quad", "mangopi mq-quad", "mango pi mq quad", "mango pi mq-quad"]
+
+  [[famille.modele]]
+  code = "MGMQQUADPLUS"
+  nom = "MQ-Quad Plus"
+  mots_cles = ["mq quad+", "mq-quad+", "mq quad plus", "mq-quad plus", "mangopi mq quad+", "mangopi mq-quad+", "mangopi mq quad plus", "mangopi mq-quad plus"]
+
+  [[famille.modele]]
+  code = "MGMQDUAL"
+  nom = "MQ-Dual"
+  mots_cles = ["mq dual", "mq-dual", "mangopi mq dual", "mangopi mq-dual"]
+
+  [[famille.modele]]
+  code = "MGMQR"
+  nom = "MQ-R"
+  mots_cles = ["mangopi mq r", "mangopi mq-r", "mango pi mq r", "mango pi mq-r"]
+
+  [[famille.modele]]
+  code = "MGMQRT113"
+  nom = "MQ-R-T113"
+  mots_cles = ["mq r t113", "mq-r-t113", "mangopi mq r t113", "mangopi mq-r-t113"]
+
+  [[famille.modele]]
+  code = "MGMQRV"
+  nom = "MQ-RV"
+  mots_cles = ["mq rv", "mq-rv", "mangopi mq rv", "mangopi mq-rv"]
+
+[[famille]]
+cle = "cpi"
+nom = "Cool Pi"
+couleur = "#00bcd4"
+active = true
+
+  [[famille.modele]]
+  code = "CP4"
+  nom = "Cool Pi 4"
+  mots_cles = ["coolpi 4", "cool pi 4"]
+
+  [[famille.modele]]
+  code = "CP4B"
+  nom = "Cool Pi 4 Model B (4B)"
+  mots_cles = ["coolpi 4b", "cool pi 4b", "coolpi 4 b", "cool pi 4 b", "cool pi 4 model b"]
+
+  [[famille.modele]]
+  code = "CPCM5"
+  nom = "Cool Pi CM5"
+  mots_cles = ["coolpi cm5", "cool pi cm5"]
+
+  [[famille.modele]]
+  code = "CPCM5EVB"
+  nom = "Cool Pi CM5 EVB"
+  mots_cles = ["coolpi cm5 evb", "cool pi cm5 evb"]
+
+  [[famille.modele]]
+  code = "CPARMBIAN"
+  nom = "Cool Pi Armbian"
+  mots_cles = ["cool pi armbian"]
+
+[[famille]]
+cle = "mek"
+nom = "Mekotronics"
+couleur = "#546e7a"
+active = true
+
+  [[famille.modele]]
+  code = "MKR58"
+  nom = "Mekotronics R58"
+  mots_cles = ["mekotronics r58"]
+
+  [[famille.modele]]
+  code = "MKR58X"
+  nom = "Mekotronics R58X"
+  mots_cles = ["mekotronics r58x"]
+
+  [[famille.modele]]
+  code = "MKR58MINI"
+  nom = "Mekotronics R58 Mini"
+  mots_cles = ["mekotronics r58 mini"]
+
+  [[famille.modele]]
+  code = "MKR58MAX"
+  nom = "Mekotronics R58 Max"
+  mots_cles = ["mekotronics r58 max"]
+
+  [[famille.modele]]
+  code = "MKR58X4G"
+  nom = "Mekotronics R58X-4G"
+  mots_cles = ["mekotronics r58x 4g", "mekotronics r58x-4g"]
+
+  [[famille.modele]]
+  code = "MKRK3588"
+  nom = "Mekotronics RK3588"
+  mots_cles = ["mekotronics rk3588"]
+
+  [[famille.modele]]
+  code = "MKRK3568"
+  nom = "Mekotronics RK3568"
+  mots_cles = ["mekotronics rk3568"]
+
+[[famille]]
+cle = "wsh"
+nom = "Waveshare"
+couleur = "#1565c0"
+active = true
+
+  [[famille.modele]]
+  code = "WSCM4NANO"
+  nom = "CM4-NANO"
+  mots_cles = ["cm4 nano", "cm4-nano"]
+
+  [[famille.modele]]
+  code = "WSCM4IOBASE"
+  nom = "CM4-IO-BASE"
+  mots_cles = ["cm4 io base", "cm4-io-base"]
+
+  [[famille.modele]]
+  code = "WSCM4IOBASEB"
+  nom = "CM4-IO-BASE-B"
+  mots_cles = ["cm4 io base b", "cm4-io-base-b"]
+
+  [[famille.modele]]
+  code = "WSCM5IOBASE"
+  nom = "CM5-IO-BASE"
+  mots_cles = ["cm5 io base", "cm5-io-base"]
+
+  [[famille.modele]]
+  code = "WSRP2040PIZERO"
+  nom = "RP2040-PiZero"
+  mots_cles = ["rp2040 pizero", "rp2040-pizero"]
+
+  [[famille.modele]]
+  code = "WSESP32S3TOUCHLCD"
+  nom = "ESP32-S3-Touch-LCD"
+  mots_cles = ["esp32 s3 touch lcd", "esp32-s3-touch-lcd"]
+
+  [[famille.modele]]
+  code = "WSRP2040ZERO"
+  nom = "RP2040-Zero"
+  mots_cles = ["rp2040 zero", "rp2040-zero"]
+
+  [[famille.modele]]
+  code = "WSRP2040TINY"
+  nom = "RP2040-Tiny"
+  mots_cles = ["rp2040 tiny", "rp2040-tiny"]
+
+  [[famille.modele]]
+  code = "WSRP2040ONE"
+  nom = "RP2040-One"
+  mots_cles = ["rp2040 one", "rp2040-one"]
+
+  [[famille.modele]]
+  code = "WSESP32S3ZERO"
+  nom = "ESP32-S3-Zero"
+  mots_cles = ["esp32 s3 zero", "esp32-s3-zero"]
+
+[[famille]]
+cle = "dfr"
+nom = "DFRobot"
+couleur = "#f39c12"
+active = true
+
+  [[famille.modele]]
+  code = "DFESP32"
+  nom = "FireBeetle 2 ESP32"
+  mots_cles = ["firebeetle esp32", "firebeetle 2 esp32"]
+
+  [[famille.modele]]
+  code = "DFESP32S3"
+  nom = "FireBeetle 2 ESP32-S3"
+  mots_cles = ["firebeetle 2 esp32 s3", "firebeetle 2 esp32-s3"]
+
+  [[famille.modele]]
+  code = "DFESP32C6"
+  nom = "FireBeetle 2 ESP32-C6"
+  mots_cles = ["firebeetle 2 esp32 c6", "firebeetle 2 esp32-c6"]
+
+  [[famille.modele]]
+  code = "DFUNIHIKER"
+  nom = "UNIHIKER"
+  mots_cles = ["unihiker"]
+
+  [[famille.modele]]
+  code = "DFUNIHIKERM10"
+  nom = "UNIHIKER M10"
+  mots_cles = ["unihiker m10"]
+
+  [[famille.modele]]
+  code = "DFUNIHIKERK10"
+  nom = "UNIHIKER K10"
+  mots_cles = ["unihiker k10"]
+
+  [[famille.modele]]
+  code = "DFBEETLEESP32"
+  nom = "Beetle ESP32"
+  mots_cles = ["beetle esp32"]
+
+  [[famille.modele]]
+  code = "DFBEETLERP2040"
+  nom = "Beetle RP2040"
+  mots_cles = ["beetle rp2040"]
+
+  [[famille.modele]]
+  code = "DFROMEOESP32"
+  nom = "Romeo ESP32"
+  mots_cles = ["romeo esp32"]
+
+[[famille]]
+cle = "ard"
+nom = "Arduino"
+couleur = "#00878f"
+active = true
+
+  [[famille.modele]]
+  code = "ARUNOR3"
+  nom = "Uno R3"
+  mots_cles = ["uno r3", "uno rev3", "arduino uno r3", "arduino uno rev3"]
+
+  [[famille.modele]]
+  code = "UNOR4"
+  nom = "Uno R4"
+  mots_cles = ["uno r4"]
+
+  [[famille.modele]]
+  code = "ARUNOR4MINIMA"
+  nom = "Uno R4 Minima"
+  mots_cles = ["uno r4 minima"]
+
+  [[famille.modele]]
+  code = "ARUNOR4WIFI"
+  nom = "Uno R4 WiFi"
+  mots_cles = ["uno r4 wifi"]
+
+  [[famille.modele]]
+  code = "UNOQ"
+  nom = "Uno Q"
+  mots_cles = ["uno q"]
+
+  [[famille.modele]]
+  code = "MEGA"
+  nom = "Mega 2560"
+  mots_cles = ["mega 2560"]
+
+  [[famille.modele]]
+  code = "ARLEONARDO"
+  nom = "Leonardo"
+  mots_cles = ["arduino leonardo"]
+
+  [[famille.modele]]
+  code = "ARMICRO"
+  nom = "Micro"
+  mots_cles = ["arduino micro"]
+
+  [[famille.modele]]
+  code = "ARNANO"
+  nom = "Nano"
+  mots_cles = ["arduino nano"]
+
+  [[famille.modele]]
+  code = "ARNANOEVERY"
+  nom = "Nano Every"
+  mots_cles = ["nano every", "arduino nano every"]
+
+  [[famille.modele]]
+  code = "ARNANO33IOT"
+  nom = "Nano 33 IoT"
+  mots_cles = ["nano 33 iot", "arduino nano 33 iot"]
+
+  [[famille.modele]]
+  code = "ARNANO33BLE"
+  nom = "Nano 33 BLE"
+  mots_cles = ["nano 33 ble", "arduino nano 33 ble"]
+
+  [[famille.modele]]
+  code = "ARNANO33BLESENSE"
+  nom = "Nano 33 BLE Sense"
+  mots_cles = ["nano 33 ble sense", "arduino nano 33 ble sense"]
+
+  [[famille.modele]]
+  code = "NANOESP"
+  nom = "Nano ESP32"
+  mots_cles = ["nano esp32", "arduino nano esp32"]
+
+  [[famille.modele]]
+  code = "ARGIGAR1WIFI"
+  nom = "GIGA R1 WiFi"
+  mots_cles = ["giga r1"]
+
+  [[famille.modele]]
+  code = "ARPORTENTAH7"
+  nom = "Portenta H7"
+  mots_cles = ["portenta h7"]
+
+  [[famille.modele]]
+  code = "ARPORTENTAX8"
+  nom = "Portenta X8"
+  mots_cles = ["portenta x8"]
+
+  [[famille.modele]]
+  code = "ARPORTENTAC33"
+  nom = "Portenta C33"
+  mots_cles = ["portenta c33"]
+
+  [[famille.modele]]
+  code = "ARPORTENTAMACHINECON"
+  nom = "Portenta Machine Control"
+  mots_cles = ["portenta machine control"]
+
+  [[famille.modele]]
+  code = "AROPTA"
+  nom = "Opta"
+  mots_cles = ["arduino opta"]
+
+  [[famille.modele]]
+  code = "ARNICLAVISION"
+  nom = "Nicla Vision"
+  mots_cles = ["nicla vision"]
+
+  [[famille.modele]]
+  code = "ARNICLASENSEME"
+  nom = "Nicla Sense ME"
+  mots_cles = ["nicla sense me"]
+
+  [[famille.modele]]
+  code = "ARNICLAVOICE"
+  nom = "Nicla Voice"
+  mots_cles = ["nicla voice"]
+
+  [[famille.modele]]
+  code = "ARMKRZERO"
+  nom = "MKR Zero"
+  mots_cles = ["mkr zero"]
+
+  [[famille.modele]]
+  code = "ARMKRWIFI1010"
+  nom = "MKR WiFi 1010"
+  mots_cles = ["mkr wifi 1010"]
+
+  [[famille.modele]]
+  code = "ARMKRWAN1310"
+  nom = "MKR WAN 1310"
+  mots_cles = ["mkr wan 1310"]
+
+  [[famille.modele]]
+  code = "ARYN"
+  nom = "Yún"
+  mots_cles = ["arduino yun", "arduino yún"]
+
+  [[famille.modele]]
+  code = "ARDUE"
+  nom = "Due"
+  mots_cles = ["arduino due"]
+
+[[famille]]
+cle = "esp"
+nom = "ESP32"
+couleur = "#d9452b"
+active = true
+
+  [[famille.modele]]
+  code = "ESESP32DEVKITV1"
+  nom = "ESP32 DevKit V1"
+  mots_cles = ["esp32 devkit v1", "esp32-devkit-v1"]
+
+  [[famille.modele]]
+  code = "ESESP32WROOM32"
+  nom = "ESP32-WROOM-32"
+  mots_cles = ["esp wroom 32", "esp-wroom-32", "esp32 wroom 32", "esp32-wroom-32"]
+
+  [[famille.modele]]
+  code = "ESESP32WROVER"
+  nom = "ESP32-WROVER"
+  mots_cles = ["esp32 wrover", "esp32-wrover"]
+
+  [[famille.modele]]
+  code = "ESESP32S2"
+  nom = "ESP32-S2"
+  mots_cles = ["esp32 s2", "esp32-s2"]
+
+  [[famille.modele]]
+  code = "S3"
+  nom = "ESP32-S3"
+  mots_cles = ["esp32s3", "esp32 s3", "esp32-s3"]
+
+  [[famille.modele]]
+  code = "ESESP32C2"
+  nom = "ESP32-C2"
+  mots_cles = ["esp32 c2", "esp32-c2"]
+
+  [[famille.modele]]
+  code = "ESESP32C3"
+  nom = "ESP32-C3"
+  mots_cles = ["esp32c3", "esp32 c3", "esp32-c3"]
+
+  [[famille.modele]]
+  code = "ESESP32C5"
+  nom = "ESP32-C5"
+  mots_cles = ["esp32 c5", "esp32-c5"]
+
+  [[famille.modele]]
+  code = "C6"
+  nom = "ESP32-C6"
+  mots_cles = ["esp32c6", "esp32 c6", "esp32-c6"]
+
+  [[famille.modele]]
+  code = "ESESP32H2"
+  nom = "ESP32-H2"
+  mots_cles = ["esp32 h2", "esp32-h2"]
+
+  [[famille.modele]]
+  code = "ESESP32P4"
+  nom = "ESP32-P4"
+  mots_cles = ["esp32 p4", "esp32-p4"]
+
+  [[famille.modele]]
+  code = "ESESP32P4EV"
+  nom = "ESP32-P4 Function EV Board"
+  mots_cles = ["esp32 p4 function ev", "esp32-p4 function ev", "esp32 p4 function ev board", "esp32-p4-function-ev-board"]
+
+  [[famille.modele]]
+  code = "ESESP32S3BOX"
+  nom = "ESP32-S3-BOX"
+  mots_cles = ["esp32 s3 box", "esp32-s3-box"]
+
+  [[famille.modele]]
+  code = "ESESP32S3BOX3"
+  nom = "ESP32-S3-BOX-3"
+  mots_cles = ["esp32 s3 box 3", "esp32-s3-box-3"]
+
+  [[famille.modele]]
+  code = "ESESP32LYRAT"
+  nom = "ESP32-LyraT"
+  mots_cles = ["esp32 lyrat", "esp32-lyrat"]
+
+  [[famille.modele]]
+  code = "ESESP32KORVO"
+  nom = "ESP32-Korvo"
+  mots_cles = ["esp32 korvo", "esp32-korvo"]
+
+[[famille]]
+cle = "m5s"
+nom = "M5Stack"
+couleur = "#ff5722"
+active = true
+
+  [[famille.modele]]
+  code = "M5BASIC"
+  nom = "Basic"
+  mots_cles = ["m5stack basic"]
+
+  [[famille.modele]]
+  code = "M5GRAY"
+  nom = "Gray"
+  mots_cles = ["m5stack gray", "m5stack grey"]
+
+  [[famille.modele]]
+  code = "M5CORE2"
+  nom = "Core2"
+  mots_cles = ["m5core2", "m5stack core2"]
+
+  [[famille.modele]]
+  code = "M5CORES3"
+  nom = "CoreS3"
+  mots_cles = ["m5cores3", "m5stack cores3"]
+
+  [[famille.modele]]
+  code = "M5CORES3SE"
+  nom = "CoreS3 SE"
+  mots_cles = ["cores3 se", "m5stack cores3 se"]
+
+  [[famille.modele]]
+  code = "M5COREINK"
+  nom = "CoreInk"
+  mots_cles = ["coreink", "m5stack coreink"]
+
+  [[famille.modele]]
+  code = "M5COREMP135"
+  nom = "CoreMP135"
+  mots_cles = ["coremp135"]
+
+  [[famille.modele]]
+  code = "M5ATOMLITE"
+  nom = "Atom Lite"
+  mots_cles = ["atomlite", "atom lite"]
+
+  [[famille.modele]]
+  code = "M5ATOMMATRIX"
+  nom = "Atom Matrix"
+  mots_cles = ["atom matrix"]
+
+  [[famille.modele]]
+  code = "M5ATOMS3"
+  nom = "AtomS3"
+  mots_cles = ["atoms3", "atom s3", "atoms3 lite", "atom s3 lite"]
+
+  [[famille.modele]]
+  code = "M5ATOMS3R"
+  nom = "AtomS3R"
+  mots_cles = ["atoms3r", "atom s3r"]
+
+  [[famille.modele]]
+  code = "M5STAMPPICO"
+  nom = "Stamp Pico"
+  mots_cles = ["stamp pico", "m5stamp pico"]
+
+  [[famille.modele]]
+  code = "M5STAMPS3"
+  nom = "Stamp S3"
+  mots_cles = ["stamp s3", "m5stamps3", "m5stamp s3"]
+
+  [[famille.modele]]
+  code = "M5CARDPUTER"
+  nom = "Cardputer"
+  mots_cles = ["cardputer"]
+
+  [[famille.modele]]
+  code = "M5PAPER"
+  nom = "Paper"
+  mots_cles = ["m5paper", "m5stack paper"]
+
+  [[famille.modele]]
+  code = "M5DIAL"
+  nom = "Dial"
+  mots_cles = ["m5dial", "m5stack dial"]
+
+  [[famille.modele]]
+  code = "M5TOUGH"
+  nom = "Tough"
+  mots_cles = ["m5stack tough"]
+
+[[famille]]
+cle = "see"
+nom = "Seeed Studio"
+couleur = "#8bc34a"
+active = true
+
+  [[famille.modele]]
+  code = "SEODYSSEYX86J4105"
+  nom = "ODYSSEY X86J4105"
+  mots_cles = ["odyssey x86j4105", "odyssey-x86j4105"]
+
+  [[famille.modele]]
+  code = "SEODYSSEYX86J4125"
+  nom = "ODYSSEY X86J4125"
+  mots_cles = ["odyssey x86j4125", "odyssey-x86j4125"]
+
+  [[famille.modele]]
+  code = "SEODYSSEYX86J4125V2"
+  nom = "ODYSSEY X86J4125 V2"
+  mots_cles = ["odyssey x86j4125 v2", "odyssey-x86j4125 v2"]
+
+  [[famille.modele]]
+  code = "SERCJ1010"
+  nom = "reComputer J1010"
+  mots_cles = ["recomputer j1010"]
+
+  [[famille.modele]]
+  code = "SERCJ1020"
+  nom = "reComputer J1020"
+  mots_cles = ["recomputer j1020"]
+
+  [[famille.modele]]
+  code = "SERCJ2011"
+  nom = "reComputer J2011"
+  mots_cles = ["recomputer j2011"]
+
+  [[famille.modele]]
+  code = "SERCJ2021"
+  nom = "reComputer J2021"
+  mots_cles = ["recomputer j2021"]
+
+  [[famille.modele]]
+  code = "SERCJ4011"
+  nom = "reComputer J4011"
+  mots_cles = ["recomputer j4011"]
+
+  [[famille.modele]]
+  code = "SERCJ4012"
+  nom = "reComputer J4012"
+  mots_cles = ["recomputer j4012"]
+
+  [[famille.modele]]
+  code = "SERCINDUSTRIAL"
+  nom = "reComputer Industrial"
+  mots_cles = ["recomputer industrial"]
+
+  [[famille.modele]]
+  code = "SERCRK3588"
+  nom = "reComputer RK3588"
+  mots_cles = ["recomputer rk3588"]
+
+  [[famille.modele]]
+  code = "SERCRK3576"
+  nom = "reComputer RK3576"
+  mots_cles = ["recomputer rk3576"]
+
+  [[famille.modele]]
+  code = "SEXIAOSAMD21"
+  nom = "XIAO SAMD21"
+  mots_cles = ["xiao samd21"]
+
+  [[famille.modele]]
+  code = "SEXIAORP2040"
+  nom = "XIAO RP2040"
+  mots_cles = ["xiao rp2040"]
+
+  [[famille.modele]]
+  code = "SEXIAONRF52840"
+  nom = "XIAO nRF52840"
+  mots_cles = ["xiao nrf52840"]
+
+  [[famille.modele]]
+  code = "SEXIAOESP32C3"
+  nom = "XIAO ESP32C3"
+  mots_cles = ["xiao esp32c3", "xiao esp32 c3", "xiao esp32-c3"]
+
+  [[famille.modele]]
+  code = "SEXIAOESP32S3"
+  nom = "XIAO ESP32S3"
+  mots_cles = ["xiao esp32s3", "xiao esp32 s3", "xiao esp32-s3"]
+
+  [[famille.modele]]
+  code = "SEXIAOESP32S3SENSE"
+  nom = "XIAO ESP32S3 Sense"
+  mots_cles = ["xiao esp32s3 sense", "xiao esp32 s3 sense", "xiao esp32-s3 sense"]
+
+  [[famille.modele]]
+  code = "SEXIAOESP32C6"
+  nom = "XIAO ESP32C6"
+  mots_cles = ["xiao esp32c6", "xiao esp32 c6", "xiao esp32-c6"]
+
+  [[famille.modele]]
+  code = "SEXIAORP2350"
+  nom = "XIAO RP2350"
+  mots_cles = ["xiao rp2350"]
+
+  [[famille.modele]]
+  code = "SEXIAONRF54L15"
+  nom = "XIAO nRF54L15"
+  mots_cles = ["xiao nrf54l15"]
+
+  [[famille.modele]]
+  code = "SEWIOTERMINAL"
+  nom = "Wio Terminal"
+  mots_cles = ["wio terminal"]
+
+  [[famille.modele]]
+  code = "SEWIOLITE"
+  nom = "Wio Lite"
+  mots_cles = ["wio lite"]
+
+  [[famille.modele]]
+  code = "SEWIOE5"
+  nom = "Wio-E5"
+  mots_cles = ["wio e5", "wio-e5"]
+
+  [[famille.modele]]
+  code = "SEWIOTRACKER"
+  nom = "Wio Tracker"
+  mots_cles = ["wio tracker"]
+
+  [[famille.modele]]
+  code = "SEGROVEAIHAT"
+  nom = "Grove AI HAT"
+  mots_cles = ["grove ai hat"]
+
+  [[famille.modele]]
+  code = "SEGROVEVISIONAI"
+  nom = "Grove Vision AI"
+  mots_cles = ["grove vision ai"]
+
+  [[famille.modele]]
+  code = "SESENSECAP"
+  nom = "SenseCAP"
+  mots_cles = ["sensecap"]
+
+[[famille]]
+cle = "ecw"
+nom = "Elecrow"
+couleur = "#2196f3"
+active = true
+
+  [[famille.modele]]
+  code = "ECCROWPI"
+  nom = "CrowPi"
+  mots_cles = ["crowpi"]
+
+  [[famille.modele]]
+  code = "ECCROWPI2"
+  nom = "CrowPi2"
+  mots_cles = ["crowpi2", "crowpi 2"]
+
+  [[famille.modele]]
+  code = "ECCROWPIL"
+  nom = "CrowPi L"
+  mots_cles = ["crowpi l"]
+
+  [[famille.modele]]
+  code = "ECCROWPI3"
+  nom = "CrowPi3"
+  mots_cles = ["crowpi3", "crowpi 3"]
+
+  [[famille.modele]]
+  code = "ECCROWPIRASPBERRYPIK"
+  nom = "CrowPi Raspberry Pi Kit"
+  mots_cles = ["crowpi raspberry pi kit"]
+
+  [[famille.modele]]
+  code = "ECCROWPANELESP32"
+  nom = "CrowPanel ESP32"
+  mots_cles = ["crowpanel", "crowpanel esp32"]
+
+  [[famille.modele]]
+  code = "ECCROWPANELADVANCE"
+  nom = "CrowPanel Advance"
+  mots_cles = ["crowpanel advance"]
+
+  [[famille.modele]]
+  code = "ECCROWPANELPICO"
+  nom = "CrowPanel Pico"
+  mots_cles = ["crowpanel pico"]
+
+  [[famille.modele]]
+  code = "ECCROWDUINO"
+  nom = "Crowduino"
+  mots_cles = ["crowduino"]
+
+  [[famille.modele]]
+  code = "ECCROWTAIL"
+  nom = "Crowtail"
+  mots_cles = ["crowtail"]
+
+  [[famille.modele]]
+  code = "ECCROWBOT"
+  nom = "CrowBot"
+  mots_cles = ["crowbot"]
+
+[[famille]]
+cle = "ada"
+nom = "Adafruit"
+couleur = "#000000"
+active = true
+
+  [[famille.modele]]
+  code = "AFFEATHERRP2040"
+  nom = "Feather RP2040"
+  mots_cles = ["feather rp2040"]
+
+  [[famille.modele]]
+  code = "AFFEATHERESP32S3"
+  nom = "Feather ESP32-S3"
+  mots_cles = ["feather esp32 s3", "feather esp32-s3"]
+
+  [[famille.modele]]
+  code = "AFFEATHERM4EXPRESS"
+  nom = "Feather M4 Express"
+  mots_cles = ["feather m4 express"]
+
+  [[famille.modele]]
+  code = "AFFEATHERNRF52840"
+  nom = "Feather nRF52840"
+  mots_cles = ["feather nrf52840"]
+
+  [[famille.modele]]
+  code = "AFMETROM4"
+  nom = "Metro M4"
+  mots_cles = ["metro m4"]
+
+  [[famille.modele]]
+  code = "AFMETRORP2040"
+  nom = "Metro RP2040"
+  mots_cles = ["metro rp2040"]
+
+  [[famille.modele]]
+  code = "AFCPEXPRESS"
+  nom = "Circuit Playground Express"
+  mots_cles = ["circuit playground express"]
+
+  [[famille.modele]]
+  code = "AFCPBLUEFRUIT"
+  nom = "Circuit Playground Bluefruit"
+  mots_cles = ["circuit playground bluefruit"]
+
+  [[famille.modele]]
+  code = "AFQTPYRP2040"
+  nom = "QT Py RP2040"
+  mots_cles = ["qt py rp2040"]
+
+  [[famille.modele]]
+  code = "AFQTPYESP32S3"
+  nom = "QT Py ESP32-S3"
+  mots_cles = ["qt py esp32 s3", "qt py esp32-s3"]
+
+  [[famille.modele]]
+  code = "AFITSYBITSYRP2040"
+  nom = "ItsyBitsy RP2040"
+  mots_cles = ["itsybitsy rp2040"]
+
+  [[famille.modele]]
+  code = "AFITSYBITSYM4"
+  nom = "ItsyBitsy M4"
+  mots_cles = ["itsybitsy m4"]
+
+  [[famille.modele]]
+  code = "AFTRINKETM0"
+  nom = "Trinket M0"
+  mots_cles = ["trinket m0"]
+
+  [[famille.modele]]
+  code = "AFGRANDCENTRALM4"
+  nom = "Grand Central M4"
+  mots_cles = ["grand central m4"]
+
+  [[famille.modele]]
+  code = "AFMATRIXPORTAL"
+  nom = "Matrix Portal"
+  mots_cles = ["matrixportal", "matrix portal"]
+
+  [[famille.modele]]
+  code = "AFPYPORTAL"
+  nom = "PyPortal"
+  mots_cles = ["pyportal"]
+
+  [[famille.modele]]
+  code = "AFCLUE"
+  nom = "CLUE"
+  mots_cles = ["adafruit clue"]
+
+[[famille]]
+cle = "spf"
+nom = "SparkFun"
+couleur = "#e0311c"
+active = true
+
+  [[famille.modele]]
+  code = "SKREDBOARD"
+  nom = "RedBoard"
+  mots_cles = ["sparkfun redboard"]
+
+  [[famille.modele]]
+  code = "SKREDBOARDARTEMIS"
+  nom = "RedBoard Artemis"
+  mots_cles = ["redboard artemis"]
+
+  [[famille.modele]]
+  code = "SKTHINGPLUSESP32"
+  nom = "Thing Plus ESP32"
+  mots_cles = ["thing plus esp32"]
+
+  [[famille.modele]]
+  code = "SKTHINGPLUSRP2040"
+  nom = "Thing Plus RP2040"
+  mots_cles = ["thing plus rp2040"]
+
+  [[famille.modele]]
+  code = "SKPROMICRORP2040"
+  nom = "Pro Micro RP2040"
+  mots_cles = ["pro micro rp2040"]
+
+  [[famille.modele]]
+  code = "SKMICROMOD"
+  nom = "MicroMod"
+  mots_cles = ["sparkfun micromod"]
+
+  [[famille.modele]]
+  code = "SKRTKSURVEYOR"
+  nom = "RTK Surveyor"
+  mots_cles = ["rtk surveyor"]
+
+  [[famille.modele]]
+  code = "SKEDGE"
+  nom = "Edge"
+  mots_cles = ["sparkfun edge"]
+
+  [[famille.modele]]
+  code = "SKQWIICMICRO"
+  nom = "Qwiic Micro"
+  mots_cles = ["qwiic micro"]
+
+  [[famille.modele]]
+  code = "SKIOTREDBOARD"
+  nom = "IoT RedBoard"
+  mots_cles = ["iot redboard"]
+
+[[famille]]
+cle = "upb"
+nom = "UP Board (AAEON)"
+couleur = "#1a237e"
+active = true
+
+  [[famille.modele]]
+  code = "UPBOARD"
+  nom = "UP Board"
+  mots_cles = ["up board", "aaeon up board"]
+
+  [[famille.modele]]
+  code = "UPBOARD2"
+  nom = "UP Board 2"
+  mots_cles = ["up board 2"]
+
+  [[famille.modele]]
+  code = "UPSQ"
+  nom = "UP Squared"
+  mots_cles = ["up squared"]
+
+  [[famille.modele]]
+  code = "UPSQV2"
+  nom = "UP Squared V2"
+  mots_cles = ["up squared v2"]
+
+  [[famille.modele]]
+  code = "UPSQPRO"
+  nom = "UP Squared Pro"
+  mots_cles = ["up squared pro"]
+
+  [[famille.modele]]
+  code = "UPSQ6000"
+  nom = "UP Squared 6000"
+  mots_cles = ["up squared 6000"]
+
+  [[famille.modele]]
+  code = "UPXT"
+  nom = "UP Xtreme"
+  mots_cles = ["up xtreme"]
+
+  [[famille.modele]]
+  code = "UPXTI11"
+  nom = "UP Xtreme i11"
+  mots_cles = ["up xtreme i11"]
+
+  [[famille.modele]]
+  code = "UPXTI14"
+  nom = "UP Xtreme i14"
+  mots_cles = ["up xtreme i14"]
+
+  [[famille.modele]]
+  code = "UPCORE"
+  nom = "UP Core"
+  mots_cles = ["up core"]
+
+  [[famille.modele]]
+  code = "UPCOREPLUS"
+  nom = "UP Core Plus"
+  mots_cles = ["up core+", "up core plus"]
+
+  [[famille.modele]]
+  code = "UPUP4000"
+  nom = "UP 4000"
+  mots_cles = ["up 4000"]
+
+  [[famille.modele]]
+  code = "UPUP7000"
+  nom = "UP 7000"
+  mots_cles = ["up 7000"]
+
+[[famille]]
+cle = "aae"
+nom = "AAEON industriel"
+couleur = "#37474f"
+active = true
+
+  [[famille.modele]]
+  code = "AEPICOTGU4"
+  nom = "PICO-TGU4"
+  mots_cles = ["pico tgu4", "pico-tgu4"]
+
+  [[famille.modele]]
+  code = "AEPICOADN4"
+  nom = "PICO-ADN4"
+  mots_cles = ["pico adn4", "pico-adn4"]
+
+  [[famille.modele]]
+  code = "AEBOXER8640AI"
+  nom = "BOXER-8640AI"
+  mots_cles = ["boxer 8640ai", "boxer-8640ai"]
+
+  [[famille.modele]]
+  code = "AEBOXER8651AI"
+  nom = "BOXER-8651AI"
+  mots_cles = ["boxer 8651ai", "boxer-8651ai"]
+
+  [[famille.modele]]
+  code = "AEBOXER8652AI"
+  nom = "BOXER-8652AI"
+  mots_cles = ["boxer 8652ai", "boxer-8652ai"]
+
+  [[famille.modele]]
+  code = "AEBOXER8653AI"
+  nom = "BOXER-8653AI"
+  mots_cles = ["boxer 8653ai", "boxer-8653ai"]
+
+[[famille]]
+cle = "auv"
+nom = "Auvidea"
+couleur = "#455a64"
+active = true
+
+  [[famille.modele]]
+  code = "AVJNX30"
+  nom = "JNX30"
+  mots_cles = ["jnx30", "jnx30 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX30D"
+  nom = "JNX30D"
+  mots_cles = ["jnx30d", "jnx30d carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX40"
+  nom = "JNX40"
+  mots_cles = ["jnx40", "jnx40 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX42"
+  nom = "JNX42"
+  mots_cles = ["jnx42", "jnx42 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX45"
+  nom = "JNX45"
+  mots_cles = ["jnx45", "jnx45 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX46"
+  nom = "JNX46"
+  mots_cles = ["jnx46", "jnx46 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX47"
+  nom = "JNX47"
+  mots_cles = ["jnx47", "jnx47 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX48"
+  nom = "JNX48"
+  mots_cles = ["jnx48", "jnx48 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX55"
+  nom = "JNX55"
+  mots_cles = ["jnx55", "jnx55 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX60"
+  nom = "JNX60"
+  mots_cles = ["jnx60", "jnx60 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX65"
+  nom = "JNX65"
+  mots_cles = ["jnx65", "jnx65 carrier"]
+
+  [[famille.modele]]
+  code = "AVJNX75"
+  nom = "JNX75"
+  mots_cles = ["jnx75", "jnx75 carrier"]
+
+[[famille]]
+cle = "tdx"
+nom = "Toradex"
+couleur = "#0277bd"
+active = true
+
+  [[famille.modele]]
+  code = "TXVERDINIMX8MMINI"
+  nom = "Verdin iMX8M Mini"
+  mots_cles = ["verdin imx8m mini", "verdin imx8m-mini", "verdin i.mx 8m mini"]
+
+  [[famille.modele]]
+  code = "TXVERDINIMX8MPLUS"
+  nom = "Verdin iMX8M Plus"
+  mots_cles = ["verdin imx8m+", "verdin i.mx 8m+", "verdin imx8m plus", "verdin imx8m-plus", "verdin i.mx 8m plus"]
+
+  [[famille.modele]]
+  code = "TXVERDINAM62"
+  nom = "Verdin AM62"
+  mots_cles = ["verdin am62"]
+
+  [[famille.modele]]
+  code = "TXVERDINAM62P"
+  nom = "Verdin AM62P"
+  mots_cles = ["verdin am62p"]
+
+  [[famille.modele]]
+  code = "TXAPALISIMX8"
+  nom = "Apalis iMX8"
+  mots_cles = ["apalis imx8", "apalis i.mx 8"]
+
+  [[famille.modele]]
+  code = "TXAPALISIMX8X"
+  nom = "Apalis iMX8X"
+  mots_cles = ["apalis imx8x", "apalis i.mx 8x"]
+
+  [[famille.modele]]
+  code = "TXCOLIBRIIMX7"
+  nom = "Colibri iMX7"
+  mots_cles = ["colibri imx7", "colibri i.mx 7"]
+
+  [[famille.modele]]
+  code = "TXCOLIBRIIMX8X"
+  nom = "Colibri iMX8X"
+  mots_cles = ["colibri imx8x", "colibri i.mx 8x"]
+
+  [[famille.modele]]
+  code = "TXAQUILAAM69"
+  nom = "Aquila AM69"
+  mots_cles = ["aquila am69"]
+
+[[famille]]
+cle = "myr"
+nom = "MYIR"
+couleur = "#6d4c41"
+active = true
+
+  [[famille.modele]]
+  code = "MYMYCY6ULX"
+  nom = "MYC-Y6ULX"
+  mots_cles = ["myc y6ulx", "myc-y6ulx"]
+
+  [[famille.modele]]
+  code = "MYMYCY7Z010"
+  nom = "MYC-Y7Z010"
+  mots_cles = ["myc y7z010", "myc-y7z010"]
+
+  [[famille.modele]]
+  code = "MYMYCY7Z020"
+  nom = "MYC-Y7Z020"
+  mots_cles = ["myc y7z020", "myc-y7z020"]
+
+  [[famille.modele]]
+  code = "MYMYCC8MMX"
+  nom = "MYC-C8MMX"
+  mots_cles = ["myc c8mmx", "myc-c8mmx"]
+
+  [[famille.modele]]
+  code = "MYMYCC8MMQ"
+  nom = "MYC-C8MMQ"
+  mots_cles = ["myc c8mmq", "myc-c8mmq"]
+
+  [[famille.modele]]
+  code = "MYMYDC8MMX"
+  nom = "MYD-C8MMX"
+  mots_cles = ["myd c8mmx", "myd-c8mmx"]
+
+  [[famille.modele]]
+  code = "MYMYDC8MMQ"
+  nom = "MYD-C8MMQ"
+  mots_cles = ["myd c8mmq", "myd-c8mmq"]
+
+  [[famille.modele]]
+  code = "MYMYDYA15XC"
+  nom = "MYD-YA15XC"
+  mots_cles = ["myd ya15xc", "myd-ya15xc"]
+
+  [[famille.modele]]
+  code = "MYMYDYT507H"
+  nom = "MYD-YT507H"
+  mots_cles = ["myd yt507h", "myd-yt507h"]
+
+  [[famille.modele]]
+  code = "MYMYDJX8MPQ"
+  nom = "MYD-JX8MPQ"
+  mots_cles = ["myd jx8mpq", "myd-jx8mpq"]
+
+[[famille]]
+cle = "flx"
+nom = "Forlinx"
+couleur = "#5d4037"
+active = true
+
+  [[famille.modele]]
+  code = "FXOKMX8MPC"
+  nom = "OKMX8MP-C"
+  mots_cles = ["okmx8mp c", "okmx8mp-c"]
+
+  [[famille.modele]]
+  code = "FXOKMX8MMC"
+  nom = "OKMX8MM-C"
+  mots_cles = ["okmx8mm c", "okmx8mm-c"]
+
+  [[famille.modele]]
+  code = "FXOK3566C"
+  nom = "OK3566-C"
+  mots_cles = ["ok3566 c", "ok3566-c"]
+
+  [[famille.modele]]
+  code = "FXOK3568C"
+  nom = "OK3568-C"
+  mots_cles = ["ok3568 c", "ok3568-c"]
+
+  [[famille.modele]]
+  code = "FXOK3588C"
+  nom = "OK3588-C"
+  mots_cles = ["ok3588 c", "ok3588-c"]
+
+  [[famille.modele]]
+  code = "FXOK6254C"
+  nom = "OK6254-C"
+  mots_cles = ["ok6254 c", "ok6254-c"]
+
+  [[famille.modele]]
+  code = "FXOKMX93"
+  nom = "OK-MX93"
+  mots_cles = ["ok mx93", "ok-mx93"]
+
+  [[famille.modele]]
+  code = "FXOKMX8MPQ"
+  nom = "OK-MX8MPQ"
+  mots_cles = ["ok mx8mpq", "ok-mx8mpq"]
+

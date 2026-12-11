@@ -1,0 +1,39 @@
+# Mots d'exclusion conseillés, en plus de ceux de la maquette (repris des règles de la première version).
+# Bouton « Ajouter les mots conseillés » de Cartes suivies → Mots d'exclusion (aperçu des fiches masquées avant de
+# confirmer), ou Réglages → Sauvegarde → Importer… (les mots déjà présents sont ignorés).
+# Mesurés le 10/12/2026 sur le catalogue réel de Pimoroni.
+[catalogue]
+exclusions = [
+  # produits tiers « pour » une carte
+  "for", "pour", "compatible", "für", "voor", "para",
+  # kits, lots
+  "kits", "bundle", "pack", "lot de", "set", "zubehör",
+  # boîtiers, refroidissement
+  "pibow", "coque", "enclosure", "bumper", "cooling", "heatsink", "heat sink", "fan", "ventilateur", "dissipateur",
+  "gehäuse", "kühler", "lüfter",
+  # cartes filles, extensions
+  "bonnet", "breakout", "io board", "expansion", "shim", "base", "pcie", "m.2", "nvme", "ssd", "poe", "rtc",
+  # alimentation, câbles, écrans, caméras
+  "power", "supply", "psu", "netzteil", "adapter", "charger", "chargeur", "kabel", "usb", "hdmi", "screen", "touch",
+  "camera", "caméra", "battery", "batterie",
+  # divers
+  "sd card", "micro sd", "microsd", "carrier", "stand", "mount", "sticker", "book", "livre", "magazine", "guide", "probe", "programmer",
+  "jig", "breadboard", "antenna", "antenne", "get started",
+  # outils, cartes d'extension, cartes SD préinstallées (11/12/2026)
+  "tool", "outil", "addon", "add-on", "sdcard", "sd-card", "preinstalled", "emmc module", "module emmc",
+  # accessoires dans d'autres langues, relevés le 11/12/2026 dans les titres de 67 boutiques
+  "contenitore", "alimentatore", "dissipatore", "ventola",          # italien
+  "per", "supporto", "libro", "box",                                 # italien (« per » = pour), relevés chez Futura
+  "pentru", "compatibil",                                            # roumain (« pentru » = pour), relevés chez Optimus
+  "ebook", "e-book", "webinar", "corso",                             # livres et formations
+  "einsteigerset", "starterset", "kühlkörper",                       # allemand
+  "behuizing", "voeding", "koeling",                                 # néerlandais
+  "pouzdro", "krabička", "chladič",                                  # tchèque
+  "obudowa", "zasilacz", "radiator",                                 # polonais
+  "carcasa", "caja", "fuente de alimentación",                       # espagnol
+  "för", "kylare",                                                   # suédois
+  "用", "ケース", "キット",                                            # japonais (« pour », boîtier, kit)
+  # relevés le 11/12/2026 en relisant 14 981 titres avec la règle plus fine de la 1.9.0 (cartes d'extension, lots)
+  "cape", "bridge board", "sada", "pachet", "alimentator", "carcasă", "cablu", "プロトタイプ",
+  "zestaw", "hub",                                                   # lot (polonais), concentrateur USB
+]

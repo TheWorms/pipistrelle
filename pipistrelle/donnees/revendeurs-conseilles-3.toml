@@ -1,0 +1,64 @@
+# Revendeurs trouvés en rapprochant trois annuaires de revendeurs (11/12/2026), vérifiés le jour même avec la même
+# politesse (10 requêtes au plus par site, robots.txt respecté) et ajoutés d'office au démarrage, une seule fois.
+
+[[source]]
+vendor = "Orange Pi Shop"      # Orange Pi : 9 fiches lues (catalogue entier : 15 produits, 1 requête)
+country = "FR"
+adapter = "shopify_collection"
+url = "https://orange-pi.fr"
+currency = "EUR"
+max_pages = 1
+intervalle = 600
+
+[[source]]
+vendor = "RaspberryPi.dk"      # Raspberry Pi : 61 fiches lues sur la première page de l'API
+country = "DK"
+adapter = "woocommerce"
+url = "https://raspberrypi.dk"
+queries = ["raspberry pi"]
+max_pages = 2
+currency = "DKK"
+intervalle = 900
+
+[[source]]
+vendor = "OpenELAB"            # Banana Pi : 22 fiches lues
+country = "CN"
+adapter = "shopify_collection"
+url = "https://openelab.io/collections/banana-pi-single-board-computer"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "SoundImports"        # Khadas (VIM3 lu avec prix et stock)
+country = "NL"
+adapter = "html"
+url = "https://www.soundimports.eu/en/brands/khadas/"
+pages = 1
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "Eckstein"            # Waveshare : cartes ESP32 lues avec prix et stock
+country = "DE"
+adapter = "html"
+url = "https://eckstein-shop.de/Waveshare_EN"
+pages = 1
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "Sparwan"             # Seeed Studio (SenseCAP) : 5 fiches lues
+country = "FR"
+adapter = "shopify_collection"
+url = "https://sparwan.com/collections/seeed-studio"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "kiboTEK"             # ZimaBoard 2, versions européennes : 3 fiches lues
+country = "ES"
+adapter = "woocommerce"
+url = "https://www.kibotek.com"
+queries = ["zimaboard"]
+max_pages = 1
+intervalle = 900

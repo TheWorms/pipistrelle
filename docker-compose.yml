@@ -1,0 +1,88 @@
+# Pipistrelle et ses services optionnels.
+#   docker compose up -d                                  Pipistrelle seul (port 8080)
+#   docker compose --profile vpn up -d                    + Gluetun (échelon VPN)
+#   docker compose --profile vpn --profile cloudflare up -d   + FlareSolverr
+# Réglages dans le fichier .env (copier .env.example). Après un changement de Gluetun :
+#   docker compose down && docker compose --profile vpn up -d     (jamais un simple restart)
+name: pipistrelle
+
+services:
+  pipistrelle:
+    build: .
+    image: pipistrelle:local
+    container_name: pipistrelle
+    restart: unless-stopped
+    init: true                     # les signaux d'arrêt arrivent bien au programme (docker stop, mise à jour)
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL                        # le programme tourne sans droits d'administration et n'en a besoin d'aucun
+    ports:
+      - "8080:8080"
+    environment:
+      PIPISTRELLE_ADMIN_USER: ${PIPISTRELLE_ADMIN_USER:-}
+      PIPISTRELLE_ADMIN_PASSWORD: ${PIPISTRELLE_ADMIN_PASSWORD:-}
+      PIPISTRELLE_PUBLIC_URL: ${PIPISTRELLE_PUBLIC_URL:-}
+      PIPISTRELLE_PROXY_FIX: ${PIPISTRELLE_PROXY_FIX:-0}
+      PIPISTRELLE_TRUSTED_PROXY: ${PIPISTRELLE_TRUSTED_PROXY:-}
+      PIPISTRELLE_COOKIE_SECURE: ${PIPISTRELLE_COOKIE_SECURE:-0}
+      PIPISTRELLE_SCANNER: ${PIPISTRELLE_SCANNER:-1}
+      PIPISTRELLE_VPN_PROXY: http://gluetun:8888
+      PIPISTRELLE_VPN_CONTROLE: http://gluetun:8000
+      PIPISTRELLE_GLUETUN_API_KEY: ${PIPISTRELLE_GLUETUN_API_KEY:-}
+      PIPISTRELLE_VPN_FOURNISSEUR: ${VPN_SERVICE_PROVIDER:-}
+      PIPISTRELLE_VPN_PAYS: ${SERVER_COUNTRIES:-}
+      PIPISTRELLE_FLARESOLVERR_URL: http://flaresolverr:8191/v1
+      PIPISTRELLE_CA_FILE: ${PIPISTRELLE_CA_FILE:-}
+      TZ: ${TZ:-Europe/Paris}
+    volumes:
+      - ./data:/app/data
+      # Réglages propres à un serveur (ex. autorité de certification maison) : dans
+      # docker-compose.override.yml (non versionné), jamais ici, pour que « git pull » reste possible.
+    mem_limit: 384m
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+
+  gluetun:
+    image: qmcgaw/gluetun:v3
+    container_name: gluetun
+    profiles: ["vpn"]
+    restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      VPN_SERVICE_PROVIDER: ${VPN_SERVICE_PROVIDER:-protonvpn}
+      VPN_TYPE: ${VPN_TYPE:-wireguard}
+      WIREGUARD_PRIVATE_KEY: ${WIREGUARD_PRIVATE_KEY:-}
+      SERVER_COUNTRIES: ${SERVER_COUNTRIES:-}
+      # fournisseur « custom » (fichier WireGuard .conf) ; vides pour un fournisseur connu
+      WIREGUARD_ADDRESSES: ${WIREGUARD_ADDRESSES:-}
+      WIREGUARD_PUBLIC_KEY: ${WIREGUARD_PUBLIC_KEY:-}
+      WIREGUARD_PRESHARED_KEY: ${WIREGUARD_PRESHARED_KEY:-}
+      VPN_ENDPOINT_IP: ${VPN_ENDPOINT_IP:-}
+      VPN_ENDPOINT_PORT: ${VPN_ENDPOINT_PORT:-}
+      HTTPPROXY: "on"
+      HTTPPROXY_STEALTH: "on"
+      FIREWALL_INPUT_PORTS: "8888,8000"
+      HTTP_CONTROL_SERVER_AUTH_DEFAULT_ROLE: '{"auth":"apikey","apikey":"${PIPISTRELLE_GLUETUN_API_KEY:-}"}'
+      TZ: ${TZ:-Europe/Paris}
+    mem_limit: 192m
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    profiles: ["cloudflare"]
+    restart: unless-stopped
+    environment:
+      LOG_LEVEL: info
+      TZ: ${TZ:-Europe/Paris}
+    mem_limit: 1g
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}

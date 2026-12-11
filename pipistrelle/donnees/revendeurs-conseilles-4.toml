@@ -1,0 +1,88 @@
+# Revendeurs « à finir » rendus lisibles par la lecture du rayon (1.10.0, 11/12/2026) : les vignettes de la page de
+# liste portent déjà nom, prix et stock, en une requête par page (méthode « liste », pipistrelle/rayon.py).
+# Vérifiés le 11/12/2026 sur les pages relevées ce jour-là (15 requêtes au plus par site pour ces 19
+# revendeurs « à finir »), puis relus hors ligne. Ajoutés d'office au démarrage, une seule fois.
+# Hors d'Europe : importés désactivés (actif = false).
+
+[[source]]
+vendor = "Botland"             # 19 fiches lues sur 3 rayons (prix TTC en złoty, stock par le bouton « Do koszyka »)
+country = "PL"
+adapter = "liste"
+url = "https://botland.com.pl/1654-raspberry-pi-5"
+urls = ["https://botland.com.pl/1654-raspberry-pi-5", "https://botland.com.pl/1012-raspberry-pi-4",
+        "https://botland.com.pl/1717-raspberry-pi-500"]
+currency = "PLN"
+intervalle = 900
+
+[[source]]
+vendor = "Kamami"              # 8 fiches lues sur 2 rayons
+country = "PL"
+adapter = "liste"
+url = "https://kamami.pl/15703-raspberry-pi-5"
+urls = ["https://kamami.pl/15703-raspberry-pi-5", "https://kamami.pl/15495-raspberry-pi-3-model-a"]
+currency = "PLN"
+intervalle = 900
+
+[[source]]
+vendor = "Elty"                # 8 fiches lues, toutes en rupture le 11/12 (bouton « Powiadom o dostępności »)
+country = "PL"
+adapter = "liste"
+url = "https://elty.pl/pl/c/Plytki-Raspberry-Pi/226"
+currency = "PLN"
+intervalle = 900
+
+[[source]]
+vendor = "SOS Solutions"       # 10 fiches lues (prix TTC ; le prix hors taxes affiché à côté est ignoré)
+country = "NL"
+adapter = "liste"
+url = "https://www.sossolutions.nl/raspberry-pi/boards"
+urls = ["https://www.sossolutions.nl/raspberry-pi/boards", "https://www.sossolutions.nl/raspberry-pi/raspberry-pi-5"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "SEMAF"               # 6 fiches lues sur 2 rayons (stock par « Sofort verfügbar » ou le ruban de rupture)
+country = "AT"
+adapter = "liste"
+url = "https://electronics.semaf.at/raspberry-pi-400-500"
+urls = ["https://electronics.semaf.at/raspberry-pi-400-500", "https://electronics.semaf.at/Raspberry-Pi-3"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Nettop"              # 27 fiches lues sur 2 rayons (Raspberry Pi Zero, Pico)
+country = "GR"
+adapter = "liste"
+url = "https://www.nettop.gr/index.php/raspberry-pi/raspberry-pi-zero"
+urls = ["https://www.nettop.gr/index.php/raspberry-pi/raspberry-pi-zero",
+        "https://www.nettop.gr/index.php/raspberry-pi/pico2"]
+currency = "EUR"
+intervalle = 900
+
+# ------------------------------------------------------------------ Hors d'Europe : importés désactivés
+[[source]]
+vendor = "SparkFun"            # 19 fiches lues (stock par « Add to Cart », rupture par « Backorder »)
+country = "US"
+adapter = "liste"
+url = "https://www.sparkfun.com/development-boards/raspberry-pi/raspberry-pi-boards.html"
+currency = "USD"
+intervalle = 900
+actif = false
+
+[[source]]
+vendor = "PiShop"              # 20 fiches lues (stock par « Choose Options », rupture par « Notify Me »)
+country = "US"
+adapter = "liste"
+url = "https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-boards/current-pi-boards/"
+currency = "USD"
+intervalle = 900
+actif = false
+
+[[source]]
+vendor = "Elecrow"             # 15 fiches lues (1 en stock, 14 en rupture le 11/12)
+country = "CN"
+adapter = "liste"
+url = "https://www.elecrow.com/mcu/raspberry-pi/raspberry-pi-main-board.html"
+currency = "USD"
+intervalle = 900
+actif = false

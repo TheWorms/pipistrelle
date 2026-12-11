@@ -1,0 +1,14 @@
+# environnement local
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+# secrets et données d'exécution : jamais dans le dépôt
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+secret_key
+sources.toml
+docker-compose.override.yml

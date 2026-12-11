@@ -1,0 +1,18 @@
+# Pilotage des services optionnels depuis l'interface (Réglages > Services optionnels).
+# Donne au conteneur Pipistrelle l'accès au démon Docker et au dossier du projet : c'est l'équivalent d'un accès
+# root à l'hôte. À n'activer que sur un hôte dédié à Pipistrelle. Activation, dans .env :
+#   COMPOSE_FILE=docker-compose.yml:docker-compose.pilotage.yml
+#   PIPISTRELLE_PROJET=<dossier de Pipistrelle sur l'hôte, ex. /opt/pipistrelle>
+#   DOCKER_GID=<numéro du groupe docker de l'hôte : getent group docker | cut -d: -f3>
+# puis : docker compose down && docker compose up -d
+services:
+  pipistrelle:
+    environment:
+      PIPISTRELLE_PILOTAGE: "1"
+      PIPISTRELLE_PROJET: ${PIPISTRELLE_PROJET:?indiquer le dossier de Pipistrelle dans .env}
+    group_add:
+      - "${DOCKER_GID:?indiquer le groupe docker de l'hôte dans .env (getent group docker)}"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      # même chemin dedans que dehors : docker compose, lancé depuis le conteneur, parle de chemins de l'hôte
+      - ${PIPISTRELLE_PROJET}:${PIPISTRELLE_PROJET}

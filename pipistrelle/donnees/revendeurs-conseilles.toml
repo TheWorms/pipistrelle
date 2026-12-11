@@ -1,0 +1,265 @@
+# Revendeurs vérifiés le 11/12/2026, ajoutés d'office au démarrage de Pipistrelle (une seule fois, après le catalogue
+# des cartes) ; à réimporter au besoin par Réglages → Sauvegarde → Importer… (ajout ou mise à jour par nom).
+# Chacun a passé le diagnostic de l'assistant de Pipistrelle, en accès direct, sur l'adresse ci-dessous : page lue,
+# cartes reconnues avec prix et stock.
+#
+# - Shopify et WooCommerce : 1 à 2 requêtes par passage, intervalle de 10 min (600 : l'import compte en secondes).
+# - « html » : la page catégorie, puis chaque fiche de carte (jusqu'à 40) : intervalle de 30 min (1800 s), par politesse.
+# - Hors d'Europe : importés désactivés (actif = false), à allumer d'un clic dans Revendeurs si tu veux les suivre.
+# - Déjà dans ta base (config.toml d'origine), donc absents d'ici : Pimoroni, pi3g (buyzero), Elektor, Melopero,
+#   Argon 40, Kubii, Letmeknow, Gotronic, LDLC, Semageek.
+# Les cartes autres que Raspberry Pi (Radxa, ODROID, Firefly, ZimaBoard…) viennent de catalogue-cartes.toml, à côté.
+
+# ------------------------------------------------------------------ Europe : Royaume-Uni
+[[source]]
+vendor = "The Pi Hut"
+country = "UK"
+adapter = "shopify_collection"
+url = "https://thepihut.com/collections/raspberry-pi-boards"
+currency = "GBP"
+intervalle = 600
+
+[[source]]
+vendor = "ODROID UK"
+country = "UK"
+adapter = "shopify_collection"
+url = "https://www.odroid.co.uk/collections/odroid-boards"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "SB Components"
+country = "UK"
+adapter = "shopify_collection"
+url = "https://shop.sb-components.co.uk/collections/raspberry-pi-official-products"
+currency = "EUR"
+intervalle = 600
+
+# ------------------------------------------------------------------ Europe : France, Benelux
+[[source]]
+vendor = "HackSpark"
+country = "FR"
+adapter = "html"
+url = "https://hackspark.fr/en/292-raspberrypi-boards"
+pages = 1
+intervalle = 1800
+
+[[source]]
+vendor = "Antratek"
+country = "NL"
+adapter = "html"
+url = "https://www.antratek.nl/sbc/raspberry-pi"
+pages = 1
+intervalle = 1800
+
+[[source]]
+vendor = "Kiwi Electronics"
+country = "NL"
+adapter = "html"
+url = "https://www.kiwi-electronics.com/nl/raspberry-pi-boards-behuizingen-uitbreidingen-en-accessoires-59"
+pages = 1
+intervalle = 1800
+
+# ------------------------------------------------------------------ Europe : Allemagne, Suisse
+[[source]]
+vendor = "BerryBase"
+country = "DE"
+adapter = "html"
+url = "https://www.berrybase.de/raspberry-pi/"
+pages = 1
+intervalle = 1800
+
+[[source]]
+vendor = "Watterott"
+country = "DE"
+adapter = "html"
+url = "https://shop.watterott.com/Raspberry-Pi"
+pages = 1
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "Pollin"
+country = "DE"
+adapter = "html"
+url = "https://www.pollin.de/entwicklerboards/raspberry-pi/raspberry-pi-einplatinen-pcs-boards/"
+pages = 1
+intervalle = 1800
+
+[[source]]
+vendor = "BerryBase Suisse"
+country = "CH"
+adapter = "html"
+url = "https://www.berrybase.ch/raspberry-pi/"
+pages = 1
+currency = "CHF"
+intervalle = 1800
+
+# ------------------------------------------------------------------ Europe : Italie, Espagne, Roumanie, Suède
+[[source]]
+vendor = "Arduino Store"
+country = "IT"
+adapter = "shopify_collection"
+url = "https://store.arduino.cc/collections/boards-modules"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "Robot-Italy"
+country = "IT"
+adapter = "shopify_collection"
+url = "https://robot-italy.com/collections/raspberry-pi-raspberry-pi-computer"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "Futura Elettronica"
+country = "IT"
+adapter = "woocommerce"
+url = "https://futuranet.it"
+intervalle = 600
+
+[[source]]
+vendor = "BricoGeek"
+country = "ES"
+adapter = "html"
+url = "https://tienda.bricogeek.com/120-placas-raspberry-pi"
+pages = 1
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "Optimus Digital"
+country = "RO"
+adapter = "html"
+url = "https://www.optimusdigital.ro/ro/205-raspberry-pi"
+pages = 1
+currency = "RON"
+intervalle = 1800
+
+[[source]]
+vendor = "Electrokit"
+country = "SE"
+adapter = "html"
+url = "https://www.electrokit.com/embedded/"
+pages = 1
+intervalle = 1800
+
+# ------------------------------------------------------------------ Fabricants et boutiques chinoises (expédient en Europe)
+[[source]]
+vendor = "Firefly Store"
+country = "CN"
+adapter = "shopify_collection"
+url = "https://www.firefly.store/collections/single-boards"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "Arace Tech"
+country = "CN"
+adapter = "shopify_collection"
+url = "https://arace.tech/collections/radxa"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "Allnet China"
+country = "CN"
+adapter = "shopify_collection"
+url = "https://shop.allnetchina.cn/collections/rock-6"
+currency = "USD"
+intervalle = 600
+
+[[source]]
+vendor = "52Pi"
+country = "CN"
+adapter = "shopify_collection"
+url = "https://52pi.com/collections/raspberry-pi-officials"
+currency = "USD"
+intervalle = 600
+
+[[source]]
+vendor = "ZimaBoard (Zimaspace)"
+country = "CN"
+adapter = "shopify_collection"
+url = "https://shop.zimaspace.com/fr/collections/zimaboard-2-ecosystem"
+currency = "EUR"
+intervalle = 600
+actif = false          # lisible, mais classé seulement hors ligne (famille ZimaBoard ajoutée après l'essai)
+
+[[source]]
+vendor = "DFRobot"
+country = "CN"
+adapter = "html"
+url = "https://www.dfrobot.com/category-311.html"
+pages = 1
+currency = "USD"
+intervalle = 1800
+
+[[source]]
+vendor = "Makerfabs"
+country = "CN"
+adapter = "html"
+url = "https://www.makerfabs.com/open-hardware/raspberry-pi.html"
+pages = 1
+currency = "USD"
+intervalle = 1800
+
+# ------------------------------------------------------------------ Hors d'Europe : importés désactivés
+[[source]]
+vendor = "Ameridroid"
+country = "US"
+adapter = "shopify_collection"
+url = "https://ameridroid.com/collections/single-board-computer"
+currency = "USD"
+intervalle = 600
+actif = false
+
+[[source]]
+vendor = "Switch Science"
+country = "JP"
+adapter = "shopify_collection"
+url = "https://www.switch-science.com/collections/raspberry-pi"
+currency = "JPY"
+intervalle = 600
+actif = false
+
+[[source]]
+vendor = "Akizuki Denshi"
+country = "JP"
+adapter = "html"
+url = "https://akizukidenshi.com/catalog/r/rsbcomp1/"
+pages = 1
+currency = "JPY"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Evelta"
+country = "IN"
+adapter = "html"
+url = "https://evelta.com/raspberry-pi/"
+pages = 1
+currency = "INR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "CrazyPi"
+country = "IN"
+adapter = "html"
+url = "https://www.crazypi.com/raspberry-pi-products/raspberry-pi-latest-model-boards"
+pages = 1
+currency = "INR"
+intervalle = 1800
+actif = false
+
+[[source]]
+vendor = "Direnc.net"
+country = "TR"
+adapter = "html"
+url = "https://www.direnc.net/raspberry-pi-5"
+pages = 1
+currency = "TRY"
+intervalle = 1800
+actif = false

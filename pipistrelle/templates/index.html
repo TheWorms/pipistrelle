@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr"{% if theme %} data-theme="{{ theme }}"{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipistrelle</title>
+<meta name="description" content="Pipistrelle : stock des cartes de développement (Raspberry Pi, Arduino, ESP32, Orange Pi, Jetson) chez les revendeurs.">
+<link rel="icon" type="image/png" href="/static/favicon.png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Pipistrelle : tout" href="/flux/tout.xml">
+<script src="/static/theme.js"></script>
+<link rel="stylesheet" href="/static/app.css?v={{ version }}">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#stock" title="Accueil : cartes en stock"><img src="/static/logo-sombre.png" alt="" width="45" height="32"><span class="lt"><b>Pipistrelle</b></span></a>
+  <nav class="nav" id="nav"><a href="#stock" data-v="stock">Stock</a><a href="#admin" data-v="admin">Administration</a></nav>
+  <div class="st" id="st" aria-live="polite">
+    <span class="pas" id="p-scan"><i class="pt"></i><span class="tx" id="stt">Lecture de l'état…</span></span>
+    <span class="pas" id="p-sortie" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/></svg><span class="tx" id="p-sortie-t"></span></span>
+    <span class="pas" id="p-proch" hidden><i class="anneau" id="p-anneau"></i><span class="tx" id="p-proch-t"></span></span>
+  </div>
+</div></header>
+<div class="demo" id="bandeau" hidden><div class="wrap" id="bandeau-t"></div></div>
+
+<!-- ================= VUE PUBLIQUE ================= -->
+<main id="v-stock" class="wrap">
+  <div id="pub-login" hidden></div>
+  <div id="pub">
+  <section class="hero">
+    <div><h1 id="ttl">Cartes en stock</h1><p>Raspberry Pi, Arduino, ESP32 et autres cartes, vérifiées chez <span id="nv">…</span> revendeurs toutes les 5 à 15 minutes. Prix convertis dans la devise choisie par l'administrateur.</p></div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+  <div class="fams" id="fams" role="tablist" aria-label="Familles de cartes"></div>
+  <div class="wall" id="wall" aria-label="Modèles"></div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Rechercher une référence, une carte, un revendeur" aria-label="Rechercher">
+    <select id="fc" aria-label="Pays"></select><select id="fv" aria-label="Revendeur"></select>
+    <label class="sw"><input type="checkbox" id="fs"> En stock seulement</label>
+    <label class="sw"><input type="checkbox" id="snd"> Son d'alerte</label>
+    <label class="sw"><input type="checkbox" id="ar" checked> Actualisation automatique</label>
+  </div>
+  <div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Référence</th><th>Carte</th><th>Revendeur</th><th>Stock</th><th title="Dernier stock constaté">Vu en stock</th><th class="num">Prix TTC</th><th title="Mise à jour de la fiche">Contrôle</th></tr></thead><tbody><tr><td colspan="7" class="empty">Chargement…</td></tr></tbody></table></div>
+  <div class="foot"><span id="cnt"></span><span id="maj"></span><a href="/flux/tout.xml" id="rss">S'abonner au flux RSS</a></div>
+  </div>
+</main>
+
+<!-- ================= ADMINISTRATION ================= -->
+<main id="v-admin" class="wrap"><div class="adm" id="adm">
+  <aside class="side" id="side">
+    <a href="#admin" data-s="admin">Revendeurs <span id="sn"></span></a>
+    <a href="#ajout" data-s="ajout">Ajouter un revendeur</a>
+    <a href="#cartes" data-s="cartes">Cartes suivies <span id="cn2"></span></a>
+    <a href="#reseau" data-s="reseau">Réseau et accès</a>
+    <a href="#alertes" data-s="alertes">Alertes</a>
+    <a href="#journal" data-s="journal">Journal</a>
+    <a href="#reglages" data-s="reglages">Réglages</a>
+    <p class="mini vers" id="vers"></p>
+  </aside>
+  <section>
+
+<!-- ---------- Connexion ---------- -->
+<div id="s-login" hidden><div class="login">
+  <h2>Administration</h2><p class="mu" style="margin:0" id="login-m">Connecte-toi pour gérer les revendeurs, le réseau et les alertes.</p>
+  <form id="lf"><label>Identifiant<input class="in-f" id="lu" autocomplete="username" required></label>
+    <label>Mot de passe<input class="in-f" id="lp" type="password" autocomplete="current-password" required></label>
+    <p class="err" id="le" role="alert"></p><button class="btn p">Se connecter</button></form>
+</div></div>
+
+<!-- ---------- Revendeurs ---------- -->
+<div id="s-admin" hidden>
+  <div class="ph"><h2>Revendeurs</h2><span class="tag t-mu" id="passage">…</span><button class="btn" id="testall">Tester tous</button><button class="btn p" data-go="ajout">Ajouter un revendeur</button></div>
+  <div class="sum" id="sum"></div>
+  <div class="barre"><input type="search" class="in-f filtre" data-filtre="vt" placeholder="Filtrer les revendeurs…" aria-label="Filtrer les revendeurs">
+    <div class="seg" id="vtvue" role="radiogroup" aria-label="Revendeurs affichés"><label><input type="radio" name="vtvue" value="tous" checked><span>Tous <i id="vtn-tous"></i></span></label><label><input type="radio" name="vtvue" value="actifs"><span>Activés <i id="vtn-actifs"></i></span></label><label><input type="radio" name="vtvue" value="off"><span>Désactivés <i id="vtn-off"></i></span></label></div></div>
+  <div class="scroll"><table class="stack" id="vt"><thead><tr><th>Revendeur</th><th>Pays</th><th>État</th><th>Accès</th><th class="num">Fiches</th><th>24 derniers passages</th><th class="num">Score</th><th>Actif</th><th class="nt"></th></tr></thead><tbody></tbody></table></div>
+  <p class="mu vide" data-vide="vt" hidden>Aucun revendeur pour ce filtre.</p>
+  <p class="mu" style="font-size:13px">Barres : vert = lu, bleu = lu après réparation automatique (changement d'accès), ambre = lecture partielle, rouge = échec.</p>
+</div>
+
+<!-- ---------- Assistant d'ajout ---------- -->
+<div id="s-ajout" hidden>
+  <div class="ph"><h2>Ajouter un revendeur</h2><span class="tag t-fx">Réparation automatique activée</span></div>
+  <div class="steps" id="steps"></div>
+  <div id="w1">
+    <p style="margin:0 0 12px" class="mu">Colle l'adresse de la boutique, d'une catégorie ou d'une page produit. L'assistant trouve comment la lire et, si un accès échoue, essaie le suivant jusqu'à ce que ça marche.</p>
+    <form class="url" id="uf"><input class="in-f" id="u" type="url" placeholder="https://boutique.exemple/collections/raspberry-pi" aria-label="Adresse du revendeur" required><button class="btn p">Lancer le diagnostic</button></form>
+    <div class="presets">Exemples :
+      <button type="button" data-u="https://shop.pimoroni.com/collections/raspberry-pi">Pimoroni (Shopify)</button>
+      <button type="button" data-u="https://www.kubii.com/fr/197-kits-raspberry-pi">Kubii (PrestaShop)</button>
+      <button type="button" data-u="https://thepihut.com/collections/raspberry-pi-boards">The Pi Hut (Cloudflare)</button>
+      <button type="button" data-u="https://www.ldlc.com/informatique/raspberry-pi/carte-raspberry-pi/c7707/">LDLC</button>
+      <button type="button" data-u="https://www.gotronic.fr/cat-cartes-et-kits-pi5.htm">Gotronic (site sur mesure)</button></div>
+    <div class="panel"><h3>Accès autorisés pendant le diagnostic</h3><p class="m">Dans l'ordre de l'échelle (écran Réseau) : s'il y a un refus, l'assistant passe à l'échelon suivant et garde le premier qui fonctionne.</p>
+      <div class="chips" id="rungsel"></div></div>
+  </div>
+  <div id="w2" hidden><div class="ladder" id="ladder"></div><div class="run"><div class="checks" id="checks"></div><div class="verdict" id="verdict"></div></div></div>
+  <div id="w3" hidden>
+    <p class="mu" style="margin:0 0 10px">Champs lus sur 3 pages d'échantillon. Chaque champ obligatoire doit être lu sur les 3 pour continuer ; corrige une source (sélecteur CSS) et la lecture est relancée sur les mêmes pages.</p>
+    <div class="samples" id="samples"></div>
+    <div class="scroll"><table class="stack map" id="map"><thead><tr><th>Champ</th><th>Source</th><th>Valeur lue</th><th>État</th></tr></thead><tbody></tbody></table></div>
+    <div class="panel"><h3>Pages à suivre</h3><p class="m">Pages catégorie parcourues pour trouver les fiches. Ajoute une page produit isolée si une carte manque.</p>
+      <div id="pages"></div><div class="url" style="margin-top:8px"><input class="in-f" id="pu" placeholder="https://… page catégorie ou produit" aria-label="Page à ajouter"><button class="btn" id="addp" type="button">Ajouter la page</button></div></div>
+  </div>
+  <div id="w4" hidden>
+    <div class="ph" style="margin-bottom:8px"><span class="tag t-ok" id="fcount"></span><span class="tag t-mu" id="xcount"></span><input type="search" class="in-f filtre" data-filtre="prods" placeholder="Filtrer les produits…" aria-label="Filtrer les produits" style="width:auto;flex:1 1 200px;margin:0"><label class="sw" style="margin-left:auto"><input type="checkbox" id="showx"> Voir les produits écartés</label></div>
+    <div class="scroll"><table class="stack" id="prods"><thead><tr><th>Suivre</th><th>Produit lu</th><th>Modèle</th><th>Stock</th><th class="num">Prix</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div id="w5" hidden>
+    <div class="form" id="final"></div>
+    <div class="panel"><h3>Résumé</h3><dl class="kv" id="recap"></dl></div>
+  </div>
+  <div class="nav2" id="wnav" hidden><button class="btn" id="prev" type="button">Retour</button><button class="btn p" id="next" type="button">Continuer</button></div>
+</div>
+
+<!-- ---------- Réseau ---------- -->
+<div id="s-reseau" hidden>
+  <div class="ph"><h2>Réseau et accès</h2><button class="btn" id="exit">Vérifier l'IP de sortie</button></div>
+  <div class="ip" id="ipbox"></div>
+  <div class="panel"><h3>Échelle d'accès par défaut</h3><p class="m">Ordre essayé quand un revendeur refuse la lecture. Chaque revendeur garde ensuite l'accès qui a fonctionné, et redescend vers l'accès direct dès qu'il répond de nouveau.</p>
+    <ul class="order" id="order"></ul></div>
+  <div class="panel"><h3>Proxys</h3><p class="m">HTTP, HTTPS ou SOCKS5, avec ou sans identifiants. Rotation au refus ou à chaque passage.</p>
+    <input type="search" class="in-f filtre" data-filtre="pxt" placeholder="Filtrer les proxys…" aria-label="Filtrer les proxys">
+    <div class="scroll"><table class="stack" id="pxt"><thead><tr><th>Nom</th><th>Type</th><th>Adresse</th><th>Pays</th><th class="num">Latence</th><th>État</th><th class="nt"></th></tr></thead><tbody></tbody></table></div>
+    <form class="form" id="pxf" style="margin-top:14px;grid-template-columns:repeat(4,minmax(0,1fr))">
+      <label>Nom<input id="pn" placeholder="Résidentiel NL"></label><label>Type<select id="pt"><option>SOCKS5</option><option>HTTP</option><option>HTTPS</option></select></label>
+      <label>Adresse<input id="ph" placeholder="nl.proxy.exemple:1080" required></label><label>Identifiants<input id="pa" placeholder="utilisateur:mot de passe" autocomplete="off"></label>
+      <label>Rotation<select id="prot" data-k="reseau.rotation"><option value="refus">Au refus</option><option value="passage">À chaque passage</option><option value="fixe">Fixe par revendeur</option></select></label><label>Pays de sortie<select id="pc"><option>NL</option><option>FR</option><option>DE</option><option>UK</option><option>US</option></select></label>
+      <label style="justify-content:end"><button class="btn p">Ajouter et tester</button></label></form></div>
+  <div class="vpn">
+    <div class="panel" id="vpnpanel"><h3>VPN</h3><p class="m">Tunnel WireGuard ou OpenVPN par un conteneur Gluetun : l'échelon VPN (ou tout le scanner) sort par lui, et les sites voient l'IP du VPN au lieu de la tienne. Installation, arrêt et désinstallation : <a href="#reglages" data-aller="srv">Réglages → Services optionnels</a>.</p>
+      <div id="vpncfg"></div>
+      <details style="margin-top:12px"><summary class="mini" style="cursor:pointer">Adresses de Gluetun</summary>
+        <div class="form" style="grid-template-columns:1fr 1fr;margin-top:8px"><label>Proxy de Gluetun<input id="vpnu" data-k="vpn.proxy"></label><label>Serveur de contrôle<input id="vpnc" data-k="vpn.controle"></label></div></details>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px"><label class="sw"><input type="checkbox" data-k="vpn.coupe_circuit"> Coupe-circuit : aucune requête si le tunnel tombe</label><label class="sw"><input type="checkbox" data-k="vpn.changer_apres_refus"> Changer de serveur après 3 refus</label><label class="sw"><input type="checkbox" data-k="vpn.tout"> Tout le scanner passe par le VPN (ton IP n'est jamais vue par les revendeurs ; sinon seulement l'échelon VPN)</label></div>
+      <div class="dact"><span class="tag t-mu" id="vpnst" style="margin-right:auto">Vérification…</span><button class="btn" id="vpnsw" type="button">Changer de serveur</button></div></div>
+    <div class="panel"><h3>FlareSolverr</h3><p class="m">Navigateur sans écran qui passe les défis Cloudflare (profil « cloudflare »). Plus lent : réservé aux revendeurs qui en ont besoin.</p>
+      <div class="form" style="grid-template-columns:1fr 1fr"><label>Adresse<input data-k="flare.url"></label><label>Délai maximum<select data-k="flare.delai" data-num="1"><option value="30">30 s</option><option value="60">60 s</option><option value="120">120 s</option></select></label><label>Sortie de FlareSolverr<select data-k="flare.sortie"><option value="directe">Directe</option><option value="vpn">Par le VPN</option><option value="proxy">Par un proxy</option></select></label><label>Sessions<select data-k="flare.sessions"><option value="reutiliser">Réutiliser (cookies gardés 30 min, 3 navigateurs au plus)</option><option value="nouvelle">Nouvelle à chaque fois</option></select></label></div>
+      <div class="dact"><span class="tag t-mu" id="flst" style="margin-right:auto">Vérification…</span><button class="btn" id="fltest" type="button">Tester</button></div></div>
+  </div>
+  <div class="panel"><h3>Identité du navigateur</h3><p class="m">Ce que voient les sites. Des en-têtes cohérents évitent la plupart des refus.</p>
+    <div class="form"><label>User-Agent<select data-k="reseau.ua"><option value="rotation">Rotation : Chrome, Firefox, Safari récents</option><option value="fixe">Chrome Linux fixe</option><option value="perso">Personnalisé</option></select></label><label>Langue<input data-k="reseau.langue"></label><label>Pause entre deux requêtes d'un site<select id="pause"><option value="2-2">2 s</option><option value="3-6">3 à 6 s aléatoire</option><option value="10-10">10 s</option></select></label></div>
+    <label class="fl" id="uaperso-l" style="margin-top:10px" hidden>User-Agent personnalisé<input class="in-f" data-k="reseau.ua_perso"></label>
+    <div class="dact" style="justify-content:flex-start;margin-top:10px"><button class="btn" id="copnav" type="button">Copier mon navigateur</button><span class="mini" id="copnavm">Le scanner se présentera exactement comme ce navigateur (User-Agent, langues, en-têtes de la même famille).</span></div>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px"><label class="sw"><input type="checkbox" data-k="reseau.cookies"> Garder les cookies par revendeur</label><label class="sw"><input type="checkbox" data-k="reseau.robots"> Respecter robots.txt</label><label class="sw"><input type="checkbox" data-k="reseau.ralentir_429"> Ralentir automatiquement après un 429</label></div></div>
+</div>
+
+<!-- ---------- Alertes ---------- -->
+<div id="s-alertes" hidden>
+  <div class="ph"><h2>Alertes</h2><button class="btn" id="testallc" type="button">Envoyer un test partout</button></div>
+  <h3 class="grp">Bots de messagerie</h3><div class="chg" id="bots"></div>
+  <h3 class="grp">Notifications push</h3><div class="chg" id="push"></div>
+  <h3 class="grp">Flux RSS</h3>
+  <div class="panel" style="margin-top:0"><p class="m">Chaque flux a sa propre adresse et ses filtres. À ajouter dans un lecteur RSS, Home Assistant ou un bot qui lit les flux.</p>
+    <div id="feeds"></div>
+    <form class="form" id="ff" style="margin-top:12px;grid-template-columns:repeat(4,minmax(0,1fr))"><label>Nom du flux<input id="fn" placeholder="CM5 en Europe" required></label><label>Modèles<select id="fm"><option value="">Tous</option></select></label><label>Pays<select id="fp"><option value="">Tous</option></select></label><label style="justify-content:end"><button class="btn p">Créer le flux</button></label></form></div>
+  <h3 class="grp">Autres canaux</h3><div class="chg" id="other"></div>
+  <div class="panel" id="rule"><h3>Quand prévenir</h3>
+    <div class="form"><label>Modèles<details class="pick" id="rm"><summary>Tous</summary><div></div></details></label><label>Pays<details class="pick" id="rp"><summary>Tous</summary><div></div></details></label><label>Prix maximum<input id="rx" inputmode="decimal" placeholder="aucun"></label></div>
+    <div class="chips" style="margin-top:12px" id="rev"></div>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;align-items:start"><div class="msg" id="apercu"><b>Aperçu du message</b></div>
+      <div class="fl" style="flex:1 1 260px">Silence<div style="display:flex;gap:8px;flex-wrap:wrap"><select class="in-f" id="rsd" style="width:auto" aria-label="Début du silence"></select><select class="in-f" id="rsf" style="width:auto" aria-label="Fin du silence"></select><details class="pick" id="rse" style="flex:1 1 160px"><summary>Sans exception</summary><div></div></details></div>
+        <span>Regrouper : <select id="rg" style="border:0;background:none;color:var(--ink);font:inherit;font-weight:600" aria-label="Regroupement"><option value="0">aucun regroupement</option><option value="5">une alerte par revendeur et par 5 min</option><option value="10">une alerte par revendeur et par 10 min</option><option value="30">une alerte par revendeur et par 30 min</option></select></span></div></div>
+  </div>
+</div>
+
+<!-- ---------- Cartes suivies ---------- -->
+<div id="s-cartes" hidden>
+  <div class="ph"><h2>Cartes suivies</h2><span class="tag t-mu" id="cstat"></span><button class="btn s" type="button" data-descendre="exr" style="margin-left:auto">Mots d'exclusion (<span id="exn">…</span>) ▾</button></div>
+  <p class="mu" style="margin:-6px 0 14px">Chaque produit lu chez un revendeur est rangé dans une famille et un modèle grâce à ses mots-clés. Le mot-clé le plus long l'emporte ; un mot d'exclusion écarte le produit (kit, boîtier…).</p>
+  <div class="barre"><div class="seg" id="fcvue" role="radiogroup" aria-label="Familles affichées"><label><input type="radio" name="fcvue" value="toutes" checked><span>Toutes <i id="fcn-toutes"></i></span></label><label><input type="radio" name="fcvue" value="avec"><span>Avec revendeur <i id="fcn-avec"></i></span></label><label><input type="radio" name="fcvue" value="sans"><span>Sans revendeur <i id="fcn-sans"></i></span></label></div></div>
+  <div class="fgrid" id="fgrid"></div>
+  <p class="mu vide" id="fcvide" hidden>Aucune famille pour ce choix.</p>
+  <form class="form" id="faf" style="margin-top:12px;grid-template-columns:minmax(0,2fr) auto minmax(0,1fr)"><label>Nouvelle famille<input id="fan" placeholder="ex. BeagleBoard, Seeed XIAO, Teensy"></label><label>Couleur<input type="color" id="fac" value="#7a4fd6" style="width:64px;padding:2px"></label><label style="justify-content:end"><button class="btn">Ajouter la famille</button></label></form>
+  <div class="panel"><div class="ph" style="margin-bottom:8px"><h3 style="margin:0 auto 0 0" id="mtitle"></h3><label class="sw"><input type="checkbox" id="fon"> Famille affichée sur l'accueil</label></div>
+    <div class="scroll"><table class="stack kw" id="mt"><thead><tr><th>Actif</th><th>Nom affiché</th><th>Code</th><th>Mots-clés de détection</th><th class="num">Fiches</th><th class="num">En stock</th><th class="nt"></th></tr></thead><tbody></tbody></table></div>
+    <form class="form" id="maf" style="margin-top:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr) auto"><label>Nom<input id="man" placeholder="ex. Uno R4"></label><label>Code<input id="mac" placeholder="ex. UNOR4"></label><label>Mots-clés, séparés par des virgules<input id="mak" placeholder="uno r4, uno rev4"></label><label style="justify-content:end"><button class="btn p">Ajouter le modèle</button></label></form></div>
+  <div class="panel"><h3>Tester la détection</h3><p class="m">Colle un titre de produit tel qu'il apparaît chez un revendeur.</p>
+    <input class="in-f" id="dt" value="Arduino UNO R4 WiFi ABX00087" aria-label="Titre à tester">
+    <div class="res" id="dres"></div>
+    <div class="ex" style="margin-top:10px" id="dsmp"></div></div>
+  <div class="panel" id="exr"><h3>Mots d'exclusion</h3><p class="m">Un produit dont le titre contient l'un de ces mots n'est jamais suivi, quelle que soit sa famille : outils, cartes SD, add-ons, boîtiers… Le mot compte en entier, pluriel compris (« tool » écarte aussi « tools », pas « toolkit ») ; « SDCard » et « SD Card » sont deux mots différents. Les fiches touchées sont masquées tout de suite et reviennent si tu retires le mot.</p><p class="m">Deux règles s'appliquent d'office. Un produit « pour » une carte (« boîtier pour Raspberry Pi 5 », « carrier board for Jetson ») est écarté, sauf s'il a son propre modèle dans le catalogue ; la carte dont le nom vient avant « pour » reste suivie. Une caractéristique citée après le nom d'une carte (« PoE », « PCIe 2.0 », « USB 3.0 » entre parenthèses ou dans une liste) ne l'écarte pas.</p>
+    <form class="url" id="exf" style="max-width:560px"><input class="in-f" id="exi" placeholder="ex. SDCard, tool, addon (plusieurs : séparés par des virgules)" aria-label="Mot d'exclusion" autocomplete="off"><button class="btn">Ajouter</button></form>
+    <div class="res" id="exa" aria-live="polite"></div>
+    <div class="ex" id="exl" style="margin-top:10px"></div>
+    <div class="dact" style="justify-content:flex-start;flex-wrap:wrap"><button class="btn" id="exc" type="button">Ajouter les mots conseillés</button><span class="mini" id="exci"></span></div></div>
+</div>
+
+<!-- ---------- Journal ---------- -->
+<div id="s-journal" hidden>
+  <div class="ph"><h2>Journal</h2><input type="search" class="in-f filtre" data-filtre="jtab" placeholder="Filtrer…" aria-label="Filtrer le journal" style="width:auto;flex:0 1 240px;margin:0"><select class="in-f" id="jc" style="width:auto" aria-label="Durée de conservation du journal" title="Les lignes plus anciennes sont supprimées (journal et passages des revendeurs)"><option value="0">Tout garder</option><option value="30">Garder 30 jours</option><option value="90">Garder 90 jours</option><option value="180">Garder 180 jours</option></select><select class="in-f" id="jf" style="width:auto" aria-label="Type d'évènement"><option value="">Tous les évènements</option><option value="stock">Stock</option><option value="acces">Accès</option><option value="erreur">Erreur</option><option value="alerte">Alerte</option></select></div>
+  <div class="scroll"><table class="stack" id="jtab"><thead><tr><th>Heure</th><th>Revendeur</th><th>Type</th><th>Détail</th></tr></thead><tbody id="jt"></tbody></table></div>
+</div>
+
+<!-- ---------- Réglages ---------- -->
+<div id="s-reglages" hidden>
+  <div class="ph"><h2>Réglages</h2></div>
+  <div class="panel" style="margin-top:0"><h3>Scanner</h3><div class="form">
+    <label>Intervalle des passages<select data-g="scan.intervalle" data-num="1" title="Chaque revendeur est lu au plus souvent à ce rythme ; celui dont l'intervalle propre est plus long garde le sien"><option value="120">2 min</option><option value="300">5 min</option><option value="600">10 min</option><option value="900">15 min</option><option value="1800">30 min</option><option value="3600">1 h</option><option value="7200">2 h</option><option value="21600">6 h</option><option value="86400">24 h</option><option value="172800">48 h</option></select></label><label>Requêtes simultanées<select data-g="scan.simultanees" data-num="1"><option>2</option><option>4</option><option>8</option></select></label><label>Attente maximale après erreur<select data-g="scan.attente_max" data-num="1" title="Après des échecs, l'attente double à chaque fois, jusqu'à ce plafond"><option value="1800">30 min</option><option value="3600">1 h</option><option value="7200">2 h</option><option value="21600">6 h</option><option value="86400">24 h</option><option value="172800">48 h</option></select></label></div>
+    <p class="m" style="margin:10px 0 0">S'applique à tous les revendeurs, dès l'enregistrement : le prochain passage de chacun est recalculé. Un revendeur dont l'intervalle propre (dans son détail) est plus long garde le sien, par politesse envers les sites lus page par page.</p>
+    <div style="margin-top:12px"><label class="sw"><input type="checkbox" data-g="scan.actif"> Scanner actif (décoché : aucun revendeur n'est lu)</label> <span class="mini" id="scanenv"></span></div></div>
+  <div class="panel"><h3>Affichage</h3><div class="form f4" style="margin-bottom:12px"><label>Thème<select data-g="affichage.theme"><option value="auto">Automatique (selon l'appareil)</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></label></div>
+    <label class="sw"><input type="checkbox" data-g="affichage.pleine_largeur"> Pleine page : utiliser toute la largeur de l'écran (vue publique et administration)</label>
+    <h4 class="sous">Cartes mises en avant sur l'accueil</h4>
+    <p class="m">Les blocs au-dessus du tableau : un par modèle, avec le meilleur prix. Le tableau, lui, garde tous les produits et ses propres filtres.</p>
+    <div style="display:flex;flex-direction:column;gap:8px"><label class="sw"><input type="checkbox" data-g="affichage.mur"> Afficher les blocs</label><label class="sw"><input type="checkbox" data-g="affichage.mur_familles"> Les regrouper par famille (dans l'onglet « Toutes »)</label></div>
+    <div class="form f4" style="margin-top:12px">
+      <label>Cartes affichées<select data-g="affichage.mur_stock"><option value="tous">En stock et en rupture</option><option value="stock">En stock seulement</option><option value="rupture">En rupture seulement</option></select></label>
+      <label>Ordre<select data-g="affichage.mur_tri"><option value="catalogue">Ordre du catalogue</option><option value="prix">Prix croissant</option><option value="prix_desc">Prix décroissant</option><option value="stock">Plus de fiches en stock</option><option value="pays">Par pays (France d'abord)</option><option value="nom">Par nom</option></select></label>
+      <label>Pays des revendeurs<select data-g="affichage.mur_pays" id="murpays"><option value="">Tous les pays</option></select></label>
+      <label>Nombre de blocs<select data-g="affichage.mur_max" data-num="1"><option value="0">Tous</option><option value="4">4</option><option value="8">8</option><option value="12">12</option><option value="24">24</option></select></label>
+    </div></div>
+  <div class="panel" id="srv"><h3>Services optionnels</h3><p class="m">Chacun tourne dans son conteneur, à côté de Pipistrelle. Le VPN se configure dans Réseau et accès.</p>
+    <p class="mini" id="srvmode" style="margin:0 0 12px"></p>
+    <div class="chg" id="srvc" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+    <div id="srvguide" hidden style="margin-top:14px"><p class="m" style="margin:0 0 8px">Sans pilotage, coche ci-dessus les services voulus : voici la ligne à mettre dans le fichier <code>.env</code> de Pipistrelle et la commande à lancer dans son dossier.</p>
+      <pre id="srvtxt" class="guide"></pre>
+      <div class="dact" style="justify-content:flex-start"><button class="btn" id="srvcp" type="button">Copier</button></div></div></div>
+  <div class="panel"><h3>Devise d'affichage</h3><p class="m">Tous les prix publics, les alertes et les flux RSS sont convertis dans cette devise. Les comparaisons « dès » et les tris se font sur le prix converti.</p>
+    <div class="form"><label>Devise<select id="disp" data-g="affichage.devise"><option value="EUR">Euro (€)</option><option value="GBP">Livre sterling (£)</option><option value="USD">Dollar US ($)</option><option value="CHF">Franc suisse (CHF)</option></select></label>
+    <label>Source des taux<select data-g="taux.source"><option value="bce">BCE, mis à jour chaque jour à 16 h</option><option value="manuel">Taux fixes saisis à la main</option></select></label>
+    <label>Taux du jour (pour 1 €)<input id="rates" readonly></label></div>
+    <div class="rates" id="manuels"></div>
+    <div style="margin-top:12px;display:flex;gap:14px;align-items:center;flex-wrap:wrap"><label class="sw"><input type="checkbox" id="orig" data-g="affichage.prix_origine"> Afficher aussi le prix d'origine entre parenthèses</label><button class="btn s" id="tauxmaj" type="button">Relire les taux de la BCE</button><span class="mini" id="tauxinfo"></span></div></div>
+  <div class="panel"><h3>Accès à l'administration</h3><form class="form" id="cpt"><label>Identifiant<input id="cu1" autocomplete="username"></label><label>Nouveau mot de passe<input type="password" id="cp1" autocomplete="new-password" placeholder="inchangé si vide"></label><label>Vue publique<select data-g="acces.vue_publique"><option value="ouverte">Ouverte sur le réseau local</option><option value="protegee">Protégée aussi</option></select></label>
+    <label>Mot de passe actuel<input type="password" id="cp0" autocomplete="current-password" required></label><label style="justify-content:end"><button class="btn p">Enregistrer le compte</button></label><label style="justify-content:end"><button class="btn" id="logout" type="button">Se déconnecter</button></label></form></div>
+  <div class="panel"><h3>Sauvegarde de la configuration</h3><p class="m">Toute la configuration au format TOML, à garder ou à recoller sur un autre serveur. Les mots de passe et jetons n'y figurent pas.</p>
+    <div class="dact" style="justify-content:flex-start;margin:0 0 8px"><button class="btn" id="cp" type="button">Copier</button><a class="btn" id="dl" download="pipistrelle.toml" href="/api/admin/export" style="display:inline-flex;align-items:center;text-decoration:none;color:inherit">Télécharger</a><button class="btn" id="imp" type="button">Importer…</button></div>
+    <div id="impz" hidden style="margin-bottom:10px"><textarea class="in-f" id="impt" placeholder="Colle ici un fichier TOML exporté (ou un ancien config.toml)" aria-label="Configuration à importer"></textarea><div class="dact" style="justify-content:flex-start"><button class="btn p" id="impok" type="button">Importer cette configuration</button></div></div>
+    <pre id="toml" style="background:var(--sf);border-radius:10px;padding:12px;font-size:13px;max-height:280px;overflow:auto;margin:0"></pre></div>
+</div>
+
+  </section>
+</div></main>
+
+<script src="/static/app.js?v={{ version }}"></script>
+</body>
+</html>

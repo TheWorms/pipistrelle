@@ -1,0 +1,6 @@
+flask>=3.0
+requests[socks]>=2.32.4
+beautifulsoup4>=4.12
+lxml>=5.0
+waitress>=3.0.1
+apprise>=1.9

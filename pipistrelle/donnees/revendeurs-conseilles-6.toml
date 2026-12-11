@@ -1,0 +1,41 @@
+# Recherche du 11/12/2026 après-midi (passe 11) : es-france.com relu par marque, et boutiques
+# pour les familles qui n'avaient aucun revendeur. Ajoutés d'office au démarrage, une seule fois.
+
+[[source]]
+vendor = "ES France"           # + page de la marque Raspberry Pi (Compute Module 5). Les pages AAEON et ASUS n'ont
+country = "FR"                 # pas de prix public (sur devis) : elles ne peuvent pas être suivies.
+adapter = "liste"
+url = "https://www.es-france.com/11617-tinker-board"
+urls = ["https://www.es-france.com/11617-tinker-board", "https://www.es-france.com/11616-up-board",
+        "https://www.es-france.com/12254-carte-de-developpement-pour-raspberry-pi-et-nvidia-jetson",
+        "https://www.es-france.com/2080_raspberry-pi"]
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "Auvidea"             # boutique du fabricant : 10 cartes porteuses JNX lues (premier revendeur de la famille)
+country = "DE"
+adapter = "woocommerce"
+url = "https://auvidea.eu"
+queries = ["jnx"]
+max_pages = 1
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "UP Shop"             # boutique d'AAEON pour les cartes UP : 7 fiches lues (prix en dollars)
+country = "NL"
+adapter = "liste"
+url = "https://up-shop.org/default/boards.html"
+currency = "USD"
+intervalle = 1800
+
+# Fiche suivie une à une : la page du produit dit son prix et son stock (données structurées).
+[[listing]]
+vendor = "ArmSoM"              # boutique du fabricant (premier revendeur de la famille) ; son rayon complet,
+country = "CN"                 # https://www.armsom.org/category/all-products, reste à lire (plafond de requêtes atteint)
+product = "ASSIGE7"
+description = "ArmSoM Sige7"
+url = "https://www.armsom.org/product-page/sige7"
+adapter = "jsonld"
+currency = "USD"

@@ -1,0 +1,207 @@
+# Revendeurs suivis par rpilocator, à tester depuis TON réseau avec : python -m pipistrelle probe
+# Ceux qui répondent sont écrits dans sources.toml (chargé automatiquement).
+# adapter = "auto" : essaie Shopify, puis WooCommerce, puis la lecture HTML de l'URL donnée.
+# Les URL marquées (?) sont des suppositions : corrige-les si le test échoue.
+
+[[source]]
+vendor = "Semaf"
+country = "AT"
+adapter = "html"
+url = "https://electronics.semaf.at/raspberry-pi-boards"
+
+[[source]]
+vendor = "Pi Australia"
+country = "AU"
+adapter = "auto"
+url = "https://piaustralia.com.au/"
+currency = "AUD"
+
+[[source]]
+vendor = "MC Hobby"
+country = "BE"
+adapter = "html"
+url = "https://shop.mchobby.be/fr/recherche?controller=search&s=raspberry+pi"   # (?)
+
+[[source]]
+vendor = "Pishop"
+country = "CA"
+adapter = "html"
+url = "https://www.pishop.ca/search.php?search_query=raspberry+pi"   # (?)
+currency = "CAD"
+
+[[source]]
+vendor = "Pi-Shop"
+country = "CH"
+adapter = "auto"
+url = "https://www.pi-shop.ch/raspberry-pi"   # (?)
+currency = "CHF"
+
+[[source]]
+vendor = "Argon 40"
+country = "CN"
+adapter = "shopify_collection"
+url = "https://argon40.com/collections/raspberry-pi-boards"
+currency = "USD"
+
+[[source]]
+vendor = "Seeedstudio"
+country = "CN"
+adapter = "html"
+url = "https://www.seeedstudio.com/catalogsearch/result/?q=raspberry+pi"   # (?)
+currency = "USD"
+
+[[source]]
+vendor = "BerryBase"
+country = "DE"
+adapter = "html"
+url = "https://www.berrybase.de/raspberry-pi/raspberry-pi-computer/boards/"   # (?)
+
+[[source]]
+vendor = "Rasppishop"
+country = "DE"
+adapter = "auto"
+url = "https://www.rasppishop.de/Raspberry-Pi-Boards"   # (?)
+
+[[source]]
+vendor = "Reichelt"
+country = "DE"
+adapter = "html"
+url = "https://www.reichelt.de/de/de/shop/kategorie/raspberry_pi-8242"   # (?)
+
+[[source]]
+vendor = "Welectron"
+country = "DE"
+adapter = "auto"
+url = "https://www.welectron.com/Raspberry-Pi-Boards"   # (?)
+
+[[source]]
+vendor = "Jkollerup.dk"
+country = "DK"
+adapter = "auto"
+url = "https://jkollerup.dk/"
+currency = "DKK"
+
+[[source]]
+vendor = "Tiendatec"
+country = "ES"
+adapter = "html"
+url = "https://www.tiendatec.es/buscar?controller=search&s=raspberry+pi"   # (?)
+
+[[source]]
+vendor = "Kubii"
+country = "FR"
+adapter = "html"
+url = "https://www.kubii.com/fr/197-kits-raspberry-pi"
+pages = 3
+
+[[source]]
+vendor = "Yadom"
+country = "FR"
+adapter = "html"
+url = "https://www.yadom.fr/en/shop/category/raspberry-pi-raspberry-pi-boards-5"
+
+[[source]]
+vendor = "Thingbits"
+country = "IN"
+adapter = "auto"
+url = "https://www.thingbits.in/"
+currency = "INR"
+
+[[source]]
+vendor = "330ohms"
+country = "MX"
+adapter = "auto"
+url = "https://www.330ohms.com/"
+currency = "MXN"
+
+[[source]]
+vendor = "Elektronica Voor Jou"
+country = "NL"
+adapter = "auto"
+url = "https://www.elektronicavoorjou.nl/"
+
+[[source]]
+vendor = "Kiwi Elec."
+country = "NL"
+adapter = "auto"
+url = "https://www.kiwi-electronics.com/"
+
+[[source]]
+vendor = "RaspberryStore"
+country = "NL"
+adapter = "html"
+url = "https://www.raspberrystore.nl/PrestaShop/zoeken?controller=search&s=raspberry+pi"   # (?)
+
+[[source]]
+vendor = "Botland"
+country = "PL"
+adapter = "html"
+url = "https://botland.store/1123-raspberry-pi-modules"   # (?)
+
+[[source]]
+vendor = "Kamami"
+country = "PL"
+adapter = "html"
+url = "https://kamami.pl/en/1179-raspberry-pi-minicomputers"   # (?)
+currency = "PLN"
+
+[[source]]
+vendor = "Robert Mauser"
+country = "PT"
+adapter = "html"
+url = "https://mauser.pt/catalog/index.php?cPath=1667_2669"   # (?)
+
+[[source]]
+vendor = "electro:kit"
+country = "SE"
+adapter = "auto"
+url = "https://www.electrokit.com/"
+currency = "SEK"
+
+[[source]]
+vendor = "SAMM Market"
+country = "TR"
+adapter = "auto"
+url = "https://market.samm.com/"
+
+[[source]]
+vendor = "Rapid"
+country = "UK"
+adapter = "html"
+url = "https://www.rapidonline.com/brands/raspberry-pi"   # (?)
+currency = "GBP"
+
+[[source]]
+vendor = "The Pi Hut"
+country = "UK"
+adapter = "shopify_collection"
+url = "https://thepihut.com/collections/raspberry-pi-boards"
+currency = "GBP"
+
+[[source]]
+vendor = "Adafruit"
+country = "US"
+adapter = "adafruit"
+url = "https://www.adafruit.com/api/products"
+
+[[source]]
+vendor = "Pishop"
+country = "US"
+adapter = "html"
+url = "https://www.pishop.us/search.php?search_query=raspberry+pi"   # (?)
+currency = "USD"
+
+[[source]]
+vendor = "PiShop"
+country = "ZA"
+adapter = "auto"
+url = "https://www.pishop.co.za/"
+currency = "ZAR"
+
+[[source]]
+vendor = "Conrad"
+country = "FR"
+adapter = "html"
+url = "https://www.conrad.fr/fr/c/raspberry-pi-2864444.html"
+
+# Non tentés : Digi-Key et Newark (API à clé / protection lourde).

@@ -1,0 +1,94 @@
+# Recherche plus poussée du 11/12/2026 (passe 9) : 32 sites essayés avec la même politesse (10 requêtes au plus par
+# site, robots.txt respecté), 8 boutiques nouvelles lues par leur rayon (dont ES France et Khadas) et 2 rayons de plus chez des revendeurs déjà
+# suivis. Ajoutés d'office au démarrage, une seule fois.
+# Hors d'Europe : importés désactivés (actif = false).
+
+# ------------------------------------------------------------------ revendeurs déjà suivis : un rayon de plus
+[[source]]
+vendor = "OpenELAB"            # Luckfox : 19 fiches lues (premier revendeur de la famille), en plus de Banana Pi
+country = "CN"
+adapter = "shopify_collection"
+url = "https://openelab.io/collections/banana-pi-single-board-computer"
+urls = ["https://openelab.io/collections/banana-pi-single-board-computer",
+        "https://openelab.io/collections/waveshare-luckfox"]
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "MonRaspberry"        # Banana Pi : 15 fiches lues, en plus de Raspberry Pi
+country = "FR"
+adapter = "woocommerce"
+url = "https://monraspberry.com"
+queries = ["raspberry pi", "banana pi"]
+max_pages = 2
+intervalle = 900
+
+# ------------------------------------------------------------------ boutiques nouvelles, lues par leur rayon
+[[source]]
+vendor = "TiendaTec"           # Raspberry Pi : 14 fiches lues (gamme Raspberry Pi), 1 requête par passage
+country = "ES"
+adapter = "liste"
+url = "https://www.tiendatec.es/4-gama-raspberry-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "ES France"           # Tinker Board 2S, UP Board, 5 modules Jetson (3 rayons)
+country = "FR"                 # vend aux professionnels : ses prix sont peut-être hors taxes (non vérifié)
+adapter = "liste"
+url = "https://www.es-france.com/11617-tinker-board"
+urls = ["https://www.es-france.com/11617-tinker-board", "https://www.es-france.com/11616-up-board",
+        "https://www.es-france.com/12254-carte-de-developpement-pour-raspberry-pi-et-nvidia-jetson"]
+currency = "EUR"
+intervalle = 1800
+
+[[source]]
+vendor = "Bastelgarage"        # Luckfox : 2 fiches lues (prix en francs suisses)
+country = "CH"
+adapter = "liste"
+url = "https://www.bastelgarage.ch/raspberry-pi-3-92/luckfox-boards-3-275"
+currency = "CHF"
+intervalle = 900
+
+[[source]]
+vendor = "Roboter-Bausatz"     # Raspberry Pi Pico : 4 fiches lues (« Sofort verfügbar »)
+country = "DE"
+adapter = "liste"
+url = "https://www.roboter-bausatz.de/c/diy-elektronik/entwicklungsboards/raspberry-pi/"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Partco"              # Raspberry Pi : 6 fiches lues (« Varastossa » / « Tilapäisesti loppu varastosta »)
+country = "FI"
+adapter = "liste"
+url = "https://partco.fi/tuotemerkki/raspberry-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Khadas"              # boutique du fabricant (Wix), catalogue lu dans la page :
+country = "CN"                 # VIM4, VIM3, VIM1S, Edge2 avec prix en dollars et stock ; activé à sa demande
+adapter = "liste"
+url = "https://www.khadas.com/shop?Collection=All&sort=price_descending&Category=VIM4"
+currency = "USD"
+intervalle = 1800
+
+# ------------------------------------------------------------------ Hors d'Europe : importés désactivés
+[[source]]
+vendor = "Core Electronics"    # Raspberry Pi : 30 fiches lues (prix en dollars australiens)
+country = "AU"
+adapter = "liste"
+url = "https://core-electronics.com.au/raspberry-pi.html"
+currency = "AUD"
+intervalle = 900
+actif = false
+
+[[source]]
+vendor = "PiShop Canada"       # Raspberry Pi 5 : 5 fiches lues (prix en dollars canadiens)
+country = "CA"
+adapter = "liste"
+url = "https://www.pishop.ca/product-category/raspberry-pi/raspberry-pi-5/raspberry-pi-5-boards/"
+currency = "CAD"
+intervalle = 900
+actif = false

@@ -1,0 +1,591 @@
+# Recherche complète du 11/12/2026 (passes 12 et suivantes) : de nouvelles boutiques pour chaque famille de cartes.
+# Ajoutés d'office au démarrage, une seule fois.
+
+# ------------------------------------------------------------------ oublis réparés
+[[source]]
+vendor = "Adafruit"            # boutique officielle : son catalogue public (/api/) est interdit aux robots, mais ses
+country = "US"                 # pages de rayon sont autorisées : 36 cartes lues sur « Development Boards », 25 sur
+adapter = "liste"              # « Feather » (prix en dollars). Activé bien qu'hors d'Europe.
+url = "https://www.adafruit.com/category/851"
+urls = ["https://www.adafruit.com/category/851", "https://www.adafruit.com/category/943"]
+currency = "USD"
+intervalle = 1800
+
+[[source]]
+vendor = "Ameridroid"          # déjà suivi mais désactivé (hors d'Europe) : 111 cartes de 9 familles relues le 11/12,
+country = "US"                 # dont MangoPi (MQ-Pro, MQ-Quad Plus), seule boutique de cette famille. Activé.
+adapter = "shopify_collection"
+url = "https://ameridroid.com/collections/single-board-computer"
+currency = "USD"
+intervalle = 600
+actif = true
+
+# ------------------------------------------------------------------ boutiques jamais essayées (passe 12, première série)
+[[source]]
+vendor = "Hobbyelectronica"    # ESP32 21, Arduino 16, Raspberry Pi 3 (3 requêtes par passage)
+country = "NL"
+adapter = "woocommerce"
+url = "https://www.hobbyelectronica.nl"
+queries = ["esp32", "arduino", "raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Paradisetronic"      # Adafruit 24, Arduino 22, Seeed Studio 21, ESP32 18, BeagleBoard 1 (2 requêtes par passage)
+country = "DE"
+adapter = "shopify_collection"
+url = "https://en.paradisetronic.com/collections/entwicklungsboards"
+urls = ["https://en.paradisetronic.com/collections/entwicklungsboards",
+        "https://en.paradisetronic.com/collections/arduino"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Switch Electronics"  # Arduino 35 (1 requête par passage)
+country = "UK"
+adapter = "shopify_collection"
+url = "https://www.switchelectronics.co.uk/collections/arduino-boards"
+currency = "GBP"
+intervalle = 900
+
+[[source]]
+vendor = "Let Elektronik"      # DFRobot 16, Raspberry Pi 8, ESP32 7, Radxa 1, Arduino 1 (2 requêtes par passage)
+country = "DK"
+adapter = "liste"
+url = "https://let-elektronik.dk/raspberry-pi"
+urls = ["https://let-elektronik.dk/raspberry-pi",
+        "https://let-elektronik.dk/esp32"]
+currency = "DKK"
+intervalle = 900
+
+[[source]]
+vendor = "msalamon"            # ESP32 62, Arduino 28, Raspberry Pi 12 (3 requêtes par passage)
+country = "PL"
+adapter = "woocommerce"
+url = "https://sklep.msalamon.pl"
+queries = ["esp32", "arduino", "raspberry pi"]
+max_pages = 1
+currency = "PLN"
+intervalle = 900
+
+[[source]]
+vendor = "Techfun"             # ESP32 39, Arduino 30, Raspberry Pi 17, DFRobot 5, Waveshare 2 (3 requêtes par passage)
+country = "SK"
+adapter = "woocommerce"
+url = "https://techfun.sk"
+queries = ["raspberry pi", "esp32", "arduino"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Erelement"           # Raspberry Pi 50, Arduino 27, ESP32 25, Seeed Studio 3, DFRobot 2, M5Stack 2 (3 requêtes par passage)
+country = "BG"
+adapter = "woocommerce"
+url = "https://erelement.com"
+queries = ["esp32", "arduino", "raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Sigmanortec"         # ESP32 9, Arduino 7, Raspberry Pi 1, Orange Pi 1 (1 requête par passage)
+country = "RO"
+adapter = "liste"
+url = "https://sigmanortec.ro/en/development-board"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Anodas"              # Raspberry Pi 17 (2 requêtes par passage)
+country = "LT"
+adapter = "liste"
+url = "https://www.anodas.lt/Raspberry-Pi"
+urls = ["https://www.anodas.lt/Raspberry-Pi",
+        "https://www.anodas.lt/raspberry-pi-cm-lt"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Soldered"            # ESP32 7, Raspberry Pi 3 : cartes maison NULA et Inkplate (1 requête par passage)
+country = "HR"
+adapter = "shopify_collection"
+url = "https://soldered.com/collections/microcontrollers-dev-boards"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Leantec"             # ESP32 3, Arduino 1, Waveshare 1 (3 requêtes par passage)
+country = "ES"
+adapter = "woocommerce"
+url = "https://leantec.es"
+queries = ["esp32", "arduino", "raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+
+# ------------------------------------------------------------------ boutiques jamais essayées (passe 12, deuxième série)
+[[source]]
+vendor = "Domadoo"             # Raspberry Pi 9 (1 requête par passage)
+country = "FR"
+adapter = "liste"
+url = "https://www.domadoo.fr/fr/143_raspberry"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Turibot (E-ika)"     # Arduino 16, Raspberry Pi 7 (3 requêtes par passage)
+country = "ES"
+adapter = "liste"
+url = "https://www.turibot.es/raspberry"
+urls = ["https://www.turibot.es/raspberry",
+        "https://www.turibot.es/compatibles",
+        "https://www.turibot.es/arduino-original"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Elektroweb"          # Orange Pi 5, Raspberry Pi 3, Waveshare 1, ESP32 1 (2 requêtes par passage)
+country = "PL"
+adapter = "liste"
+url = "https://elektroweb.pl/pl/131-raspberry-pi"
+urls = ["https://elektroweb.pl/pl/131-raspberry-pi",
+        "https://elektroweb.pl/pl/328-orange-pi"]
+currency = "PLN"
+intervalle = 900
+
+[[source]]
+vendor = "Robot Domestici"     # Raspberry Pi 8 (1 requête par passage)
+country = "IT"
+adapter = "liste"
+url = "https://store.robot-domestici.it/categoria/raspberry"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Technologie Services" # Raspberry Pi 3 (1 requête par passage)
+country = "FR"
+adapter = "liste"
+url = "https://technologieservices.fr/ts_fr/catalogue-produits/robotique-et-programmation/raspberry.html"
+currency = "EUR"
+intervalle = 900
+
+
+# ------------------------------------------------------------------ listes officielles de distributeurs (passe 12, troisième série)
+[[source]]
+vendor = "Elektronica Voor Jou" # Raspberry Pi 5, DFRobot 2, ESP32 2 ; site anglais du magasin néerlandais, lisible par
+country = "NL"                 # ses vignettes (le site néerlandais avait été jugé « rendu JavaScript ») : 2 requêtes
+adapter = "liste"
+url = "https://electronicsforyou.com/raspberry-pi"
+urls = ["https://electronicsforyou.com/raspberry-pi", "https://electronicsforyou.com/brands/dfrobot"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "SK Pang"             # ESP32 9, Arduino 7 (2 requêtes par passage)
+country = "UK"
+adapter = "shopify_collection"
+url = "https://www.skpang.co.uk/collections/arduino-boards"
+urls = ["https://www.skpang.co.uk/collections/arduino-boards",
+        "https://www.skpang.co.uk/collections/can-bus-boards"]
+currency = "GBP"
+intervalle = 900
+
+[[source]]
+vendor = "Unmanned Tech"       # Seeed Studio 14, SparkFun 4, Sipeed 2, Arduino 1 (1 requête par passage)
+country = "UK"
+adapter = "shopify_collection"
+url = "https://www.unmannedtechshop.co.uk/collections/main-boards"
+currency = "GBP"
+intervalle = 900
+
+[[source]]
+vendor = "Punk Electronics"    # M5Stack 11, Raspberry Pi 2, ESP32 1 (2 requêtes par passage)
+country = "UK"
+adapter = "woocommerce"
+url = "https://www.punkelectronics.com"
+queries = ["m5stack", "raspberry pi"]
+max_pages = 1
+currency = "GBP"
+intervalle = 900
+
+[[source]]
+vendor = "PiLover"             # Raspberry Pi 24 (1 requête par passage)
+country = "IT"
+adapter = "woocommerce"
+url = "https://www.pilover.com"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "CampuStore"          # Arduino 10, Raspberry Pi 1 (2 requêtes par passage)
+country = "IT"
+adapter = "liste"
+url = "https://www.campustore.it/elettronica-e-fablab/arduino/schede-e-componenti-arduino.html"
+urls = ["https://www.campustore.it/elettronica-e-fablab/arduino/schede-e-componenti-arduino.html",
+        "https://www.campustore.it/elettronica-e-fablab/raspberry.html"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Tech Maker"          # Arduino 31, Raspberry Pi 9 (2 requêtes par passage)
+country = "IT"
+adapter = "liste"
+url = "https://www.techmaker.it/16-schede-arduino"
+urls = ["https://www.techmaker.it/16-schede-arduino",
+        "https://www.techmaker.it/41-raspberry-pi"]
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Onda Radio"          # Arduino 7 (1 requête par passage)
+country = "ES"
+adapter = "liste"
+url = "https://www.ondaradio.es/brand/155-arduino"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "eBits"               # Raspberry Pi 6, Arduino 4, ESP32 2 (1 requête par passage)
+country = "DK"
+adapter = "shopify_collection"
+url = "https://ebits.dk/collections/udviklingsboards"
+currency = "DKK"
+intervalle = 900
+
+[[source]]
+vendor = "Pi-Shop.hu"          # Raspberry Pi 5 : 4 cartes (prix en forints) (1 requête par passage)
+country = "HU"
+adapter = "liste"
+url = "https://www.pi-shop.hu/raspberry-pi/raspberry-pi-5/alaplapok-228"
+currency = "HUF"
+intervalle = 900
+
+# ------------------------------------------------------------------ revendeurs agréés et boutiques de cartes (passe 12, quatrième série)
+[[source]]
+vendor = "Neven"               # Firefly, Libre Computer (1 requête par passage) ; vend aussi Orange Pi, NanoPi, StarFive, Radxa : rayons à ajouter
+country = "CZ"
+adapter = "liste"
+url = "https://www.neven7.eu/firefly"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Robotop"             # Orange Pi 7 (1 requête par passage)
+country = "LV"
+adapter = "liste"
+url = "https://www.robotop.lv/en/83-orange-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Planet Embedded"     # Firefly 92 : cartes et kits Firefly (1 requête par passage)
+country = "UK"
+adapter = "shopify_collection"
+url = "https://planetembedded.com/collections/main-boards"
+currency = "GBP"
+intervalle = 900
+
+[[source]]
+vendor = "DHM-online"          # Raspberry Pi 8 (1 requête par passage)
+country = "IT"
+adapter = "liste"
+url = "https://www.dhm-online.com/1084-raspberry-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Open-Tronics"        # BeagleBoard 3, Raspberry Pi 4 : BeagleBone Black, AI-64 (2 requêtes par passage)
+country = "US"
+adapter = "woocommerce"
+url = "https://open-tronics.com"
+queries = ["beaglebone", "raspberry pi"]
+max_pages = 1
+currency = "USD"
+intervalle = 900
+actif = false
+
+[[source]]
+vendor = "RobotPiShop"         # Arduino 25, ESP32 18, Raspberry Pi 10, DFRobot 4, Orange Pi 4, Banana Pi 3, Elecrow 2, Radxa 2, NVIDIA Jetson 2, LattePanda 2, Seeed Studio 2, Waves
+country = "US"
+adapter = "shopify_collection"
+url = "https://robotpishop.com/collections/development-boards"
+urls = ["https://robotpishop.com/collections/development-boards",
+        "https://robotpishop.com/collections/boards",
+        "https://robotpishop.com/collections/ai-boards"]
+currency = "USD"
+intervalle = 900
+actif = false
+
+[[source]]
+vendor = "Funk24"              # Raspberry Pi 24 : revendeur agréé (1 requête par passage)
+country = "DE"
+adapter = "liste"
+url = "https://shop.funk24.net/raspberry-pi-co./boards/"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Technik LPE"         # Raspberry Pi 11 : revendeur agréé (1 requête par passage)
+country = "DE"
+adapter = "liste"
+url = "https://shop.technik-lpe.de/417-raspberry-pi-computer"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Astradis"            # Raspberry Pi 5 : revendeur agréé (1 requête par passage)
+country = "DE"
+adapter = "liste"
+url = "https://www.asdstore.de/raspberry-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Rato Education"      # Raspberry Pi Pico 3 : revendeur agréé (1 requête par passage)
+country = "BE"
+adapter = "liste"
+url = "https://www.ratoeducation.be/en/shop/category/raspberry-pi-r-81"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Castro Electrónica"  # Raspberry Pi 7 (1 requête par passage)
+country = "PT"
+adapter = "liste"
+url = "https://www.castroelectronica.pt/pt/loja-virtual/raspberry"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Elektrolinna"        # Raspberry Pi 32 (1 requête par passage)
+country = "FI"
+adapter = "woocommerce"
+url = "https://elektrolinna.fi"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Electronix"          # Raspberry Pi 22 (1 requête par passage)
+country = "RO"
+adapter = "woocommerce"
+url = "https://electronix.ro"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "RON"
+intervalle = 900
+
+[[source]]
+vendor = "eshop-bg"            # Raspberry Pi 29 (1 requête par passage)
+country = "BG"
+adapter = "woocommerce"
+url = "https://eshop-bg.com"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Bitmi"               # Arduino 14 (1 requête par passage)
+country = "RO"
+adapter = "shopify_collection"
+url = "https://www.bitmi.ro/collections/arduino"
+currency = "RON"
+intervalle = 900
+
+
+# ------------------------------------------------------------------ boutiques trouvées pays par pays (passe 12, cinquième série)
+[[source]]
+vendor = "Robot Maker"         # Raspberry Pi 4, Seeed Studio 1 (1 requête par passage)
+country = "FR"
+adapter = "liste"
+url = "https://www.robot-maker.com/shop/51-raspberry-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "db-tronic"           # Raspberry Pi 7 (1 requête par passage)
+country = "DE"
+adapter = "liste"
+url = "https://db-tronic.de/collections/raspberry-pi"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "CHiP DEPOT"          # Raspberry Pi 16 (1 requête par passage)
+country = "CH"
+adapter = "woocommerce"
+url = "https://chipdepot.ch"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "CHF"
+intervalle = 900
+
+[[source]]
+vendor = "Elettronica Nobile"  # Arduino 5, Raspberry Pi 2 (1 requête par passage)
+country = "IT"
+adapter = "liste"
+url = "https://www.elettronicanobile.it/18-board-e-schede-di-sviluppo"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "BlackPi"             # Raspberry Pi 18 (1 requête par passage)
+country = "UK"
+adapter = "liste"
+url = "https://blackpi.shop/single-board-computers/raspberry-pi"
+currency = "GBP"
+intervalle = 900
+
+[[source]]
+vendor = "Bitbyg"              # ESP32 8, Seeed Studio 1, Raspberry Pi 1 (2 requêtes par passage)
+country = "DK"
+adapter = "woocommerce"
+url = "https://bitbyg.dk"
+queries = ["esp32", "raspberry pi"]
+max_pages = 1
+currency = "DKK"
+intervalle = 900
+
+[[source]]
+vendor = "JMUX"                # ESP32 12, M5Stack 7 (2 requêtes par passage)
+country = "SE"
+adapter = "shopify_collection"
+url = "https://jmux.se/collections/m5stack"
+urls = ["https://jmux.se/collections/m5stack",
+        "https://jmux.se/collections/esp32-kort-fran-espressif-programmerbara-mikrokontrollers"]
+currency = "SEK"
+intervalle = 900
+
+[[source]]
+vendor = "Elkim"               # ESP32 25, Arduino 13, DFRobot 8, Raspberry Pi 4, LattePanda 1 (3 requêtes par passage)
+country = "NO"
+adapter = "woocommerce"
+url = "https://elkim.no"
+queries = ["raspberry pi", "esp32", "arduino"]
+max_pages = 1
+currency = "NOK"
+intervalle = 900
+
+[[source]]
+vendor = "Vapaakauppa"         # Raspberry Pi 12, ODROID 1, Orange Pi 1 (1 requête par passage)
+country = "FI"
+adapter = "liste"
+url = "https://www.vapaakauppa.net/elektroniikka/elektroniikkakomponentit/raspberry-pi.html"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Piikauppa"           # Raspberry Pi 18, ESP32 14, Seeed Studio 1, DFRobot 1 (2 requêtes par passage)
+country = "FI"
+adapter = "woocommerce"
+url = "https://piikauppa.fi"
+queries = ["raspberry pi", "esp32"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Svet súčiastok"      # Arduino 7, ESP32 4, Raspberry Pi 3 (1 requête par passage)
+country = "SK"
+adapter = "liste"
+url = "https://www.svetsuciastok.sk/vyvojove-dosky--arduino--rasraspberry/"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Drôtik elektro"      # Arduino 6, ESP32 4 (1 requête par passage)
+country = "SK"
+adapter = "liste"
+url = "https://www.drotik-elektro.sk/176-vyvojove-platformy/"
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "3DSVET"              # ESP32 50, Arduino 29, Raspberry Pi 12, Waveshare 5, Elecrow 2, DFRobot 1, M5Stack 1, Seeed Studio 1 (3 requêtes par passage)
+country = "SI"
+adapter = "woocommerce"
+url = "https://www.3dsvet.eu"
+queries = ["raspberry pi", "esp32", "arduino"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "E-misija"            # Raspberry Pi 9 (1 requête par passage)
+country = "SI"
+adapter = "woocommerce"
+url = "https://www.e-misija.si"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "Amper"               # Raspberry Pi 6 (1 requête par passage)
+country = "LV"
+adapter = "woocommerce"
+url = "https://amper.lv"
+queries = ["raspberry pi"]
+max_pages = 1
+currency = "EUR"
+intervalle = 900
+
+[[source]]
+vendor = "AAEON eShop"         # AAEON industriel 2 : boutique du fabricant, seule boutique de la famille (1 requête par passage)
+country = "TW"                 # hors d'Europe, mais activé : sans lui, la famille n'a aucune boutique
+adapter = "liste"
+url = "https://eshop.aaeon.com/embedded-single-board-computers.html"
+currency = "USD"
+intervalle = 1800
+
+
+# ------------------------------------------------------------------ familles sans boutique : sites déjà visités (passe 13)
+# 10 requêtes de plus sur un site déjà visité, pour ces familles seulement.
+
+[[source]]
+vendor = "ArmSoM"              # boutique du fabricant (Wix) : Sige7, Sige7s, Sige6, Sige5, Sige1, CM7s, AIM7 sur une page.
+country = "CN"                 # La page ne marque que les ruptures (« Out of stock ») : une carte sans cette mention est
+adapter = "liste"              # comptée en stock (stock_defaut). Limité à la famille ArmSoM : « CM5 » seul y désigne le
+url = "https://www.armsom.org/category/all-products"     # module d'ArmSoM, pas le Raspberry Pi. Activé : seule boutique.
+currency = "USD"
+stock_defaut = true
+familles = ["arm"]
+intervalle = 1800
+
+[[source]]
+vendor = "FriendlyELEC"        # boutique du fabricant : 24 NanoPi au rayon ; prix et stock lus sur chaque fiche
+country = "CN"                 # (« Availability: In Stock »), soit 25 requêtes par passage : une fois par heure.
+adapter = "selecteurs"         # Hors d'Europe : importé désactivé (la famille a déjà Youyeetoo).
+url = "https://www.friendlyelec.com/index.php?route=product/category&path=69"
+currency = "USD"
+max_items = 25
+familles = ["npi"]
+selecteurs = {nom = "h1.title-product", prix = "span.price-new", stock = "li:has(> span.check-box)"}
+intervalle = 3600
+actif = false
+
+# BeagleBoard : la BeagleBone Black est en rayon chez deux revendeurs déjà suivis, hors des rayons qu'ils ont chez nous.
+[[listing]]
+vendor = "Kiwi Electronics"
+country = "NL"
+product = "BBBBONEBLACK"
+description = "BeagleBone Black - Rev. D - 4GB Flash"
+url = "https://www.kiwi-electronics.com/en/beaglebone-black-rev--c-4gb-flash-cortex-a8-2561"
+adapter = "auto"
+currency = "EUR"
+
+[[listing]]
+vendor = "Botland"
+country = "PL"
+product = "BBBBONEBLACK"
+description = "BeagleBone Black"
+url = "https://botland.store/beaglebone-main-boards/18621-beaglebone-black.html"
+adapter = "auto"
+currency = "EUR"

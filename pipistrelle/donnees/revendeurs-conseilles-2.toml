@@ -1,0 +1,103 @@
+# Revendeurs des familles de cartes qui n'en avaient pas, vérifiés le 11/12/2026 (passes 3 et 4), ajoutés d'office au
+# démarrage de Pipistrelle, une seule fois. Même politesse que la première série : 10 requêtes au plus par site,
+# robots.txt respecté.
+# Deux revendeurs déjà présents reçoivent un second rayon (`urls`) : The Pi Hut et Arace Tech ; leur interrupteur
+# « Actif » et leur intervalle ne changent pas.
+
+# ------------------------------------------------------------------ second rayon de revendeurs déjà présents
+[[source]]
+vendor = "The Pi Hut"          # « Development Boards » : ESP32, M5Stack, Seeed, DFRobot, Adafruit, SparkFun, Arduino
+country = "UK"
+adapter = "shopify_collection"
+url = "https://thepihut.com/collections/raspberry-pi-boards"
+urls = ["https://thepihut.com/collections/raspberry-pi-boards", "https://thepihut.com/collections/adafruit-development-boards"]
+currency = "GBP"
+
+[[source]]
+vendor = "Arace Tech"          # Milk-V en plus de Radxa
+country = "CN"
+adapter = "shopify_collection"
+url = "https://arace.tech/collections/radxa"
+urls = ["https://arace.tech/collections/radxa", "https://arace.tech/collections/milk-v"]
+currency = "EUR"
+
+[[source]]
+vendor = "ZimaBoard (Zimaspace)"     # vérifié cette fois avec la famille ZimaBoard : 7 fiches reconnues
+country = "CN"
+adapter = "shopify_collection"
+url = "https://shop.zimaspace.com/fr/collections/zimaboard-2-ecosystem"
+currency = "EUR"
+actif = true
+
+# ------------------------------------------------------------------ France et Europe
+[[source]]
+vendor = "Banana-Pi.eu"        # Banana Pi : 42 fiches lues
+country = "FR"
+adapter = "woocommerce"
+url = "https://www.banana-pi.eu"
+queries = ["banana pi", "bpi"]
+max_pages = 2
+intervalle = 900
+
+[[source]]
+vendor = "MonRaspberry"        # Raspberry Pi : 23 fiches lues
+country = "FR"
+adapter = "woocommerce"
+url = "https://monraspberry.com"
+queries = ["raspberry pi"]
+max_pages = 2
+intervalle = 900
+
+[[source]]
+vendor = "Pine64 EU"           # Pine64 : 9 fiches lues
+country = "DE"
+adapter = "woocommerce"
+url = "https://pine64eu.com"
+queries = ["pine", "rock64"]
+max_pages = 2
+intervalle = 900
+
+[[source]]
+vendor = "Funduino"            # Arduino : 9 fiches lues
+country = "DE"
+adapter = "shopify_collection"
+url = "https://funduino.com/collections/arduino-original-boards"
+currency = "EUR"
+intervalle = 600
+
+# ------------------------------------------------------------------ Fabricants et boutiques d'Asie (expédient en Europe)
+[[source]]
+vendor = "Youyeetoo"           # NanoPi 64, Banana Pi 52, Sipeed 35, Firefly 32, Tinker Board 19, StarFive 15, LattePanda 15…
+country = "CN"
+adapter = "shopify_collection"
+url = "https://youyeetoo.com/collections/development-board"
+urls = ["https://youyeetoo.com/collections/development-board", "https://youyeetoo.com/collections/x86-sbc-mini-pc"]
+currency = "EUR"
+max_pages = 2
+intervalle = 900
+
+[[source]]
+vendor = "Pine64"              # Pine64 : 41 fiches lues
+country = "HK"
+adapter = "woocommerce"
+url = "https://pine64.com"
+queries = ["pine", "rock64"]
+max_pages = 2
+currency = "USD"
+intervalle = 900
+
+[[source]]
+vendor = "LoverPi"             # Libre Computer : 28 fiches lues
+country = "HK"
+adapter = "shopify_collection"
+url = "https://www.loverpi.com/collections/libre-computer-project"
+currency = "EUR"
+intervalle = 600
+
+[[source]]
+vendor = "M5Stack"             # M5Stack 24, ESP32 13
+country = "CN"
+adapter = "shopify_collection"
+url = "https://shop.m5stack.com/collections/controllers"
+currency = "USD"
+intervalle = 600
