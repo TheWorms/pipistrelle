@@ -1,5 +1,7 @@
 <p align="center"><img src="pipistrelle/static/logo.png" alt="Pipistrelle" height="110"></p>
 
+<p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
+
 # Pipistrelle : stock des cartes de développement chez les revendeurs
 
 Pipistrelle surveille le stock des cartes de développement (Raspberry Pi, Arduino, ESP32, Orange Pi, NVIDIA Jetson…)
@@ -31,6 +33,11 @@ nano .env                          # au minimum : PIPISTRELLE_ADMIN_USER et PIPI
 mkdir -p data                      # dossier des données, à l'utilisateur 1000 (celui du conteneur)
 docker compose up -d --build
 ```
+
+**Sans rien construire** : une image prête est publiée à chaque version sur `ghcr.io/theworms/pipistrelle`, pour PC
+(amd64) et Raspberry Pi (arm64). Dans `.env`, décommenter `PIPISTRELLE_IMAGE=ghcr.io/theworms/pipistrelle:latest` (ou
+viser une version précise, `:1.12.3`), puis lancer `docker compose pull pipistrelle && docker compose up -d` au lieu de
+la dernière ligne.
 
 Ouvrir `http://<serveur>:8080`. Au premier démarrage, Pipistrelle crée sa base dans `data/`, y importe `config.toml`
 (revendeurs et réglages) et crée le compte d'administration à partir du `.env`. Ensuite, tout se règle dans l'interface :
@@ -72,7 +79,8 @@ signé par une autorité maison (ntfy, Gotify…), voir `PIPISTRELLE_CA_FILE`.
 ### Mettre à jour
 
 ```bash
-git pull && docker compose up -d --build
+git pull && docker compose up -d --build                         # image construite sur place
+git pull && docker compose pull pipistrelle && docker compose up -d   # image prête (PIPISTRELLE_IMAGE)
 ```
 
 La base se met à niveau toute seule au démarrage (migrations) ; faire une sauvegarde avant (voir plus bas).

@@ -2,6 +2,13 @@
 
 Une section par version publiée : `## <version> — <libellé court>`, puis ce qui change.
 
+## 1.12.3 — image Docker automatique et README en anglais
+
+- Image Docker prête, construite par GitHub à chaque version pour PC (amd64) et Raspberry Pi (arm64) :
+  `ghcr.io/theworms/pipistrelle` ; à choisir par `PIPISTRELLE_IMAGE` dans `.env`. La construction sur place reste
+  le choix par défaut.
+- README en anglais (`README.en.md`), lien entre les deux langues en tête de chaque version.
+
 ## 1.12.2 — première version publique
 
 - Surveillance du stock des cartes de développement (Raspberry Pi, Orange Pi, Radxa, Jetson, ESP32, Arduino…) chez

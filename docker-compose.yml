@@ -9,7 +9,8 @@ name: pipistrelle
 services:
   pipistrelle:
     build: .
-    image: pipistrelle:local
+    # Image construite ici (par défaut), ou image prête de GitHub : PIPISTRELLE_IMAGE dans .env (voir .env.example).
+    image: ${PIPISTRELLE_IMAGE:-pipistrelle:local}
     container_name: pipistrelle
     restart: unless-stopped
     init: true                     # les signaux d'arrêt arrivent bien au programme (docker stop, mise à jour)

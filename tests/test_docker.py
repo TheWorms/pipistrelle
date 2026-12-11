@@ -34,7 +34,10 @@ def test_env_example_documents_every_variable_and_holds_no_secret():
     compose, env = lire("docker-compose.yml"), lire(".env.example")
     used = set(re.findall(r"\$\{([A-Z_]+)", compose))
     defined = {l.split("=", 1)[0] for l in env.splitlines() if l and not l.startswith("#")}
-    assert used <= defined, used - defined
+    avec_defaut = set(re.findall(r"\$\{([A-Z_]+):-", compose))       # ex. PIPISTRELLE_IMAGE : documentée en commentaire
+    commentees = set(re.findall(r"^# ([A-Z_]+)=", env, re.M))
+    assert used - avec_defaut <= defined, used - avec_defaut - defined
+    assert avec_defaut <= defined | commentees, avec_defaut - defined - commentees
     lines = env.splitlines()
     for i, l in enumerate(lines):                                 # chaque variable a son commentaire au-dessus
         if l and not l.startswith("#"):
